@@ -4,7 +4,7 @@
 
 **Software development and applied AI engineering**
 
-I build applications, APIs and automations, integrate AI models, and work in existing codebases to fix defects, ship features and leave changes others can verify.
+I build web applications and integrate AI models. When something breaks, I reproduce the problem and follow the data to see where it goes wrong.
 
 [Portfolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/) · [GitHub case notes](portfolio/evidence.en.md) · [LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [GitHub](https://github.com/JuanCarlosBarronLopez) · [Español](README.md)
 
@@ -12,33 +12,9 @@ I build applications, APIs and automations, integrate AI models, and work in exi
 
 ## Professional profile
 
-I am a software developer and founder of OMNARA S.A.S. I build and maintain web applications, APIs, and AI integrations. I work in existing codebases to understand behavior, resolve defects, and deliver changes others can verify.
+I’m a software developer. I like to understand how an application works before changing it. I also work on AI integrations, from connecting a model to deciding how the app should respond when a provider fails.
 
 ## Selected projects
-
-### Chat Lab
-
-**Reproducible application · Personal portfolio**
-
-Compare two AI configurations using the same input and keep their responses for review. Provider catalogs, manual model selection by ID, an Ollama connector, and integration tests. [Repository](https://github.com/JuanCarlosBarronLopez/ChatBot) · [Case study](portfolio/evidence.en.md#chat-lab)
-
-<img src="docs/assets/cards/chat-lab.webp" width="404" height="256" alt="Actual Chat Lab screen comparing two configurations side by side">
-
-### Tolari
-
-**Live product · OMNARA S.A.S.**
-
-A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations. 378 tools across 14 platforms, with guided workflows and examples that can be verified on the live site. [English directory](https://tolari.dev/) · [Case study](portfolio/evidence.en.md#tolari)
-
-<img src="docs/assets/cards/tolari.webp" width="404" height="256" alt="Tolari home page showing tools and guided workflows in Spanish">
-
-### Data Forge
-
-**Reproducible application · OMNARA S.A.S.**
-
-Manage MySQL schemas, edit records and export data from a web console. Schema-driven forms, a read-only SQL console and a successful CI run on 6629fd9. [Repository](https://github.com/JuanCarlosBarronLopez/DataForge) · [Case study](portfolio/evidence.en.md#data-forge)
-
-<img src="docs/assets/cards/data-forge.webp" width="404" height="256" alt="Data Forge SQL editor and table catalog">
 
 ### SchoolTrack
 
@@ -48,19 +24,31 @@ Plans routes along real streets and lets families track their assigned vehicle i
 
 <img src="docs/assets/cards/schooltrack.webp" width="404" height="256" alt="SchoolTrack map showing a street route and its directions">
 
-### Hill Climbing
+### Data Forge
 
-**Reproducible experiment · Academic lab**
+**Reproducible application · OMNARA S.A.S.**
 
-Replay where a greedy search gets stuck and compare alternative decision rules. On map B, steepest ascent reached the goal from 24 of 50 starts and the penalty variant from 50 of 50. [Repository](https://github.com/JuanCarlosBarronLopez/Hill-climbing) · [Case study](portfolio/evidence.en.md#hill-climbing)
+Manage MySQL schemas, edit records and export data from a web console. Schema-driven forms, a read-only SQL console and a successful CI run on 6629fd9. [Repository](https://github.com/JuanCarlosBarronLopez/DataForge) · [Case study](portfolio/evidence.en.md#data-forge)
 
-### Handwritten digit recognition
+<img src="docs/assets/cards/data-forge.webp" width="404" height="256" alt="Data Forge SQL editor and table catalog">
 
-**Reproducible notebook · Academic lab**
+### Chat Lab
 
-Compare how data augmentation changes handwritten digit classification. 357 correct out of 360 held-out examples for the original-data SVM and augmented-data MLP. [Repository](https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos) · [Case study](portfolio/evidence.en.md#handwritten-digit-recognition)
+**Reproducible application · Personal portfolio**
 
-More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) · [Customer segmentation](portfolio/evidence.en.md#customer-segmentation)
+Compare two AI configurations using the same input and keep their responses for review. Provider catalogs, manual model selection by ID, an Ollama connector, and integration tests. [Repository](https://github.com/JuanCarlosBarronLopez/ChatBot) · [Case study](portfolio/evidence.en.md#chat-lab)
+
+<img src="docs/assets/cards/chat-lab.webp" width="404" height="256" alt="Two configurations responding to the same prompt in Chat Lab">
+
+### Tolari
+
+**Live product · OMNARA S.A.S.**
+
+A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations. On 8 December 2026, the catalog contained 378 tools across 14 platforms. [English directory](https://tolari.dev/) · [Case study](portfolio/evidence.en.md#tolari)
+
+<img src="docs/assets/cards/tolari.webp" width="404" height="256" alt="Tolari home page showing tools and guided workflows in Spanish">
+
+More notebooks · [Hill Climbing](portfolio/evidence.en.md#hill-climbing) · [Handwritten digit recognition](portfolio/evidence.en.md#handwritten-digit-recognition) · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) · [Customer segmentation](portfolio/evidence.en.md#customer-segmentation)
 
 ## Results and evidence
 
@@ -81,14 +69,14 @@ More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) ·
 
 ## AI-assisted development and AI engineering
 
-- **AI-assisted development**. I primarily use Codex and OpenCode with repository context, persistent instructions and reusable skills. I scope agent and subagent tasks, then review diffs, dependencies and tests before accepting a change.
+- **AI-assisted development**. I use Codex and OpenCode to find the relevant code and explore test cases. Before integrating a suggestion, I review the changes in Git and rerun the scenario I set out to fix.
 - **Agents and tools**. I configure tools and MCP connections around a task’s context and permissions. Graph-backed memory and subagent coordination are part of my local practice. I have also used Antigravity, Cursor and GitHub Copilot.
 - **Integration and orchestration**. I integrate hosted and local models through adapters. In an internal prototype I separated general and specialist tasks to compare capabilities and cost. Engineering changes go through code review, acceptance criteria and tests.
 - **Algorithms and evaluation**. I implement heuristic search and experiments in supervised, unsupervised and reinforcement learning. I separate experimental conditions from interpretation and document errors.
 
 ## Experience and OMNARA
 
-- **Founder and developer · OMNARA S.A.S.**. For Tolari, I organized the catalog around user tasks, set up bilingual deployment, and verified browser workflows. On Data Forge and SchoolTrack, I worked on data administration, permissions, and recovery paths. My responsibilities span design, implementation, and delivery.
+- **Founder and developer · OMNARA S.A.S.**. I founded OMNARA S.A.S., where I develop web products. For Tolari, I designed the catalog and guided workflows and published both language versions.
 - **Professional placement at OMNARA · Four months**. I implemented Python and n8n automations and an internal workflow that routed tasks to a general or specialist model. I defined inputs and routing criteria, integrated the components, and verified each stage.
 - **Independent applications and reproducible labs**. I built Chat Lab to compare model configurations using shared inputs. I also implemented heuristic search, classification, clustering, and reinforcement learning in reproducible projects with documented conditions and results.
 

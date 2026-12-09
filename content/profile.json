@@ -5,16 +5,16 @@
     "Software development and applied AI engineering"
   ],
   "description": [
-    "Desarrollador de software y fundador de OMNARA S.A.S. Construyo aplicaciones, integro modelos y verifico soluciones en sistemas nuevos y existentes.",
-    "Software developer and founder of OMNARA S.A.S. I build applications, integrate AI models and validate changes in new and existing systems."
+    "Juan Carlos Barrón López. Desarrollo de software e ingeniería de IA aplicada con bases en arquitectura, seguridad y pruebas.",
+    "Juan Carlos Barrón López. Software development and applied AI engineering grounded in architecture, security, and testing."
   ],
   "intro": [
-    "Desarrollo aplicaciones, APIs y automatizaciones. Integro modelos de IA y trabajo sobre código existente para resolver fallos, añadir funciones y dejar cambios comprobables.",
-    "I build applications, APIs and automations, integrate AI models, and work in existing codebases to fix defects, ship features and leave changes others can verify."
+    "Desarrollo software e integro IA en aplicaciones web. Cuando algo falla, empiezo por reproducirlo y sigo el recorrido de los datos hasta encontrar el origen del problema.",
+    "I build web applications and integrate AI models. When something breaks, I reproduce the problem and follow the data to see where it goes wrong."
   ],
   "profile": [
-    "Soy desarrollador de software y fundador de OMNARA S.A.S. Construyo y mantengo aplicaciones web, APIs e integraciones de IA. Me incorporo a bases de código existentes para entender el comportamiento actual, resolver fallos y entregar cambios que otras personas puedan verificar.",
-    "I am a software developer and founder of OMNARA S.A.S. I build and maintain web applications, APIs, and AI integrations. I work in existing codebases to understand behavior, resolve defects, and deliver changes others can verify."
+    "Soy desarrollador de software. Me gusta entender cómo está hecha una aplicación antes de cambiarla. También trabajo en integraciones de IA, desde conectar un modelo hasta decidir qué debe hacer la aplicación si el proveedor falla.",
+    "I’m a software developer. I like to understand how an application works before changing it. I also work on AI integrations, from connecting a model to deciding how the app should respond when a provider fails."
   ],
   "contact": {
     "github": "https://github.com/JuanCarlosBarronLopez",
@@ -95,8 +95,8 @@
         "AI-assisted development"
       ],
       "body": [
-        "Uso principalmente Codex y OpenCode con contexto del repositorio, instrucciones persistentes y skills reutilizables. Delimito tareas para agentes y subagentes, y reviso el diff, las dependencias y las pruebas antes de aceptar un cambio.",
-        "I primarily use Codex and OpenCode with repository context, persistent instructions and reusable skills. I scope agent and subagent tasks, then review diffs, dependencies and tests before accepting a change."
+        "Uso Codex y OpenCode para localizar el código implicado y explorar casos de prueba. Antes de integrar una propuesta, reviso los cambios en Git y vuelvo a ejecutar el caso que quería corregir.",
+        "I use Codex and OpenCode to find the relevant code and explore test cases. Before integrating a suggestion, I review the changes in Git and rerun the scenario I set out to fix."
       ]
     },
     {
@@ -137,13 +137,11 @@
         "Founder and developer · OMNARA S.A.S."
       ],
       "body": [
-        "En Tolari organicé el catálogo por tareas, preparé el despliegue bilingüe y verifiqué recorridos del navegador. En Data Forge y SchoolTrack trabajé en administración de datos, permisos y recuperación de integraciones. Mi responsabilidad abarca diseño, implementación y entrega.",
-        "For Tolari, I organized the catalog around user tasks, set up bilingual deployment, and verified browser workflows. On Data Forge and SchoolTrack, I worked on data administration, permissions, and recovery paths. My responsibilities span design, implementation, and delivery."
+        "Fundé OMNARA S.A.S., donde desarrollo productos web. En Tolari diseñé el catálogo y los recorridos por tarea, y me encargué de publicar la versión bilingüe.",
+        "I founded OMNARA S.A.S., where I develop web products. For Tolari, I designed the catalog and guided workflows and published both language versions."
       ],
       "cases": [
-        "tolari",
-        "data-forge",
-        "schooltrack"
+        "tolari"
       ]
     },
     {

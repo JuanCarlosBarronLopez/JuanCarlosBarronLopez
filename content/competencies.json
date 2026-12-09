@@ -268,12 +268,12 @@
         "id": "evaluation",
         "status": "project",
         "title": [
-          "Evaluación A/B y límites de contexto",
-          "A/B evaluation and context limits"
+          "Comparación lado a lado y control del contexto",
+          "Side-by-side comparison and context limits"
         ],
         "body": [
-          "Conservo un mensaje común para comparar parámetros y recorto el historial enviado para acotar el contexto.",
-          "I use a shared prompt to compare configurations and bound the conversation context sent to the model."
+          "Envío el mismo mensaje a dos configuraciones y exporto ambas respuestas para revisarlas. Limito el historial que se envía a cada modelo.",
+          "I send the same prompt to two configurations and export both responses for review. I limit the conversation history sent to each model."
         ],
         "tech": [
           "TypeScript",

@@ -78,9 +78,9 @@ Defino criterios de aceptación, reviso diferencias y verifico cambios sugeridos
 
 **Desarrollo asistido.** Codex, OpenCode, GitHub Copilot, Cursor, Antigravity, Git
 
-### Evaluación A/B y límites de contexto
+### Comparación lado a lado y control del contexto
 
-Conservo un mensaje común para comparar parámetros y recorto el historial enviado para acotar el contexto.
+Envío el mismo mensaje a dos configuraciones y exporto ambas respuestas para revisarlas. Limito el historial que se envía a cada modelo.
 
 **En proyecto público.** TypeScript, Next.js, Vitest · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html)
 

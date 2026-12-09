@@ -1,7 +1,7 @@
 const rotation = document.querySelector('#rotor');
 const motionButton = document.querySelector('#motion');
 const motionSetting = matchMedia('(prefers-reduced-motion: reduce)');
-const specialties = ['Arquitectura, seguridad e inteligencia integrada.', 'La velocidad construye prototipos.', 'La arquitectura construye sistemas.'];
+const specialties = JSON.parse(rotation.parentElement.dataset.phrases);
 let specialtyIndex = 0;
 let length = specialties[0].length;
 let deleting = true;
@@ -31,7 +31,13 @@ function updateMotion() {
   motionButton.title = label;
   motionButton.firstElementChild.textContent = paused ? '▷' : 'Ⅱ';
   rotation.dataset.active = String(!paused);
-  if (!paused) rotationTimer = setTimeout(typeNext, 1250);
+  if (paused) {
+    rotation.textContent = specialties[specialtyIndex];
+    length = specialties[specialtyIndex].length;
+    deleting = true;
+  } else {
+    rotationTimer = setTimeout(typeNext, 1250);
+  }
 }
 
 motionButton.hidden = false;
@@ -40,23 +46,25 @@ motionSetting.addEventListener('change', ({ matches }) => { paused = matches; up
 updateMotion();
 
 const categories = {
-  todos: ['Experiencia por proyecto', 'Aplicaciones de OMNARA, laboratorios y ejercicios reproducibles.', ''],
-  software: ['Software y producto', 'Desarrollo interfaces, servicios y sistemas de datos. También mantengo código existente y reviso cómo afecta un cambio a las personas que usan la aplicación.', 'PHP · TypeScript · Vue · React · Express · MySQL · MongoDB'],
-  ia: ['IA aplicada', 'Integro modelos locales y remotos, preparo comparaciones y exploro flujos con agentes y herramientas. En experimentación trabajo con clasificación y aprendizaje por refuerzo.', 'APIs de modelos · Ollama · Python · scikit-learn'],
-  datos: ['Algoritmos y datos', 'Modelo relaciones, preparo datos e implemento búsquedas y experimentos reproducibles. Me interesa poder explicar qué mide cada evaluación y cuándo cambia su resultado.', 'Python · NumPy · pandas · Neo4j · Cypher · Colab'],
-  calidad: ['Calidad y seguridad', 'En SchoolTrack comprobé el aislamiento del GPS y la recuperación del seguimiento. En Data Forge y Chat Lab verifiqué controles de lectura e integraciones. Cada caso vincula esa decisión con una prueba o con el código.', 'Playwright · Docker Compose · GitHub Actions · Jest · Vitest · PHPUnit'],
+  todos: ['Destacados', '', ''],
+  software: ['Software y producto', 'Aplicaciones web, servicios y productos con código o una demo que puedes probar.', 'Vue · Express · MySQL · Next.js · Cloudflare Workers'],
+  ia: ['IA aplicada', 'Integración de modelos y experimentos de clasificación y aprendizaje por refuerzo.', 'APIs de modelos · Ollama · Python · scikit-learn'],
+  datos: ['Algoritmos y datos', 'Búsqueda en grafos, análisis de errores y experimentos reproducibles.', 'Python · A* · NumPy · pandas · scikit-learn'],
+  calidad: ['Calidad y seguridad', 'Permisos, recuperación ante fallos, pruebas de integración y experimentos reproducibles.', 'Docker Compose · GitHub Actions · Jest · Vitest · PHPUnit'],
 };
 
 const tabList = document.querySelector('#work-tabs');
 const tabs = [...tabList.querySelectorAll('[role="tab"]')];
 const projects = [...document.querySelectorAll('[data-domains]')];
 const panel = document.querySelector('#work-panel');
+const featuredProjects = document.querySelector('#featured-projects');
+const labProjects = document.querySelector('#laboratorios');
 const note = document.querySelector('#competency-note');
 const noteTitle = document.querySelector('#competency-title');
 const noteDescription = document.querySelector('#competency-description');
 const noteStack = document.querySelector('#competency-stack');
 
-function selectCategory(key) {
+function selectCategory(key, linkedProject) {
   const category = categories[key];
   if (!category || !Object.hasOwn(categories, key)) return;
   for (const tab of tabs) {
@@ -68,6 +76,9 @@ function selectCategory(key) {
   note.hidden = key === 'todos';
   [noteTitle.textContent, noteDescription.textContent, noteStack.textContent] = category;
   for (const project of projects) project.hidden = key !== 'todos' && !project.dataset.domains.split(' ').includes(key);
+  featuredProjects.hidden = !featuredProjects.querySelector('.project:not([hidden])');
+  labProjects.hidden = !labProjects.querySelector('.project:not([hidden])');
+  labProjects.open = (key !== 'todos' && !labProjects.hidden) || labProjects.contains(linkedProject);
 }
 
 function chooseTab(tab) {
@@ -86,8 +97,8 @@ function readLocation(restore = false) {
   }
   if (key === 'competencias' || !key) { selectCategory('todos'); return; }
   const project = projects.find(item => item.id === key);
-  if (project?.hidden) {
-    selectCategory('todos');
+  if (project) {
+    selectCategory('todos', project);
     if (restore) requestAnimationFrame(() => project.scrollIntoView());
   }
 }
@@ -122,7 +133,7 @@ wireTabs(tabList, tabs, chooseTab);
 window.addEventListener('hashchange', () => readLocation(true));
 window.addEventListener('popstate', () => readLocation(true));
 
-function wirePanelTabs(menu) {
+function wirePanelTabs(menu, onActivate) {
   const controls = [...menu.querySelectorAll('[role="tab"]')];
   function activate(active) {
     for (const tab of controls) {
@@ -135,6 +146,7 @@ function wirePanelTabs(menu) {
       section.setAttribute('role', 'tabpanel');
       section.setAttribute('aria-labelledby', tab.id);
     }
+    onActivate?.(active.getAttribute('aria-controls'));
   }
   menu.hidden = false;
   wireTabs(menu, controls, activate);
@@ -154,5 +166,30 @@ function wirePanelTabs(menu) {
   openLinkedPanel();
   window.addEventListener('hashchange', openLinkedPanel);
 }
-wirePanelTabs(document.querySelector('#focus-tabs'));
+const mapNodes = [...document.querySelectorAll('[data-focus-node]')];
+const focusTabs = document.querySelector('#focus-tabs');
+wirePanelTabs(focusTabs, panelId => {
+  for (const node of mapNodes) {
+    node.classList.toggle('is-active', node.dataset.focusNode === panelId);
+  }
+});
+const focusMap = document.querySelector('.focus-figure');
+focusMap.classList.add('is-enhanced');
+focusMap.addEventListener('click', event => {
+  const node = event.target.closest('[data-focus-node]');
+  if (!node) return;
+  const tab = document.getElementById(node.dataset.focusNode + '-tab');
+  tab.click();
+  tab.focus({ preventScroll: true });
+});
 wirePanelTabs(document.querySelector('#bio-tabs'));
+
+function openLinkedResults() {
+  const results = document.querySelector('#resultados-laboratorios');
+  if (location.hash === '#' + results.id) {
+    results.open = true;
+    requestAnimationFrame(() => results.scrollIntoView());
+  }
+}
+openLinkedResults();
+window.addEventListener('hashchange', openLinkedResults);

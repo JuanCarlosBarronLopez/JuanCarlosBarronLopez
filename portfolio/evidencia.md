@@ -8,7 +8,7 @@
 
 **Aplicación reproducible.** Compara dos configuraciones de IA con el mismo mensaje y conserva sus respuestas para revisarlas.
 
-**Contribución.** Organicé los catálogos y la generación mediante adaptadores para que cada proveedor use su propio formato sin trasladar esa complejidad a la interfaz. Diseñé la comparación A/B sobre la misma entrada y comprobé el flujo con respuestas de prueba, incluida la selección manual por ID.
+**Contribución.** Organicé los catálogos y la generación mediante adaptadores para que cada proveedor use su propio formato sin trasladar esa complejidad a la interfaz. Diseñé la comparación lado a lado con la misma entrada y comprobé el flujo con respuestas de prueba, incluida la selección manual por ID.
 
 **Decisiones.** Next.js separa la interfaz del código de servidor. Los adaptadores cubren OpenAI, Gemini, Anthropic y OpenRouter. Ollama usa un servidor local y el conector compatible con OpenAI admite catálogos y generación según la API disponible. Las pruebas comprueban validación, catálogos, generación y UI.
 

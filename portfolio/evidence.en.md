@@ -8,7 +8,7 @@
 
 **Reproducible application.** Compare two AI configurations using the same input and keep their responses for review.
 
-**Contribution.** I organized provider catalogs and generation through adapters so each API can use its own format. I designed the A/B comparison around a shared input and verified the workflow with test responses, including manual model selection by ID.
+**Contribution.** I used adapters for catalogs and generation so each provider could keep its own API format. I designed the side-by-side comparison around a shared prompt and verified the workflow with test responses, including manual model selection by ID.
 
 **Decisions.** Next.js keeps provider calls on the server. Adapters cover OpenAI, Gemini, Anthropic and OpenRouter. Ollama connects to a local server, while the OpenAI-compatible connector uses the capabilities of the configured API. Tests cover validation, discovery, generation and UI.
 

@@ -78,9 +78,9 @@ I define acceptance criteria, review diffs, and verify agent-proposed changes be
 
 **AI-assisted development.** Codex, OpenCode, GitHub Copilot, Cursor, Antigravity, Git
 
-### A/B evaluation and context limits
+### Side-by-side comparison and context limits
 
-I use a shared prompt to compare configurations and bound the conversation context sent to the model.
+I send the same prompt to two configurations and export both responses for review. I limit the conversation history sent to each model.
 
 **In public project.** TypeScript, Next.js, Vitest · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html)
 

@@ -1,10 +1,7 @@
-.skill-groups { --skill-surface: linear-gradient(115deg, #fff, #f1edf8); }
-.stack-catalog { margin-top: 1.1rem; border: 1px solid var(--line); border-radius: 9px; padding: .8rem 1rem; background: var(--card); scroll-margin-top: 6rem; --accent: var(--rust); }
+.skill-groups { --skill-surface: linear-gradient(115deg, #fff, #eef3f5); }
+.stack-catalog { margin-top: 1.1rem; border: 1px solid var(--line); border-radius: 9px; padding: .8rem 1rem; background: var(--card); --accent: var(--petrol); }
 .stack-catalog > summary { min-height: 44px; padding-block: .5rem; font-weight: 700; }
 .stack-catalog > div { padding-block: .55rem; }
-.skill-group[id], .credential-list li[id] { scroll-margin-top: 6rem; }
-.stack-catalog .skill-group[data-tier="complement"] { border-left-color: var(--focus); }
-.stack-catalog .skill-row[data-evidence="project"] .evidence-label { border-color: #957aab; color: #4e236e; background: #f4edf8; }
 .skill-controls { display: grid; grid-template-columns: minmax(11rem, 1.3fr) repeat(3, minmax(8rem, 1fr)) auto; gap: .65rem; align-items: end; }
 .skill-controls label { display: grid; gap: .24rem; font-size: .88rem; font-weight: 690; min-width: 0; }
 .skill-controls :is(input, select, button) { min-height: 44px; min-width: 0; border: 1px solid #8195a0; border-radius: 4px; color: var(--ink); background: white; padding: .4rem .62rem; font: inherit; }
@@ -32,7 +29,7 @@
 .skill-links a, .skill-training a { min-height: 40px; display: inline-flex; align-items: center; font-size: .86rem; font-weight: 670; }
 .skill-training { border-top: 1px solid var(--line); padding: .3rem 1rem; font-size: .88rem; }
 
-@media (max-width: 47rem) {
+@media (max-width: 55rem) {
   .skill-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .skill-controls label:first-child { grid-column: 1 / -1; }
 }
