@@ -9,12 +9,12 @@
     "Juan Carlos Barrón López. Software development and applied AI engineering grounded in architecture, security, and testing."
   ],
   "intro": [
-    "Desarrollo software e integro IA en aplicaciones web. Cuando algo falla, empiezo por reproducirlo y sigo el recorrido de los datos hasta encontrar el origen del problema.",
-    "I build web applications and integrate AI models. When something breaks, I reproduce the problem and follow the data to see where it goes wrong."
+    "Construyo aplicaciones web y APIs, desde la interfaz hasta los datos. Cuando integro modelos de IA, me ocupo también de los permisos, de qué ocurre si falla el proveedor y de cómo comprobar que el resto de la aplicación sigue funcionando.",
+    "I build web applications and APIs, from the interface to the data. When I integrate AI models, I also work out what access they need, how the app should respond if a provider fails, and how to test that the rest of the app still works."
   ],
   "profile": [
-    "Soy desarrollador de software. Me gusta entender cómo está hecha una aplicación antes de cambiarla. También trabajo en integraciones de IA, desde conectar un modelo hasta decidir qué debe hacer la aplicación si el proveedor falla.",
-    "I’m a software developer. I like to understand how an application works before changing it. I also work on AI integrations, from connecting a model to deciding how the app should respond when a provider fails."
+    "Trabajo en desarrollo de software e ingeniería de IA aplicada. Construyo aplicaciones web y APIs, e integro modelos cuando ayudan a resolver una tarea concreta. Al hacerlo, defino qué datos necesita cada parte, quién puede acceder a ellos y cómo debe continuar el flujo si un servicio falla.",
+    "I work in software development and applied AI engineering. I build web applications and APIs and integrate models when they help with a specific task. That includes deciding what data can move between components, who can access it, and how the application should recover when a service fails. I apply the same approach to maintenance: reproduce the issue, trace the request and leave a test or repeatable steps for the next person to review."
   ],
   "contact": {
     "github": "https://github.com/JuanCarlosBarronLopez",
@@ -137,8 +137,8 @@
         "Founder and developer · OMNARA S.A.S."
       ],
       "body": [
-        "Fundé OMNARA S.A.S., donde desarrollo productos web. En Tolari diseñé el catálogo y los recorridos por tarea, y me encargué de publicar la versión bilingüe.",
-        "I founded OMNARA S.A.S., where I develop web products. For Tolari, I designed the catalog and guided workflows and published both language versions."
+        "Fundé OMNARA S.A.S. para desarrollar productos web. Con Tolari llevé al navegador un catálogo organizado por tareas, diseñé sus recorridos y publiqué el sitio en español e inglés.",
+        "I founded OMNARA S.A.S. to develop web products. For Tolari, I organized the catalog around the tasks people need to complete, designed the guided workflows and published the site in both Spanish and English."
       ],
       "cases": [
         "tolari"

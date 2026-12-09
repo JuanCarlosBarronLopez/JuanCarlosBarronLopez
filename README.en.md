@@ -4,51 +4,36 @@
 
 **Software development and applied AI engineering**
 
-I build web applications and integrate AI models. When something breaks, I reproduce the problem and follow the data to see where it goes wrong.
+| [Projects](#selected-projects) | [Evidence](#results-and-evidence) | [Capabilities](#engineering-capabilities) | [Education](#education-and-credentials) |
+| :--- | :--- | :--- | :--- |
 
-[Portfolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/) · [GitHub case notes](portfolio/evidence.en.md) · [LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [GitHub](https://github.com/JuanCarlosBarronLopez) · [Español](README.md)
-
-[Projects](#selected-projects) · [Evidence](#results-and-evidence) · [Capabilities](#engineering-capabilities) · [Education](#education-and-credentials)
+- **[Portfolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/)**
+- [Contact me on LinkedIn](https://www.linkedin.com/in/juancarlos-barron/)
+- [Español](README.md)
 
 ## Professional profile
 
-I’m a software developer. I like to understand how an application works before changing it. I also work on AI integrations, from connecting a model to deciding how the app should respond when a provider fails.
+I work in software development and applied AI engineering. I build web applications and APIs and integrate models when they help with a specific task. That includes deciding what data can move between components, who can access it, and how the application should recover when a service fails. I apply the same approach to maintenance: reproduce the issue, trace the request and leave a test or repeatable steps for the next person to review.
 
 ## Selected projects
 
-### SchoolTrack
+<table>
+<tr>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#schooltrack"><img src="docs/assets/cards/schooltrack.webp" width="100%" alt="SchoolTrack map showing a street route and its directions"></a><h3>SchoolTrack</h3><p><strong>OMNARA S.A.S.</strong> · Application and demo</p><p>Plans routes along real streets and lets families track their assigned vehicle in real time.</p><p><strong><a href="portfolio/evidence.en.md#schooltrack">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Repository</a></sub></p></td>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#data-forge"><img src="docs/assets/cards/data-forge.webp" width="100%" alt="Data Forge SQL editor and table catalog"></a><h3>Data Forge</h3><p><strong>OMNARA S.A.S.</strong> · Reproducible application</p><p>Manage MySQL schemas, edit records and export data from a web console.</p><p><strong><a href="portfolio/evidence.en.md#data-forge">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Repository</a></sub></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#chat-lab"><img src="docs/assets/cards/chat-lab.webp" width="100%" alt="Two configurations responding to the same prompt in Chat Lab"></a><h3>Chat Lab</h3><p><strong>Personal portfolio</strong> · Reproducible application</p><p>Compare two AI configurations using the same input and keep their responses for review.</p><p><strong><a href="portfolio/evidence.en.md#chat-lab">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repository</a></sub></p></td>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#tolari"><img src="docs/assets/cards/tolari.webp" width="100%" alt="Tolari home page showing tools and guided workflows in Spanish"></a><h3>Tolari</h3><p><strong>OMNARA S.A.S.</strong> · Live product</p><p>A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations.</p><p><strong><a href="https://tolari.dev/">English directory</a></strong><br><sub><a href="portfolio/evidence.en.md#tolari">Read the case study</a></sub></p></td>
+</tr>
+</table>
 
-**Application and demo · OMNARA S.A.S.**
+### Simulator and notebooks
 
-Plans routes along real streets and lets families track their assigned vehicle in real time. Tests cover GPS isolation and HTTP recovery. CI passed on a249034. [Repository](https://github.com/JuanCarlosBarronLopez/SchoolTrack) · [Case study](portfolio/evidence.en.md#schooltrack)
-
-<img src="docs/assets/cards/schooltrack.webp" width="404" height="256" alt="SchoolTrack map showing a street route and its directions">
-
-### Data Forge
-
-**Reproducible application · OMNARA S.A.S.**
-
-Manage MySQL schemas, edit records and export data from a web console. Schema-driven forms, a read-only SQL console and a successful CI run on 6629fd9. [Repository](https://github.com/JuanCarlosBarronLopez/DataForge) · [Case study](portfolio/evidence.en.md#data-forge)
-
-<img src="docs/assets/cards/data-forge.webp" width="404" height="256" alt="Data Forge SQL editor and table catalog">
-
-### Chat Lab
-
-**Reproducible application · Personal portfolio**
-
-Compare two AI configurations using the same input and keep their responses for review. Provider catalogs, manual model selection by ID, an Ollama connector, and integration tests. [Repository](https://github.com/JuanCarlosBarronLopez/ChatBot) · [Case study](portfolio/evidence.en.md#chat-lab)
-
-<img src="docs/assets/cards/chat-lab.webp" width="404" height="256" alt="Two configurations responding to the same prompt in Chat Lab">
-
-### Tolari
-
-**Live product · OMNARA S.A.S.**
-
-A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations. On 8 December 2026, the catalog contained 378 tools across 14 platforms. [English directory](https://tolari.dev/) · [Case study](portfolio/evidence.en.md#tolari)
-
-<img src="docs/assets/cards/tolari.webp" width="404" height="256" alt="Tolari home page showing tools and guided workflows in Spanish">
-
-More notebooks · [Hill Climbing](portfolio/evidence.en.md#hill-climbing) · [Handwritten digit recognition](portfolio/evidence.en.md#handwritten-digit-recognition) · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) · [Customer segmentation](portfolio/evidence.en.md#customer-segmentation)
+- [Hill Climbing](portfolio/evidence.en.md#hill-climbing)
+- [Handwritten digit recognition](portfolio/evidence.en.md#handwritten-digit-recognition)
+- [Warehouse robot](portfolio/evidence.en.md#warehouse-robot)
+- [Customer segmentation](portfolio/evidence.en.md#customer-segmentation)
 
 ## Results and evidence
 
@@ -76,7 +61,7 @@ More notebooks · [Hill Climbing](portfolio/evidence.en.md#hill-climbing) · [Ha
 
 ## Experience and OMNARA
 
-- **Founder and developer · OMNARA S.A.S.**. I founded OMNARA S.A.S., where I develop web products. For Tolari, I designed the catalog and guided workflows and published both language versions.
+- **Founder and developer · OMNARA S.A.S.**. I founded OMNARA S.A.S. to develop web products. For Tolari, I organized the catalog around the tasks people need to complete, designed the guided workflows and published the site in both Spanish and English.
 - **Professional placement at OMNARA · Four months**. I implemented Python and n8n automations and an internal workflow that routed tasks to a general or specialist model. I defined inputs and routing criteria, integrated the components, and verified each stage.
 - **Independent applications and reproducible labs**. I built Chat Lab to compare model configurations using shared inputs. I also implemented heuristic search, classification, clustering, and reinforcement learning in reproducible projects with documented conditions and results.
 
@@ -91,7 +76,8 @@ More notebooks · [Hill Climbing](portfolio/evidence.en.md#hill-climbing) · [Ha
 - **Infrastructure, cloud, and delivery.** I prepare reproducible environments and web deployments and distinguish hands-on services from coursework. Docker Compose, GitHub Actions, Linux, Cloudflare Workers.
 - **Automation, product, and collaboration.** I turn repeatable tasks into software workflows and organize delivery around concrete user needs. n8n, Web APIs, Scrum, Enterprise Design Thinking.
 
-[Browse technologies and evidence by area](portfolio/STACK_PROFESIONAL_EN.md) · [Open the explorer on GitHub Pages](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/#stack)
+- [Browse technologies and evidence by area](portfolio/STACK_PROFESIONAL_EN.md)
+- [Open the explorer on GitHub Pages](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/#stack)
 
 ## Engineering workflow
 
@@ -128,4 +114,6 @@ Information Technology and Digital Innovation Engineering, in progress at Univer
 
 ## Contact
 
-Let’s talk about software development, backend work or applied AI. [LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [GitHub](https://github.com/JuanCarlosBarronLopez) · [Portfolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/)
+I’d like to contribute to teams building applications, maintaining services or integrating AI into their products.
+
+**[Contact me on LinkedIn](https://www.linkedin.com/in/juancarlos-barron/)**

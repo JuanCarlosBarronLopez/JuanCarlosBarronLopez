@@ -11,7 +11,18 @@
 
 [![Abrir portafolio](https://img.shields.io/badge/Portafolio-interactivo-59407E?style=flat-square)](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Carlos%20Barr%C3%B3n-2268A4?style=flat-square)](https://www.linkedin.com/in/juancarlos-barron/)
 
-[Proyectos](#repositorios) · [Competencias](#enfoque-técnico) · [Stack](#stack) · [Trayectoria](#experiencia) · [Credenciales](#certificaciones-y-formación) · [Entregas](#resultados) · [English](README.en.md)
+<table>
+<tr>
+<td width="50%"><strong><a href="#repositorios">Proyectos</a></strong><br>Aplicaciones, casos técnicos y cuadernos</td>
+<td width="50%"><strong><a href="#stack">Stack técnico</a></strong><br>Herramientas en código público y práctica adicional</td>
+</tr>
+<tr>
+<td><strong><a href="#experiencia">Trayectoria</a></strong><br>OMNARA S.A.S., estadía y formación</td>
+<td><strong><a href="#resultados">Entregas</a></strong><br>Código versionado, CI y demos</td>
+</tr>
+</table>
+
+[Read in English](README.en.md)
 
 </div>
 
@@ -19,13 +30,13 @@
 
 ## Sobre mí
 
-Soy desarrollador de software. Me gusta entender cómo está hecha una aplicación antes de cambiarla. Si algo falla, empiezo por reproducirlo y sigo el recorrido de los datos para encontrar el origen del problema.
+Trabajo en **desarrollo de software e ingeniería de IA aplicada**. Construyo aplicaciones web y APIs, e integro modelos cuando ayudan a resolver una tarea concreta. Para llevar esa función a una aplicación, defino qué datos recibe el modelo, qué permisos necesita y cómo debe continuar el flujo si un servicio falla. Ahí confluyen mi trabajo de desarrollo y mis bases en arquitectura y seguridad.
 
-También trabajo en integraciones de IA. Me interesa tanto conectar un modelo como decidir cómo debería responder la aplicación si ese proveedor deja de estar disponible. Quiero seguir creciendo en ingeniería de IA aplicada con bases en arquitectura de software y seguridad.
+Ese mismo criterio me sirve para mantener lo que ya funciona. Cuando algo falla, reproduzco el problema, sigo el recorrido de la petición y compruebo el cambio con una prueba o con pasos que otra persona pueda repetir. Me interesa participar en todo ese recorrido, desde entender el problema hasta dejar una aplicación que se pueda seguir mejorando.
 
 ## Repositorios
 
-**[Software y producto](#software-y-producto) · [IA aplicada](#ia-aplicada) · [Algoritmos y datos](#algoritmos-y-datos) · [Calidad y seguridad](#calidad-y-seguridad)**
+En estas aplicaciones puedes ver cómo recupero un flujo en tiempo real, cómo separo permisos en una consola de datos y cómo conecto varios proveedores de IA a una misma interfaz.
 
 <table>
 <tr>
@@ -33,17 +44,17 @@ También trabajo en integraciones de IA. Me interesa tanto conectar un modelo co
 <a href="portfolio/evidencia.md#schooltrack"><img src="docs/assets/cards/schooltrack.webp" width="100%" alt="SchoolTrack muestra una ruta por calles, sus paradas y el tiempo estimado"></a>
 <h3>SchoolTrack</h3>
 <p><strong>OMNARA S.A.S.</strong> · Transporte escolar</p>
-<p>Integré rutas sobre calles y seguimiento en vivo. Cada familia puede ver su unidad y el mapa recupera la última posición si se corta la conexión.</p>
+<p>Integré rutas por calles y seguimiento en vivo. Cada familia recibe la ubicación de su unidad y el mapa recupera por HTTP la última posición si se corta la conexión.</p>
 <p><sub>JavaScript · Vue · Express · MongoDB · Socket.IO</sub></p>
-<p><a href="portfolio/evidencia.md#schooltrack">Caso técnico</a> · <a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Repositorio</a></p>
+<p><strong><a href="portfolio/evidencia.md#schooltrack">Leer el caso técnico</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Ver repositorio</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="portfolio/evidencia.md#data-forge"><img src="docs/assets/cards/data-forge.webp" width="100%" alt="Consola SQL y catálogo de tablas de Data Forge"></a>
 <h3>Data Forge</h3>
 <p><strong>OMNARA S.A.S.</strong> · Administración de datos</p>
-<p>Diseñé formularios que se adaptan al esquema de MySQL y separé la consola de consultas de las operaciones que modifican datos.</p>
+<p>Hice que la interfaz genere formularios a partir de cada tabla de MySQL. La consola de consultas tiene una conexión de lectura separada del flujo que edita registros.</p>
 <p><sub>PHP · PDO · MySQL · PHPUnit · Docker Compose</sub></p>
-<p><a href="portfolio/evidencia.md#data-forge">Caso técnico</a> · <a href="https://github.com/JuanCarlosBarronLopez/DataForge">Repositorio</a></p>
+<p><strong><a href="portfolio/evidencia.md#data-forge">Leer el caso técnico</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Ver repositorio</a></sub></p>
 </td>
 </tr>
 <tr>
@@ -51,28 +62,38 @@ También trabajo en integraciones de IA. Me interesa tanto conectar un modelo co
 <a href="portfolio/evidencia.md#chat-lab"><img src="docs/assets/cards/chat-lab.webp" width="100%" alt="Chat Lab muestra dos respuestas a la misma entrada"></a>
 <h3>Chat Lab</h3>
 <p><strong>Proyecto independiente</strong> · Integración de modelos</p>
-<p>Implementé adaptadores para consultar catálogos de distintos proveedores y comparar dos configuraciones de IA con el mismo mensaje.</p>
+<p>Diseñé una forma de cambiar de proveedor, buscar un modelo o añadirlo por ID. Los adaptadores permiten enviar el mismo mensaje a dos configuraciones y revisar ambas respuestas.</p>
 <p><sub>TypeScript · Next.js · APIs de modelos · Ollama · Vitest</sub></p>
-<p><a href="portfolio/evidencia.md#chat-lab">Caso técnico</a> · <a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repositorio</a></p>
+<p><strong><a href="portfolio/evidencia.md#chat-lab">Leer el caso técnico</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Ver repositorio</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://tolari.dev/es/"><img src="docs/assets/cards/tolari.webp" width="100%" alt="Portada en español de Tolari con su buscador y herramientas por tarea"></a>
 <h3>Tolari</h3>
 <p><strong>OMNARA S.A.S.</strong> · Producto publicado</p>
-<p>Diseñé y publiqué un catálogo bilingüe que guía tareas como convertir fotos en páginas, combinarlas y comprimir el PDF resultante.</p>
+<p>Diseñé y publiqué el catálogo bilingüe alrededor de tareas. Para enviar un único PDF, una persona puede convertir sus fotos, reunirlas y comprimir el resultado desde el navegador.</p>
 <p><sub>JavaScript · Web APIs · Cloudflare Workers</sub></p>
-<p><a href="https://tolari.dev/es/">Probar Tolari</a> · <a href="portfolio/evidencia.md#tolari">Caso técnico</a></p>
+<p><strong><a href="https://tolari.dev/es/">Probar Tolari</a></strong><br><sub><a href="portfolio/evidencia.md#tolari">Leer el caso técnico</a></sub></p>
 </td>
 </tr>
 </table>
 
 ### Software y producto
 
-[Planificación de rutas y recuperación del seguimiento](portfolio/evidencia.md#schooltrack) · [Formularios generados desde un esquema MySQL](portfolio/evidencia.md#data-forge) · [Diseño y publicación de un catálogo bilingüe](portfolio/evidencia.md#tolari)
+En estas aplicaciones me ocupé de que la interfaz reflejara lo que efectivamente puede hacer el sistema. Eso va desde mostrar una ubicación solo a la cuenta autorizada hasta generar un formulario que respete el esquema de la base de datos.
+
+| Si quieres revisar | Empieza por |
+| :--- | :--- |
+| Qué ocurre con la ubicación cuando se interrumpe la conexión | [SchoolTrack y su vía de recuperación](portfolio/evidencia.md#schooltrack) |
+| Cómo pasé del esquema MySQL a una interfaz de edición | [Data Forge y sus formularios por tabla](portfolio/evidencia.md#data-forge) |
+| Cómo organicé muchas herramientas alrededor de una tarea | [El catálogo bilingüe de Tolari](portfolio/evidencia.md#tolari) |
 
 ### IA aplicada
 
-[Adaptadores de proveedor y comparación de configuraciones](portfolio/evidencia.md#chat-lab) · [Clasificación de imágenes y análisis de errores](portfolio/evidencia.md#reconocimiento-de-dígitos) · [Aprendizaje por refuerzo en cuadrículas](portfolio/evidencia.md#robot-de-almacén)
+Trabajo con IA desde la integración y desde la experimentación. En **Chat Lab** me ocupé de conectar proveedores y comparar respuestas dentro de una aplicación. En los cuadernos fijé las condiciones de prueba para ver qué cambiaba al usar otros modelos, datos o reglas de aprendizaje.
+
+- **[Integración de modelos en Chat Lab](portfolio/evidencia.md#chat-lab)**. Adaptadores, catálogos y ejecución local con Ollama.
+- **[Clasificación de imágenes](portfolio/evidencia.md#reconocimiento-de-dígitos)**. Comparación de tres modelos y análisis de los errores.
+- **[Aprendizaje por refuerzo](portfolio/evidencia.md#robot-de-almacén)**. Rutas en dos cuadrículas, comprobadas con búsqueda en anchura.
 
 ### Algoritmos y datos
 
@@ -94,7 +115,9 @@ También trabajo en integraciones de IA. Me interesa tanto conectar un modelo co
 
 ## Enfoque técnico
 
-| Competencia | Qué puedes revisar |
+Cuando diseño una función, reviso qué datos necesita, quién debe poder acceder a ellos y cómo debe responder si algo se interrumpe. Estas son las decisiones que puedes seguir en el código y los casos.
+
+| Competencia | Decisión que puedes revisar |
 | :--- | :--- |
 | Desarrollo y mantenimiento | [Cómo Data Forge genera formularios a partir de un esquema MySQL](portfolio/evidencia.md#data-forge) |
 | Ingeniería de IA | [Cómo Chat Lab conecta proveedores remotos y modelos locales](portfolio/evidencia.md#chat-lab) |
@@ -103,15 +126,19 @@ También trabajo en integraciones de IA. Me interesa tanto conectar un modelo co
 | Datos, algoritmos y grafos | [Cómo comparo búsquedas y compruebo recorridos](#algoritmos-y-datos) |
 | Calidad y entrega | [Cambios versionados, pruebas automatizadas y una aplicación publicada](#resultados) |
 
-[Explorar el mapa interactivo de competencias](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#enfoque)
+**[Abrir el mapa interactivo de competencias](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#enfoque)**
 
 ## Calidad y seguridad
 
-En SchoolTrack, cada familia debía recibir únicamente la ubicación de la unidad asignada. Restringí esa suscripción y añadí una vía para recuperar la última posición guardada cuando se corta la conexión en vivo. Las pruebas del servidor comprueban por separado los permisos del canal y la consulta de la posición por HTTP.
+Para que una familia pueda seguir su transporte, SchoolTrack tiene que resolver dos problemas a la vez. La cuenta debe recibir la ubicación de su unidad y el mapa debe poder recuperar la última posición si se interrumpe la conexión. Restringí la suscripción y conecté la consulta por HTTP con el estado guardado. Las pruebas del servidor comprueban cada comportamiento por separado.
 
-[Leer las pruebas del servidor](https://github.com/JuanCarlosBarronLopez/SchoolTrack/blob/a24903455c37868b37a4284fd125e0e77bf621f9/backend/tests/websockets.test.js) · [Ver el cambio completo](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169)
+| Cambio | Comprobación |
+| :--- | :--- |
+| [Permisos y recuperación del seguimiento](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) | [Pruebas del canal en vivo y de la consulta HTTP](https://github.com/JuanCarlosBarronLopez/SchoolTrack/blob/a24903455c37868b37a4284fd125e0e77bf621f9/backend/tests/websockets.test.js) |
 
 ## Stack
+
+Organizo las herramientas según la parte del sistema que resuelven. Las de esta tabla tienen ejemplos en los repositorios públicos. Más abajo está la práctica adicional con lenguajes, grafos, automatización e infraestructura.
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=js,ts,python,php,vue,react,nextjs,express&amp;theme=dark" width="376" height="44" alt="JavaScript, TypeScript, Python, PHP, Vue, React, Next.js y Express">
@@ -136,25 +163,31 @@ En SchoolTrack, cada familia debía recibir únicamente la ubicación de la unid
 
 </details>
 
-[Ver el stack completo y sus referencias](portfolio/STACK_PROFESIONAL_ES.md) · [Buscar por tecnología](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#explorador)
+| Para consultar | Para buscar |
+| :--- | :--- |
+| [Stack con ejemplos y referencias](portfolio/STACK_PROFESIONAL_ES.md) | [Explorador por tecnología y evidencia](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#explorador) |
 
 ## Experiencia
 
 ### OMNARA S.A.S. · Fundador y desarrollador
 
-Fundé OMNARA S.A.S., donde desarrollo productos web. En Tolari diseñé el catálogo y los recorridos por tarea, y me encargué de publicar la versión bilingüe. [Ver mi aportación en Tolari](portfolio/evidencia.md#tolari)
+Fundé **OMNARA S.A.S.** para desarrollar productos web. En Tolari organicé el catálogo a partir de las tareas que una persona quiere completar, diseñé los recorridos y publiqué el sitio en español e inglés. Ese trabajo reunió diseño de producto, implementación web y despliegue en Cloudflare Workers.
+
+[Ver mi aportación en Tolari](portfolio/evidencia.md#tolari)
 
 ### Estadía profesional · Cuatro meses en OMNARA
 
-Desarrollé automatizaciones internas con Python y n8n. En uno de los flujos definí las reglas para enviar cada tarea a un modelo general o a uno especializado, y comprobé el funcionamiento de sus etapas.
+En la estadía desarrollé automatizaciones internas con Python y n8n. Uno de los flujos recibía una tarea y la derivaba a un modelo general o especializado. Definí las reglas de selección, conecté sus etapas y comprobé el funcionamiento del flujo.
 
 ### Desarrollo independiente
 
-En mis proyectos independientes trabajo con integración de modelos, búsqueda y análisis de datos. Documento cómo ejecutar los ejemplos y qué condiciones afectan los resultados. [Ver los casos técnicos](portfolio/evidencia.md)
+En mis proyectos independientes construyo integraciones de modelos y preparo experimentos de búsqueda y análisis de datos. Documento la entrada, la configuración y cómo repetir cada ejemplo para que sea posible revisar el resultado.
 
 ## Cómo trabajo
 
-Uso Codex y OpenCode para localizar el código que interviene en un problema y explorar casos de prueba. Antes de integrar una propuesta, reviso los cambios en Git y vuelvo a ejecutar el caso que quería corregir. Dejo los pasos de reproducción y las decisiones necesarias para que otra persona pueda revisar el cambio.
+**Primero defino qué comportamiento quiero cambiar.** Uso Codex y OpenCode para localizar el código implicado, explorar alternativas y proponer casos de prueba. Cuando una propuesta toca permisos o datos, reviso también qué otras partes del sistema dependen de ese flujo.
+
+Antes de integrarla, reviso el cambio en Git, repito el caso que motivó el trabajo y compruebo las rutas afectadas. En la documentación dejo el motivo del cambio y los pasos para reproducirlo.
 
 ## Certificaciones y formación
 
@@ -197,19 +230,21 @@ Uso Codex y OpenCode para localizar el código que interviene en un problema y e
 
 ### Entregas implementadas
 
-| Entrega | Evidencia directa |
-| :--- | :--- |
-| SchoolTrack | [Cambio de seguimiento y acceso](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) · [Ejecución de CI](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209) |
-| Data Forge | [Consola SQL de lectura](https://github.com/JuanCarlosBarronLopez/DataForge/commit/0e7c2f0da9494a07e4444c013ef2368c8d96e081) · [Ejecución de CI](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991) |
-| Chat Lab | [Integración de proveedores](https://github.com/JuanCarlosBarronLopez/ChatBot/commit/1200da50aafcbbff12cf766211062d03cf0c5a7a) · [Suite de pruebas](https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/tests) |
-| Tolari | [Producto publicado](https://tolari.dev/es/) · [Alcance del catálogo y demostraciones](portfolio/evidencia.md#tolari) |
+Aquí puedes abrir un cambio concreto y comprobarlo en el código, en las pruebas o en el producto publicado.
 
-[Ver las gráficas y las condiciones de los experimentos](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#resultados-laboratorios)
+| Entrega | Cambio o producto | Comprobación |
+| :--- | :--- | :--- |
+| SchoolTrack | [Cambio de seguimiento y acceso](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) | [Ejecución de CI](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209) |
+| Data Forge | [Consola SQL de lectura](https://github.com/JuanCarlosBarronLopez/DataForge/commit/0e7c2f0da9494a07e4444c013ef2368c8d96e081) | [Ejecución de CI](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991) |
+| Chat Lab | [Integración de proveedores](https://github.com/JuanCarlosBarronLopez/ChatBot/commit/1200da50aafcbbff12cf766211062d03cf0c5a7a) | [Suite de pruebas](https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/tests) |
+| Tolari | [Producto publicado](https://tolari.dev/es/) | [Alcance del catálogo y demostraciones](portfolio/evidencia.md#tolari) |
+
+**[Ver gráficas y condiciones de los experimentos](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#resultados-laboratorios)**
 
 ---
 
 ## Contacto
 
-Me interesa conversar con equipos que desarrollan aplicaciones web, mantienen servicios o integran IA en sus productos.
+Me interesa contribuir a equipos que desarrollan aplicaciones, mantienen servicios o llevan la IA a sus productos.
 
-[Escríbeme en LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [Portafolio web](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) · [Ver mis casos técnicos](portfolio/evidencia.md)
+**[Escríbeme en LinkedIn](https://www.linkedin.com/in/juancarlos-barron/)**
