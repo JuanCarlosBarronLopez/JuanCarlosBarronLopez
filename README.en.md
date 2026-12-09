@@ -22,13 +22,15 @@ I’m a software developer and founder of OMNARA S.A.S. I work from requirements
 
 Compare two AI configurations using the same input and keep their responses for review. Provider-specific catalogs, Ollama support and integration tests. [Repository](https://github.com/JuanCarlosBarronLopez/ChatBot) · [Case study](portfolio/evidence.en.md#chat-lab)
 
+<img src="docs/assets/cards/chat-lab.webp" width="404" height="256" alt="Actual Chat Lab screen comparing two configurations side by side">
+
 ### Tolari
 
 **Live product · OMNARA S.A.S.**
 
 Browser tools for common file, data and calculation tasks without installing an app. 378 tools, 14 platforms and 3 featured workflows in the reviewed directory. [English directory](https://tolari.dev/) · [Case study](portfolio/evidence.en.md#tolari)
 
-<img src="docs/assets/cards/chat-lab.webp" width="404" height="256" alt="Actual Chat Lab screen comparing two configurations side by side"> <img src="docs/assets/cards/tolari.webp" width="404" height="256" alt="Tolari home page showing tools and guided workflows in Spanish">
+<img src="docs/assets/cards/tolari.webp" width="404" height="256" alt="Tolari home page showing tools and guided workflows in Spanish">
 
 ### Data Forge
 
@@ -36,11 +38,15 @@ Browser tools for common file, data and calculation tasks without installing an 
 
 Manage MySQL schemas, edit records and export data from a web console. Schema-driven forms, a read-only SQL console and a successful CI run on 6629fd9. [Repository](https://github.com/JuanCarlosBarronLopez/DataForge) · [Case study](portfolio/evidence.en.md#data-forge)
 
+<img src="docs/assets/cards/data-forge.webp" width="404" height="256" alt="Data Forge SQL editor and table catalog">
+
 ### SchoolTrack
 
 **Application and demo · OMNARA S.A.S.**
 
 Plan along the street network and let each family track its assigned vehicle. Tests cover GPS isolation and HTTP recovery. CI passed on a249034. [Repository](https://github.com/JuanCarlosBarronLopez/SchoolTrack) · [Case study](portfolio/evidence.en.md#schooltrack)
+
+<img src="docs/assets/cards/schooltrack.webp" width="404" height="256" alt="SchoolTrack map showing a street route and its directions">
 
 ### Hill Climbing
 
@@ -82,15 +88,22 @@ More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) ·
 
 ## Experience and OMNARA
 
-- **Founder and developer · OMNARA S.A.S.**. I define requirements, select technologies and work on architecture, implementation, security, testing and delivery. I deployed Tolari and work on its maintenance. Data Forge and SchoolTrack show data, access and integration decisions in public code.
-- **Professional placement · Four months**. I worked individually on Python and n8n automations and an internal orchestration prototype. The workflow separated general work from tasks that called for a specialist model. My work covered design, implementation and review.
+- **Founder and developer · OMNARA S.A.S.**. I turn product needs into requirements, designs, and verifiable releases. My work covers architecture, implementation, security, and maintenance. For Tolari I organized tools and workflows, prepared deployment, and continue improving the product. Data Forge and SchoolTrack show my work on data access and system integration.
+- **Professional placement at OMNARA · Four months**. I independently built Python and n8n automations and an internal prototype that routed tasks to a general or specialist model based on the work and cost. I defined the workflow, integrated components, and reviewed the results.
+- **Independent development and AI labs**. I built tools for comparing AI configurations and experimented with heuristic search, classification, clustering, and reinforcement learning. I record experimental conditions and make the results and limitations visible.
 
 ## Technical stack
 
-- **Programming and independent practice**. Independent programming practice in Python, C# and C++. JavaScript and TypeScript for applications and automation, with HTML, CSS and PHP in web work.
-- **Technologies in public projects**. React, Next.js, Vue, Pinia, Vite, Node.js, Express and PHP/PDO. MySQL, MongoDB, optional Redis, REST, WebSockets, SSE and GeoJSON. pandas, NumPy, scikit-learn and Colab in the notebooks.
-- **Prototypes and local practice**. FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Neo4j, Cypher and Cytoscape.js. Python and n8n automation. Power BI for data preparation and transformation.
-- **Operations and verification**. Git, Playwright, Postman, Linux, Docker Compose and domain and TLS configuration. The repositories include GitHub Actions workflows and Jest, Vitest and PHPUnit suites. AWS coursework and Kubernetes fundamentals, with familiarity in Firebase, Supabase and Dart.
+- **Software development and maintenance.** I build applications and services, diagnose defects, and verify changes in new and existing systems. Python, TypeScript, C#, C++, React, Vue.
+- **Applied AI engineering.** I integrate models, design comparisons, and define the context and tools available to each task. Ollama, MCP, Codex, OpenCode, n8n.
+- **Architecture and integration.** I define component boundaries and contracts and design how a service recovers from dependency failures. REST, Socket.IO, SSE, OSRM.
+- **Security, quality, and verification.** I verify server-side permissions, access boundaries, and behavior with invalid inputs. CSRF, JWT, PHPUnit, Vitest, Playwright.
+- **Data, measurement, and graphs.** I model data, compare alternatives, and document what each test dataset can support. MySQL, MongoDB, Neo4j, Cypher, Power BI.
+- **Algorithms and machine learning.** I use data structures and reproducible experiments to explain algorithm behavior. A*, BFS, scikit-learn, Q-learning.
+- **Infrastructure, cloud, and delivery.** I prepare reproducible environments and web deployments and distinguish hands-on services from coursework. Docker Compose, GitHub Actions, Linux, Cloudflare Workers.
+- **Automation, product, and collaboration.** I turn repeatable tasks into software workflows and organize delivery around concrete user needs. n8n, Web APIs, Scrum, Enterprise Design Thinking.
+
+[Browse technologies and evidence by area](portfolio/STACK_PROFESIONAL_EN.md) · [Open the explorer on GitHub Pages](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/#stack)
 
 ## Engineering workflow
 
@@ -104,14 +117,26 @@ More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) ·
 
 Information Technology and Digital Innovation Engineering, in progress at Universidad Tecnológica de San Juan del Río, with prior technical coursework in multiplatform software development. Expected graduation April 2028. Native Spanish and self-reported B1 English.
 
-- **Scrum Fundamentals Certified (SFC).** SCRUMstudy · 2026 · Certification.
-- **Enterprise Design Thinking Practitioner.** IBM SkillsBuild · 2026 · Badge.
-- **Python Essentials 1 y 2 / Fundamentos de Linux.** Cisco Networking Academy · 2025 · Courses.
-- **API Beginner Learning Path.** Postman Academy · 2026 · Course.
-- **AWS Cloud Practitioner Essentials.** AWS Training and Certification · 2026 · Course.
-- **Innovation Through Design: Think, Make, Break, Repeat.** The University of Sydney / Coursera · 2025 · Course.
+- **Scrum Fundamentals Certified (SFC).** SCRUMstudy · Certification · 2026.
+- **Enterprise Design Thinking Practitioner.** IBM SkillsBuild · Badge · 2026.
+- **Fundamentos de Python 1.** Cisco Networking Academy · Course · 2025.
+- **Python Essentials 2.** Cisco Networking Academy · Course · 2025.
+- **Fundamentos de Linux.** Cisco Networking Academy · Course · 2025.
+- **API Beginner Learning Path.** Postman Academy · Course · 2026.
+- **AWS Cloud Practitioner Essentials.** AWS Training and Certification · Course · 2026.
+- **Innovation Through Design: Think, Make, Break, Repeat.** The University of Sydney / Coursera · Course · 2025.
 
-Additional coursework in responsible prompting, ChatGPT fundamentals, AI and productivity, and Microsoft 365 Copilot.
+<details>
+
+<summary>Additional coursework</summary>
+
+- **Python.** Course · 2025.
+- **Fundamentos de ChatGPT.** Course · 2025.
+- **Prompting responsable: maximiza la IA en tu negocio.** Course · 2025.
+- **Copilot: domina la IA en Microsoft 365.** Course · 2025.
+- **Google: Inteligencia Artificial y productividad.** Course · 2025.
+
+</details>
 
 ## Contact
 

@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "software",
+    "tier": "core",
+    "title": [
+      "Desarrollo y mantenimiento",
+      "Software development and maintenance"
+    ],
+    "summary": [
+      "Construyo aplicaciones y servicios, depuro fallos y valido cambios en sistemas nuevos y existentes.",
+      "I build applications and services, diagnose defects, and verify changes in new and existing systems."
+    ],
+    "items": [
+      {
+        "id": "web-app",
+        "status": "project",
+        "title": [
+          "Aplicaciones web y APIs",
+          "Web applications and APIs"
+        ],
+        "body": [
+          "Desarrollo interfaces, rutas HTTP y flujos de datos entre frontend y backend.",
+          "I build interfaces, HTTP endpoints, and data flows between frontend and backend."
+        ],
+        "tech": [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "Next.js",
+          "Vue",
+          "Pinia",
+          "Vite",
+          "Node.js",
+          "Express",
+          "PHP",
+          "HTML",
+          "CSS"
+        ],
+        "cases": [
+          "chat-lab",
+          "schooltrack",
+          "data-forge"
+        ]
+      },
+      {
+        "id": "programming",
+        "status": "practice",
+        "title": [
+          "Programación y fundamentos",
+          "Programming fundamentals"
+        ],
+        "body": [
+          "Uso Python para automatización y algoritmos. Practico programación estructurada y orientada a objetos en C# y C++.",
+          "I use Python for automation and algorithms and practice structured and object-oriented programming in C# and C++."
+        ],
+        "tech": [
+          "Python",
+          "C#",
+          "C++"
+        ],
+        "cases": []
+      },
+      {
+        "id": "maintenance",
+        "status": "project",
+        "title": [
+          "Depuración y mantenimiento",
+          "Debugging and maintenance"
+        ],
+        "body": [
+          "Reproduzco fallos y compruebo por separado el componente, la integración y la experiencia de uso.",
+          "I reproduce defects and check the component, integration, and user flow separately."
+        ],
+        "tech": [
+          "Git",
+          "Vitest",
+          "Playwright"
+        ],
+        "cases": [
+          "chat-lab",
+          "schooltrack"
+        ]
+      },
+      {
+        "id": "cross-platform",
+        "status": "foundation",
+        "title": [
+          "Desarrollo multiplataforma",
+          "Cross-platform development"
+        ],
+        "body": [
+          "Tengo formación universitaria en aplicaciones web y móviles, además de familiaridad con Dart.",
+          "My degree pathway includes web and mobile applications, and I am familiar with Dart."
+        ],
+        "tech": [
+          "Dart",
+          "HTML",
+          "CSS"
+        ],
+        "cases": []
+      },
+      {
+        "id": "accessibility",
+        "status": "project",
+        "title": [
+          "Accesibilidad e internacionalización",
+          "Accessibility and internationalization"
+        ],
+        "body": [
+          "Organizo contenido bilingüe y estructuro páginas públicas que se pueden consultar sin JavaScript. Reviso la navegación con teclado en el portafolio.",
+          "I organize bilingual content and structure public pages that remain readable without JavaScript. I check keyboard navigation on the portfolio."
+        ],
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Playwright"
+        ],
+        "cases": [
+          "tolari"
+        ]
+      },
+      {
+        "id": "desktop-mobile",
+        "status": "practice",
+        "title": [
+          "Escritorio, móvil y consola",
+          "Desktop, mobile, and command line"
+        ],
+        "body": [
+          "He trabajado en aplicaciones de escritorio, móviles y de consola además de sistemas web. Mantengo los casos reproducibles centrados en las implementaciones que se pueden revisar.",
+          "I have worked on desktop, mobile, and command-line apps alongside web systems. My reproducible case studies focus on implementations that can be reviewed."
+        ],
+        "tech": [
+          "C#",
+          "C++",
+          "Dart",
+          "Python"
+        ],
+        "cases": []
+      }
+    ],
+    "featured_tools": [
+      "Python",
+      "TypeScript",
+      "C#",
+      "C++",
+      "React",
+      "Vue"
+    ]
+  },
+  {
+    "id": "ai",
+    "tier": "core",
+    "title": [
+      "Ingeniería de IA aplicada",
+      "Applied AI engineering"
+    ],
+    "summary": [
+      "Integro modelos, preparo comparaciones y delimito qué contexto y herramientas recibe cada tarea.",
+      "I integrate models, design comparisons, and define the context and tools available to each task."
+    ],
+    "items": [
+      {
+        "id": "model-catalog",
+        "status": "project",
+        "title": [
+          "Catálogos e integración de modelos",
+          "Model catalogs and integration"
+        ],
+        "body": [
+          "Normalizo catálogos, filtro modelos que no generan texto y conservo la entrada al comparar configuraciones.",
+          "I normalize catalogs, filter out models that do not generate text, and keep inputs fixed when comparing configurations."
+        ],
+        "tech": [
+          "TypeScript",
+          "Ollama",
+          "OpenRouter",
+          "Google Gemini",
+          "REST"
+        ],
+        "cases": [
+          "chat-lab"
+        ]
+      },
+      {
+        "id": "local-inference",
+        "status": "project",
+        "title": [
+          "Inferencia local y modos de ejecución",
+          "Local inference and execution modes"
+        ],
+        "body": [
+          "Integro un servidor de modelos local con un adaptador y distingo la demo con respuestas de ejemplo de la generación real.",
+          "I integrate a local model server through an adapter and distinguish sample demo replies from actual model generation."
+        ],
+        "tech": [
+          "Ollama",
+          "HTTP",
+          "Next.js"
+        ],
+        "cases": [
+          "chat-lab"
+        ]
+      },
+      {
+        "id": "agents",
+        "status": "practice",
+        "title": [
+          "Agentes, herramientas y contexto",
+          "Agents, tools, and context"
+        ],
+        "body": [
+          "Delimito tareas, permisos y fuentes. Configuro conexiones MCP, instrucciones persistentes y skills reutilizables para tareas de ingeniería.",
+          "I scope tasks, permissions, and sources. I configure MCP connections, persistent instructions, and reusable skills for engineering tasks."
+        ],
+        "tech": [
+          "MCP",
+          "Codex",
+          "OpenCode",
+          "Skills"
+        ],
+        "cases": []
+      },
+      {
+        "id": "orchestration",
+        "status": "practice",
+        "title": [
+          "Orquestación multimodelo",
+          "Multi-model orchestration"
+        ],
+        "body": [
+          "En la estadía prototipé la distribución entre trabajo general y modelos especializados, considerando capacidad y coste.",
+          "During my placement, I prototyped routing between general and specialist models, taking capability and cost into account."
+        ],
+        "tech": [
+          "Python",
+          "n8n",
+          "LLM APIs"
+        ],
+        "cases": []
+      },
+      {
+        "id": "assisted-dev",
+        "status": "assisted",
+        "title": [
+          "Implementación asistida y revisión",
+          "AI-assisted implementation and review"
+        ],
+        "body": [
+          "Defino criterios de aceptación, reviso diferencias y verifico cambios sugeridos por agentes antes de integrarlos.",
+          "I define acceptance criteria, review diffs, and verify agent-proposed changes before integration."
+        ],
+        "tech": [
+          "Codex",
+          "OpenCode",
+          "GitHub Copilot",
+          "Cursor",
+          "Antigravity",
+          "Git"
+        ],
+        "cases": []
+      },
+      {
+        "id": "evaluation",
+        "status": "project",
+        "title": [
+          "Evaluación A/B y límites de contexto",
+          "A/B evaluation and context limits"
+        ],
+        "body": [
+          "Conservo un mensaje común para comparar parámetros y recorto el historial enviado para acotar el contexto.",
+          "I use a shared prompt to compare configurations and bound the conversation context sent to the model."
+        ],
+        "tech": [
+          "TypeScript",
+          "Next.js",
+          "Vitest"
+        ],
+        "cases": [
+          "chat-lab"
+        ]
+      }
+    ],
+    "featured_tools": [
+      "Ollama",
+      "MCP",
+      "Codex",
+      "OpenCode",
+      "n8n"
+    ]
+  },
+  {
+    "id": "architecture",
+    "tier": "core",
+    "title": [
+      "Arquitectura e integración",
+      "Architecture and integration"
+    ],
+    "summary": [
+      "Delimito componentes y contratos, y diseño cómo se recupera un servicio cuando falla una dependencia.",
+      "I define component boundaries and contracts and design how a service recovers from dependency failures."
+    ],
+    "items": [
+      {
+        "id": "provider-adapters",
+        "status": "project",
+        "title": [
+          "Adaptadores de proveedor",
+          "Provider adapters"
+        ],
+        "body": [
+          "Centralizo diferencias entre proveedores detrás de un contrato de aplicación para poder cambiar la integración.",
+          "I keep provider differences behind an application-facing contract so integrations can be changed independently."
+        ],
+        "tech": [
+          "TypeScript",
+          "Node.js",
+          "REST"
+        ],
+        "cases": [
+          "chat-lab"
+        ]
+      },
+      {
+        "id": "pipeline",
+        "status": "project",
+        "title": [
+          "Capas, inyección y middleware",
+          "Layers, injection, and middleware"
+        ],
+        "body": [
+          "Separo rutas, políticas transversales, servicios y persistencia. Un contenedor resuelve dependencias en la aplicación PHP.",
+          "I separate routing, cross-cutting policies, services, and persistence. A container resolves dependencies in the PHP application."
+        ],
+        "tech": [
+          "PHP",
+          "PDO",
+          "Node.js",
+          "Express"
+        ],
+        "cases": [
+          "data-forge",
+          "schooltrack"
+        ]
+      },
+      {
+        "id": "realtime",
+        "status": "project",
+        "title": [
+          "Tiempo real y recuperación",
+          "Real-time updates and recovery"
+        ],
+        "body": [
+          "Combino eventos y consultas HTTP para retomar el seguimiento después de una desconexión.",
+          "I combine event delivery and HTTP queries to resume tracking after a disconnect."
+        ],
+        "tech": [
+          "Socket.IO",
+          "WebSockets",
+          "REST",
+          "SSE"
+        ],
+        "cases": [
+          "schooltrack",
+          "data-forge"
+        ]
+      },
+      {
+        "id": "routing",
+        "status": "project",
+        "title": [
+          "Rutas y datos geoespaciales",
+          "Routing and geospatial data"
+        ],
+        "body": [
+          "Integro cálculo de rutas por calles y valido la geometría antes de mostrarla a la familia.",
+          "I integrate road routing and validate the geometry before showing it to families."
+        ],
+        "tech": [
+          "OSRM",
+          "GeoJSON",
+          "OpenStreetMap"
+        ],
+        "cases": [
+          "schooltrack"
+        ]
+      },
+      {
+        "id": "api-contracts",
+        "status": "project",
+        "title": [
+          "Contratos HTTP e integración",
+          "HTTP contracts and integration"
+        ],
+        "body": [
+          "Valido entradas y respuestas externas y distingo en los flujos de integración los errores de datos de los fallos de servicio.",
+          "I validate requests and external responses and distinguish data errors from dependency failures."
+        ],
+        "tech": [
+          "HTTP",
+          "REST",
+          "JSON",
+          "TypeScript",
+          "Express"
+        ],
+        "cases": [
+          "chat-lab",
+          "schooltrack"
+        ]
+      },
+      {
+        "id": "requirements",
+        "status": "practice",
+        "title": [
+          "Requisitos y documentación técnica",
+          "Requirements and technical documentation"
+        ],
+        "body": [
+          "Convierto necesidades en criterios de aceptación, casos de prueba y decisiones que se pueden revisar durante el desarrollo.",
+          "I turn user needs into acceptance criteria, test cases, and design decisions that can be reviewed during development."
+        ],
+        "tech": [
+          "Git",
+          "Markdown",
+          "Historias de usuario"
+        ],
+        "cases": []
+      },
+      {
+        "id": "asynchronous-integrations",
+        "status": "practice",
+        "title": [
+          "Eventos y webhooks",
+          "Events and webhooks"
+        ],
+        "body": [
+          "Integro eventos HTTP en automatizaciones y separo las tareas de consulta, notificación y procesamiento.",
+          "I integrate HTTP events into automations and separate lookup, notification, and processing tasks."
+        ],
+        "tech": [
+          "Webhooks",
+          "HTTP",
+          "n8n"
+        ],
+        "cases": []
+      }
+    ],
+    "featured_tools": [
+      "REST",
+      "Socket.IO",
+      "SSE",
+      "OSRM"
+    ]
+  },
+  {
+    "id": "security",
+    "tier": "specialty",
+    "title": [
+      "Seguridad, calidad y verificación",
+      "Security, quality, and verification"
+    ],
+    "summary": [
+      "Compruebo permisos en el servidor, límites de acceso y comportamiento ante entradas inesperadas.",
+      "I verify server-side permissions, access boundaries, and behavior with invalid inputs."
+    ],
+    "items": [
+      {
+        "id": "scoped-access",
+        "status": "project",
+        "title": [
+          "Autorización por recurso",
+          "Resource-level authorization"
+        ],
+        "body": [
+          "Compruebo que usuarios autenticados solo consulten las ubicaciones y datos que les corresponden.",
+          "I verify that authenticated accounts can retrieve only locations and records they are allowed to see."
+        ],
+        "tech": [
+          "Express",
+          "Socket.IO",
+          "MongoDB",
+          "PHP"
+        ],
+        "cases": [
+          "schooltrack",
+          "data-forge"
+        ]
+      },
+      {
+        "id": "sessions",
+        "status": "project",
+        "title": [
+          "Autenticación y sesiones",
+          "Authentication and sessions"
+        ],
+        "body": [
+          "Modelo la sesión y su ciclo de vida e implemento controles de servidor para operaciones sensibles.",
+          "I model session lifetime and use server-side checks for sensitive operations."
+        ],
+        "tech": [
+          "JWT",
+          "PHP",
+          "Express",
+          "MongoDB"
+        ],
+        "cases": [
+          "schooltrack",
+          "data-forge"
+        ]
+      },
+      {
+        "id": "secure-sql",
+        "status": "project",
+        "title": [
+          "Controles de consultas y formularios",
+          "Query and form safeguards"
+        ],
+        "body": [
+          "Aplico consultas parametrizadas, roles de lectura y protección CSRF cuando corresponden al flujo.",
+          "I apply parameterized queries, read-only roles, and CSRF protection where the workflow calls for them."
+        ],
+        "tech": [
+          "PDO",
+          "MySQL",
+          "PHP",
+          "CSRF"
+        ],
+        "cases": [
+          "data-forge"
+        ]
+      },
+      {
+        "id": "rate-limit",
+        "status": "project",
+        "title": [
+          "Límites de intentos y errores",
+          "Rate limits and error handling"
+        ],
+        "body": [
+          "Centralizo límites de intentos y tratamiento de errores. La aplicación PHP contempla un respaldo de almacenamiento para los límites.",
+          "I centralize rate limits and error handling. The PHP application supports a fallback store for its rate limiter."
+        ],
+        "tech": [
+          "PHP",
+          "Redis",
+          "HTTP"
+        ],
+        "cases": [
+          "data-forge"
+        ]
+      },
+      {
+        "id": "testing",
+        "status": "project",
+        "title": [
+          "Pruebas y regresión",
+          "Testing and regression checks"
+        ],
+        "body": [
+          "Cubierto en repositorios con pruebas de unidad, integración e interfaz, más revisión de compilación y análisis estático según el proyecto.",
+          "Repositories cover unit, integration, and UI checks, with builds and static analysis where relevant."
+        ],
+        "tech": [
+          "PHPUnit",
+          "Jest",
+          "Vitest",
+          "pytest",
+          "Playwright",
+          "PHPStan"
+        ],
+        "cases": [
+          "data-forge",
+          "schooltrack",
+          "chat-lab",
+          "hill-climbing"
+        ]
+      },
+      {
+        "id": "ai-boundary",
+        "status": "practice",
+        "title": [
+          "Seguridad al usar agentes",
+          "Agent permissions and privacy"
+        ],
+        "body": [
+          "Reviso qué datos y herramientas necesita cada tarea, y uso alcances pequeños para poder validar y atribuir los cambios.",
+          "I review the data and tools each task needs and keep change scopes small enough to verify and attribute them."
+        ],
+        "tech": [
+          "MCP",
+          "Git"
+        ],
+        "cases": []
+      }
+    ],
+    "featured_tools": [
+      "CSRF",
+      "JWT",
+      "PHPUnit",
+      "Vitest",
+      "Playwright"
+    ]
+  },
+  {
+    "id": "data",
+    "tier": "specialty",
+    "title": [
+      "Datos, métricas y grafos",
+      "Data, measurement, and graphs"
+    ],
+    "summary": [
+      "Modelo datos, comparo alternativas y documento qué se puede concluir en cada conjunto de prueba.",
+      "I model data, compare alternatives, and document what each test dataset can support."
+    ],
+    "items": [
+      {
+        "id": "relational",
+        "status": "project",
+        "title": [
+          "Datos relacionales y metadatos",
+          "Relational data and schema metadata"
+        ],
+        "body": [
+          "Uso metadatos SQL para adaptar formularios al esquema y limitar operaciones en la capa de datos.",
+          "I use SQL schema metadata to build data-entry forms and constrain operations at the data layer."
+        ],
+        "tech": [
+          "MySQL",
+          "PDO",
+          "SQL"
+        ],
+        "cases": [
+          "data-forge"
+        ]
+      },
+      {
+        "id": "document-db",
+        "status": "project",
+        "title": [
+          "Persistencia documental",
+          "Document persistence"
+        ],
+        "body": [
+          "Modelo ubicaciones, rutas y sesiones con documentos e índices y represento relaciones según las consultas del sistema.",
+          "I model locations, routes, and sessions with documents and indexes and choose relationships around access patterns."
+        ],
+        "tech": [
+          "MongoDB",
+          "Mongoose"
+        ],
+        "cases": [
+          "schooltrack"
+        ]
+      },
+      {
+        "id": "graphs",
+        "status": "practice",
+        "title": [
+          "Modelado y recorrido de grafos",
+          "Graph modeling and traversal"
+        ],
+        "body": [
+          "Modelo relaciones con Neo4j y Cypher, exploro recorridos y uso Cytoscape.js para visualizar conexiones en un prototipo local.",
+          "I model relationships with Neo4j and Cypher, inspect paths, and use Cytoscape.js to visualize connections in a local prototype."
+        ],
+        "tech": [
+          "Neo4j",
+          "Cypher",
+          "Cytoscape.js",
+          "Django"
+        ],
+        "cases": []
+      },
+      {
+        "id": "persistence-local",
+        "status": "practice",
+        "title": [
+          "Servicios y persistencia en prototipos",
+          "Services and persistence in prototypes"
+        ],
+        "body": [
+          "Integro APIs Python con bases relacionales, acceso por ORM y migraciones según el prototipo.",
+          "I integrate Python APIs with relational databases, ORM access, and migrations depending on the prototype."
+        ],
+        "tech": [
+          "FastAPI",
+          "Django",
+          "PostgreSQL",
+          "SQLite",
+          "SQLAlchemy",
+          "Alembic"
+        ],
+        "cases": []
+      },
+      {
+        "id": "data-prep",
+        "status": "project",
+        "title": [
+          "Preparación y análisis exploratorio",
+          "Data preparation and exploratory analysis"
+        ],
+        "body": [
+          "Estandarizo variables, compruebo particiones y visualizo datos y errores de modelos.",
+          "I standardize features, check dataset splits, and visualize data and model errors."
+        ],
+        "tech": [
+          "pandas",
+          "NumPy",
+          "scikit-learn",
+          "Matplotlib",
+          "Colab"
+        ],
+        "cases": [
+          "digitos",
+          "segmentacion"
+        ]
+      },
+      {
+        "id": "business-data",
+        "status": "practice",
+        "title": [
+          "Análisis para toma de decisiones",
+          "Analysis for decision-making"
+        ],
+        "body": [
+          "Preparo y transformo datos con Power BI. Los cuadernos muestran cómo documento las decisiones de un análisis técnico.",
+          "I prepare and transform data with Power BI. The notebooks show how I document analytical decisions."
+        ],
+        "tech": [
+          "Power BI"
+        ],
+        "cases": []
+      }
+    ],
+    "featured_tools": [
+      "MySQL",
+      "MongoDB",
+      "Neo4j",
+      "Cypher",
+      "Power BI"
+    ]
+  },
+  {
+    "id": "algorithms",
+    "tier": "specialty",
+    "title": [
+      "Algoritmos y aprendizaje automático",
+      "Algorithms and machine learning"
+    ],
+    "summary": [
+      "Uso estructuras de datos y experimentos reproducibles para explicar el comportamiento de un algoritmo.",
+      "I use data structures and reproducible experiments to explain algorithm behavior."
+    ],
+    "items": [
+      {
+        "id": "heuristics",
+        "status": "project",
+        "title": [
+          "Búsqueda local y A*",
+          "Local search and A*"
+        ],
+        "body": [
+          "Comparo vecinos, heurísticas, desempates y penalizaciones. Uso A* como contraste de longitud de ruta.",
+          "I compare neighbors, heuristics, tie-breakers, and penalties and use A* as a route-length reference."
+        ],
+        "tech": [
+          "Python",
+          "Hill Climbing",
+          "A*",
+          "Manhattan"
+        ],
+        "cases": [
+          "hill-climbing"
+        ]
+      },
+      {
+        "id": "structures",
+        "status": "project",
+        "title": [
+          "Colas, montículos y estados",
+          "Queues, heaps, and state"
+        ],
+        "body": [
+          "Uso una cola para BFS, un montículo para ordenar estados en A* y mapas para registrar costes y visitas.",
+          "I use a queue for BFS, a heap to prioritize A* states, and maps to track costs and revisits."
+        ],
+        "tech": [
+          "Python",
+          "BFS",
+          "heapq",
+          "Diccionarios"
+        ],
+        "cases": [
+          "hill-climbing",
+          "robot"
+        ]
+      },
+      {
+        "id": "supervised",
+        "status": "project",
+        "title": [
+          "Clasificación y evaluación supervisada",
+          "Supervised classification and evaluation"
+        ],
+        "body": [
+          "Comparo SVM y MLP con el mismo conjunto de prueba, con métricas y análisis de errores.",
+          "I compare SVM and MLP on the same test set using metrics and error analysis."
+        ],
+        "tech": [
+          "Python",
+          "scikit-learn",
+          "SVM",
+          "MLP"
+        ],
+        "cases": [
+          "digitos"
+        ]
+      },
+      {
+        "id": "clustering",
+        "status": "project",
+        "title": [
+          "Agrupamiento y silueta",
+          "Clustering and silhouette analysis"
+        ],
+        "body": [
+          "Comparo números de grupos con K-Means, estandarización, inercia y silueta.",
+          "I compare cluster counts using K-means, scaling, inertia, and silhouette scores."
+        ],
+        "tech": [
+          "Python",
+          "pandas",
+          "K-Means",
+          "scikit-learn"
+        ],
+        "cases": [
+          "segmentacion"
+        ]
+      },
+      {
+        "id": "reinforcement",
+        "status": "project",
+        "title": [
+          "Aprendizaje por refuerzo tabular",
+          "Tabular reinforcement learning"
+        ],
+        "body": [
+          "Defino recompensas y entreno una política con Q-learning. Comparo el recorrido con la búsqueda en anchura.",
+          "I define rewards and train a Q-learning policy, then compare its route against breadth-first search."
+        ],
+        "tech": [
+          "Python",
+          "NumPy",
+          "Q-learning",
+          "BFS"
+        ],
+        "cases": [
+          "robot"
+        ]
+      }
+    ],
+    "featured_tools": [
+      "A*",
+      "BFS",
+      "scikit-learn",
+      "Q-learning"
+    ]
+  },
+  {
+    "id": "infrastructure",
+    "tier": "complement",
+    "title": [
+      "Infraestructura, cloud y entrega",
+      "Infrastructure, cloud, and delivery"
+    ],
+    "summary": [
+      "Preparo entornos reproducibles y despliegues web. Distingo los servicios que he usado de los que conozco por formación.",
+      "I prepare reproducible environments and web deployments and distinguish hands-on services from coursework."
+    ],
+    "items": [
+      {
+        "id": "containers",
+        "status": "project",
+        "title": [
+          "Entornos reproducibles y CI",
+          "Reproducible environments and CI"
+        ],
+        "body": [
+          "Los repositorios incluyen Docker Compose y verificaciones de pruebas, compilación o análisis estático en GitHub Actions.",
+          "The repositories include Docker Compose and GitHub Actions checks for tests, builds, or static analysis."
+        ],
+        "tech": [
+          "Docker",
+          "Docker Compose",
+          "GitHub Actions",
+          "Git"
+        ],
+        "cases": [
+          "data-forge",
+          "schooltrack"
+        ]
+      },
+      {
+        "id": "cloudflare",
+        "status": "project",
+        "title": [
+          "Despliegue web, DNS y TLS",
+          "Web deployment, DNS, and TLS"
+        ],
+        "body": [
+          "Mantengo un producto web público cuyo punto de entrada se configura en Cloudflare Workers con recursos estáticos.",
+          "I maintain a public web product whose entry point is configured through Cloudflare Workers static assets."
+        ],
+        "tech": [
+          "Cloudflare Workers",
+          "HTTPS"
+        ],
+        "cases": [
+          "tolari"
+        ]
+      },
+      {
+        "id": "edge-services",
+        "status": "practice",
+        "title": [
+          "Publicación web y almacenamiento en Cloudflare",
+          "Web publishing and storage on Cloudflare"
+        ],
+        "body": [
+          "He trabajado con Cloudflare Pages para publicación, DNS para dominios y R2 para almacenamiento de objetos.",
+          "I have worked with Cloudflare Pages for publishing, DNS for domains, and R2 for object storage."
+        ],
+        "tech": [
+          "Cloudflare Pages",
+          "Cloudflare DNS",
+          "Cloudflare R2",
+          "TLS"
+        ],
+        "cases": []
+      },
+      {
+        "id": "cloud-platforms",
+        "status": "practice",
+        "title": [
+          "Práctica en proveedores cloud",
+          "Cloud platform practice"
+        ],
+        "body": [
+          "He trabajado con máquinas virtuales en Oracle Cloud y AWS, servicios de IA en AWS, datos documentales y clave-valor en Azure y cómputo de pago por uso en Google Cloud.",
+          "I have worked with virtual machines on Oracle Cloud and AWS, AI services on AWS, document and key-value data on Azure, and limited metered compute on Google Cloud."
+        ],
+        "tech": [
+          "Oracle Cloud Infrastructure",
+          "AWS",
+          "Microsoft Azure",
+          "Google Cloud"
+        ],
+        "cases": []
+      },
+      {
+        "id": "cloud-training",
+        "status": "course",
+        "title": [
+          "Fundamentos de infraestructura AWS",
+          "AWS infrastructure fundamentals"
+        ],
+        "body": [
+          "Completé formación en cómputo, redes, almacenamiento, responsabilidad compartida y costes de AWS.",
+          "I completed coursework in AWS compute, networking, storage, shared responsibility, and costs."
+        ],
+        "tech": [
+          "AWS Cloud Practitioner Essentials"
+        ],
+        "cases": []
+      },
+      {
+        "id": "systems",
+        "status": "practice",
+        "title": [
+          "Linux, dominios y operación",
+          "Linux, domains, and operations"
+        ],
+        "body": [
+          "Uso Linux, SSH, permisos, DNS y TLS para preparar servicios y revisar despliegues. Kubernetes forma parte de mi formación técnica.",
+          "I use Linux, SSH, permissions, DNS, and TLS to prepare services and check deployments. Kubernetes is part of my technical foundations."
+        ],
+        "tech": [
+          "Linux",
+          "SSH",
+          "DNS",
+          "TLS",
+          "Kubernetes"
+        ],
+        "cases": []
+      },
+      {
+        "id": "services",
+        "status": "foundation",
+        "title": [
+          "Plataformas de servicios",
+          "Managed-service platforms"
+        ],
+        "body": [
+          "Tengo familiaridad con Firebase y Supabase para evaluar alternativas de backend e infraestructura administrada.",
+          "I am familiar with Firebase and Supabase as options when evaluating managed backends."
+        ],
+        "tech": [
+          "Firebase",
+          "Supabase"
+        ],
+        "cases": []
+      }
+    ],
+    "featured_tools": [
+      "Docker Compose",
+      "GitHub Actions",
+      "Linux",
+      "Cloudflare Workers"
+    ]
+  },
+  {
+    "id": "product",
+    "tier": "complement",
+    "title": [
+      "Automatización, producto y colaboración",
+      "Automation, product, and collaboration"
+    ],
+    "summary": [
+      "Convierto tareas repetibles en flujos de software y organizo la entrega alrededor de problemas de uso concretos.",
+      "I turn repeatable tasks into software workflows and organize delivery around concrete user needs."
+    ],
+    "items": [
+      {
+        "id": "workflow",
+        "status": "practice",
+        "title": [
+          "Automatización de procesos",
+          "Process automation"
+        ],
+        "body": [
+          "Durante la estadía construí flujos con Python y n8n y definí cuándo derivar tareas a especialistas.",
+          "During my placement, I built workflows with Python and n8n and defined when to route tasks to specialist models."
+        ],
+        "tech": [
+          "Python",
+          "n8n",
+          "APIs"
+        ],
+        "cases": []
+      },
+      {
+        "id": "delivery",
+        "status": "project",
+        "title": [
+          "Producto web y organización de funcionalidades",
+          "Web product and feature structure"
+        ],
+        "body": [
+          "Organizo un directorio bilingüe, guías y recorridos por tarea, y verifico funciones con ejemplos reales de uso.",
+          "I organize a bilingual directory, guides, and task flows and verify features with realistic inputs."
+        ],
+        "tech": [
+          "HTML",
+          "JavaScript",
+          "Web APIs",
+          "SEO técnico"
+        ],
+        "cases": [
+          "tolari"
+        ]
+      },
+      {
+        "id": "multimedia",
+        "status": "practice",
+        "title": [
+          "Automatización audiovisual",
+          "Multimedia automation"
+        ],
+        "body": [
+          "Trabajo de prototipo con etapas de preparación, narración y composición de video.",
+          "Prototype work covering preparation, narration, and video composition."
+        ],
+        "tech": [
+          "Python",
+          "FFmpeg",
+          "Remotion",
+          "TTS"
+        ],
+        "cases": []
+      },
+      {
+        "id": "agile",
+        "status": "course",
+        "title": [
+          "Scrum, descubrimiento e iteración",
+          "Scrum, discovery, and iteration"
+        ],
+        "body": [
+          "Formación en Scrum, diseño centrado en el usuario, prototipado e iteración de soluciones.",
+          "Training in Scrum, user-centered design, prototyping, and solution iteration."
+        ],
+        "tech": [
+          "Scrum",
+          "Enterprise Design Thinking"
+        ],
+        "cases": []
+      },
+      {
+        "id": "delivery-management",
+        "status": "practice",
+        "title": [
+          "Planificación y comunicación técnica",
+          "Planning and technical communication"
+        ],
+        "body": [
+          "Organizo el trabajo por entregables, documento decisiones y explico cómo reproducir resultados o verificar cambios.",
+          "I plan around deliverables, document decisions, and explain how to reproduce results or verify changes."
+        ],
+        "tech": [
+          "Git",
+          "Scrum",
+          "Kanban",
+          "Markdown"
+        ],
+        "cases": []
+      }
+    ],
+    "featured_tools": [
+      "n8n",
+      "Web APIs",
+      "Scrum",
+      "Enterprise Design Thinking"
+    ]
+  }
+]

@@ -1,49 +1,403 @@
 {
   "name": "Juan Carlos Barrón López",
-  "role": ["Desarrollo de software e ingeniería de IA aplicada", "Software development and applied AI engineering"],
-  "description": ["Desarrollador de software y fundador de OMNARA S.A.S. Construyo aplicaciones, integro modelos y verifico soluciones en sistemas nuevos y existentes.", "Software developer and founder of OMNARA S.A.S. I build applications, integrate AI models and validate changes in new and existing systems."],
-  "intro": ["Desarrollo aplicaciones, APIs y automatizaciones. Integro modelos de IA y trabajo sobre código existente para resolver fallos, añadir funciones y dejar cambios comprobables.", "I build applications, APIs and automations, integrate AI models, and work in existing codebases to fix defects, ship features and leave changes others can verify."],
-  "profile": ["Soy desarrollador de software y fundador de OMNARA S.A.S. Participo desde los requisitos y las decisiones de arquitectura hasta la implementación, las pruebas, el despliegue y el mantenimiento. Puedo empezar un producto o incorporarme a una aplicación en marcha y trabajar con las convenciones del equipo.", "I’m a software developer and founder of OMNARA S.A.S. I work from requirements and architecture through implementation, testing, deployment and maintenance. I can start a product or join an existing application and work within a team’s conventions."],
-  "contact": {"github":"https://github.com/JuanCarlosBarronLopez","linkedin":"https://www.linkedin.com/in/juancarlos-barron/"},
+  "role": [
+    "Desarrollo de software e ingeniería de IA aplicada",
+    "Software development and applied AI engineering"
+  ],
+  "description": [
+    "Desarrollador de software y fundador de OMNARA S.A.S. Construyo aplicaciones, integro modelos y verifico soluciones en sistemas nuevos y existentes.",
+    "Software developer and founder of OMNARA S.A.S. I build applications, integrate AI models and validate changes in new and existing systems."
+  ],
+  "intro": [
+    "Desarrollo aplicaciones, APIs y automatizaciones. Integro modelos de IA y trabajo sobre código existente para resolver fallos, añadir funciones y dejar cambios comprobables.",
+    "I build applications, APIs and automations, integrate AI models, and work in existing codebases to fix defects, ship features and leave changes others can verify."
+  ],
+  "profile": [
+    "Soy desarrollador de software y fundador de OMNARA S.A.S. Participo desde los requisitos y las decisiones de arquitectura hasta la implementación, las pruebas, el despliegue y el mantenimiento. Puedo empezar un producto o incorporarme a una aplicación en marcha y trabajar con las convenciones del equipo.",
+    "I’m a software developer and founder of OMNARA S.A.S. I work from requirements and architecture through implementation, testing, deployment and maintenance. I can start a product or join an existing application and work within a team’s conventions."
+  ],
+  "contact": {
+    "github": "https://github.com/JuanCarlosBarronLopez",
+    "linkedin": "https://www.linkedin.com/in/juancarlos-barron/"
+  },
   "capabilities": [
-    {"title":["Desarrollo y mantenimiento","Development and maintenance"],"body":["Construyo interfaces y servicios. En aplicaciones existentes, reproduzco fallos y verifico que el cambio resuelva el problema original.","I build interfaces and services. In existing applications, I reproduce defects and verify that the fix addresses the original problem."],"case":"data-forge"},
-    {"title":["Ingeniería de IA","AI engineering"],"body":["Integro modelos locales y remotos, diseño flujos con agentes y preparo comparaciones con entradas comunes.","I integrate local and hosted models, design agent workflows and set up comparisons with shared inputs."],"case":"chat-lab"},
-    {"title":["Arquitectura e integración","Architecture and integration"],"body":["Delimito componentes, APIs y flujos de datos. Diseño recuperación cuando falla una conexión o dependencia.","I define component, API and data boundaries and design recovery paths for connection or dependency failures."],"case":"schooltrack"},
-    {"title":["Seguridad aplicada","Applied security"],"body":["Defino qué recursos puede consultar o cambiar cada rol. Verifico permisos en el servidor y cubro accesos cruzados con pruebas.","I define which resources each role can read or change, enforce permissions on the server and test cross-account access."],"case":"schooltrack"},
-    {"title":["Calidad y entrega","Quality and delivery"],"body":["Compruebo regresiones, preparo despliegues reproducibles y dejo documentado cómo construir y verificar un cambio.","I check for regressions, prepare reproducible deployments and document how to build and verify a change."],"case":"data-forge"},
-    {"title":["Datos y grafos","Data and graphs"],"body":["Preparo conjuntos de datos, trabajo con SQL y modelo relaciones con Neo4j y Cypher. En experimentos, registro condiciones y errores.","I prepare datasets, work with SQL and model relationships with Neo4j and Cypher. For experiments, I record conditions and errors."],"case":"hill-climbing"}
+    {
+      "title": [
+        "Desarrollo y mantenimiento",
+        "Development and maintenance"
+      ],
+      "body": [
+        "Construyo interfaces y servicios. En aplicaciones existentes, reproduzco fallos y verifico que el cambio resuelva el problema original.",
+        "I build interfaces and services. In existing applications, I reproduce defects and verify that the fix addresses the original problem."
+      ],
+      "case": "data-forge"
+    },
+    {
+      "title": [
+        "Ingeniería de IA",
+        "AI engineering"
+      ],
+      "body": [
+        "Integro modelos locales y remotos, diseño flujos con agentes y preparo comparaciones con entradas comunes.",
+        "I integrate local and hosted models, design agent workflows and set up comparisons with shared inputs."
+      ],
+      "case": "chat-lab"
+    },
+    {
+      "title": [
+        "Arquitectura e integración",
+        "Architecture and integration"
+      ],
+      "body": [
+        "Delimito componentes, APIs y flujos de datos. Diseño recuperación cuando falla una conexión o dependencia.",
+        "I define component, API and data boundaries and design recovery paths for connection or dependency failures."
+      ],
+      "case": "schooltrack"
+    },
+    {
+      "title": [
+        "Seguridad aplicada",
+        "Applied security"
+      ],
+      "body": [
+        "Defino qué recursos puede consultar o cambiar cada rol. Verifico permisos en el servidor y cubro accesos cruzados con pruebas.",
+        "I define which resources each role can read or change, enforce permissions on the server and test cross-account access."
+      ],
+      "case": "schooltrack"
+    },
+    {
+      "title": [
+        "Calidad y entrega",
+        "Quality and delivery"
+      ],
+      "body": [
+        "Compruebo regresiones, preparo despliegues reproducibles y dejo documentado cómo construir y verificar un cambio.",
+        "I check for regressions, prepare reproducible deployments and document how to build and verify a change."
+      ],
+      "case": "data-forge"
+    },
+    {
+      "title": [
+        "Datos y grafos",
+        "Data and graphs"
+      ],
+      "body": [
+        "Preparo conjuntos de datos, trabajo con SQL y modelo relaciones con Neo4j y Cypher. En experimentos, registro condiciones y errores.",
+        "I prepare datasets, work with SQL and model relationships with Neo4j and Cypher. For experiments, I record conditions and errors."
+      ],
+      "case": "hill-climbing"
+    }
   ],
   "ai": [
-    {"title":["Desarrollo asistido","AI-assisted development"],"body":["Uso principalmente Codex y OpenCode con contexto del repositorio, instrucciones persistentes y skills reutilizables. Delimito tareas para agentes y subagentes, y reviso el diff, las dependencias y las pruebas antes de aceptar un cambio.","I primarily use Codex and OpenCode with repository context, persistent instructions and reusable skills. I scope agent and subagent tasks, then review diffs, dependencies and tests before accepting a change."]},
-    {"title":["Agentes y herramientas","Agents and tools"],"body":["Configuro herramientas y conexiones MCP para dar a cada tarea un contexto y unos permisos definidos. La memoria mediante grafos y la coordinación de subagentes forman parte de mi práctica local. Antigravity, Cursor y GitHub Copilot son herramientas complementarias.","I configure tools and MCP connections around a task’s context and permissions. Graph-backed memory and subagent coordination are part of my local practice. I have also used Antigravity, Cursor and GitHub Copilot."]},
-    {"title":["Integración y orquestación","Integration and orchestration"],"body":["Integro proveedores y modelos locales con adaptadores. En un prototipo interno separé tareas generales y especializadas para comparar capacidades y coste. En los flujos de ingeniería, el resultado pasa por revisión de código, criterios de aceptación y pruebas.","I integrate hosted and local models through adapters. In an internal prototype I separated general and specialist tasks to compare capabilities and cost. Engineering changes go through code review, acceptance criteria and tests."]},
-    {"title":["IA algorítmica y evaluación","Algorithms and evaluation"],"body":["Implemento búsqueda heurística y experimentos de aprendizaje supervisado, no supervisado y por refuerzo. Separo las condiciones del experimento de la interpretación del resultado y documento los errores.","I implement heuristic search and experiments in supervised, unsupervised and reinforcement learning. I separate experimental conditions from interpretation and document errors."]}
+    {
+      "title": [
+        "Desarrollo asistido",
+        "AI-assisted development"
+      ],
+      "body": [
+        "Uso principalmente Codex y OpenCode con contexto del repositorio, instrucciones persistentes y skills reutilizables. Delimito tareas para agentes y subagentes, y reviso el diff, las dependencias y las pruebas antes de aceptar un cambio.",
+        "I primarily use Codex and OpenCode with repository context, persistent instructions and reusable skills. I scope agent and subagent tasks, then review diffs, dependencies and tests before accepting a change."
+      ]
+    },
+    {
+      "title": [
+        "Agentes y herramientas",
+        "Agents and tools"
+      ],
+      "body": [
+        "Configuro herramientas y conexiones MCP para dar a cada tarea un contexto y unos permisos definidos. La memoria mediante grafos y la coordinación de subagentes forman parte de mi práctica local. Antigravity, Cursor y GitHub Copilot son herramientas complementarias.",
+        "I configure tools and MCP connections around a task’s context and permissions. Graph-backed memory and subagent coordination are part of my local practice. I have also used Antigravity, Cursor and GitHub Copilot."
+      ]
+    },
+    {
+      "title": [
+        "Integración y orquestación",
+        "Integration and orchestration"
+      ],
+      "body": [
+        "Integro proveedores y modelos locales con adaptadores. En un prototipo interno separé tareas generales y especializadas para comparar capacidades y coste. En los flujos de ingeniería, el resultado pasa por revisión de código, criterios de aceptación y pruebas.",
+        "I integrate hosted and local models through adapters. In an internal prototype I separated general and specialist tasks to compare capabilities and cost. Engineering changes go through code review, acceptance criteria and tests."
+      ]
+    },
+    {
+      "title": [
+        "IA algorítmica y evaluación",
+        "Algorithms and evaluation"
+      ],
+      "body": [
+        "Implemento búsqueda heurística y experimentos de aprendizaje supervisado, no supervisado y por refuerzo. Separo las condiciones del experimento de la interpretación del resultado y documento los errores.",
+        "I implement heuristic search and experiments in supervised, unsupervised and reinforcement learning. I separate experimental conditions from interpretation and document errors."
+      ]
+    }
   ],
   "experience": [
-    {"title":["Fundador y desarrollador · OMNARA S.A.S.","Founder and developer · OMNARA S.A.S."],"body":["Defino requisitos, selecciono tecnologías y participo en arquitectura, implementación, seguridad, pruebas y entrega. Desplegué Tolari y trabajo en su mantenimiento. Data Forge y SchoolTrack permiten revisar decisiones de datos, permisos e integración en código público.","I define requirements, select technologies and work on architecture, implementation, security, testing and delivery. I deployed Tolari and work on its maintenance. Data Forge and SchoolTrack show data, access and integration decisions in public code."]},
-    {"title":["Estadía profesional · Cuatro meses","Professional placement · Four months"],"body":["Desarrollé individualmente automatizaciones con Python y n8n y un prototipo interno de orquestación. El flujo separaba tareas generales de tareas que requerían otro modelo. Mi contribución abarcó diseño, implementación y revisión.","I worked individually on Python and n8n automations and an internal orchestration prototype. The workflow separated general work from tasks that called for a specialist model. My work covered design, implementation and review."]}
-  ],
-  "stack": [
-    {"title":["Programación y práctica autónoma","Programming and independent practice"],"body":["Python, C# y C++ en práctica de programación. JavaScript y TypeScript en aplicaciones y automatización, con HTML, CSS y PHP como parte del trabajo web.","Independent programming practice in Python, C# and C++. JavaScript and TypeScript for applications and automation, with HTML, CSS and PHP in web work."]},
-    {"title":["Tecnologías en proyectos públicos","Technologies in public projects"],"body":["React, Next.js, Vue, Pinia, Vite, Node.js, Express y PHP/PDO. MySQL, MongoDB, Redis opcional, REST, WebSockets, SSE y GeoJSON. pandas, NumPy, scikit-learn y Colab en los cuadernos.","React, Next.js, Vue, Pinia, Vite, Node.js, Express and PHP/PDO. MySQL, MongoDB, optional Redis, REST, WebSockets, SSE and GeoJSON. pandas, NumPy, scikit-learn and Colab in the notebooks."]},
-    {"title":["Prototipos y práctica local","Prototypes and local practice"],"body":["FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Neo4j, Cypher y Cytoscape.js. Automatización con Python y n8n. Power BI para preparación y transformación de datos.","FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Neo4j, Cypher and Cytoscape.js. Python and n8n automation. Power BI for data preparation and transformation."]},
-    {"title":["Operación y verificación","Operations and verification"],"body":["Git, Playwright, Postman, Linux, Docker Compose y configuración de dominios y TLS. Los repositorios incorporan verificaciones con GitHub Actions y suites con Jest, Vitest y PHPUnit. Formación en AWS y fundamentos de Kubernetes; familiaridad con Firebase, Supabase y Dart.","Git, Playwright, Postman, Linux, Docker Compose and domain and TLS configuration. The repositories include GitHub Actions workflows and Jest, Vitest and PHPUnit suites. AWS coursework and Kubernetes fundamentals, with familiarity in Firebase, Supabase and Dart."]}
+    {
+      "title": [
+        "Fundador y desarrollador · OMNARA S.A.S.",
+        "Founder and developer · OMNARA S.A.S."
+      ],
+      "body": [
+        "Convierto necesidades de producto en requisitos, diseños y entregas comprobables. Trabajo en arquitectura, implementación, seguridad y mantenimiento. En Tolari organicé las herramientas y sus recorridos, preparé el despliegue y sostengo su evolución. Data Forge y SchoolTrack muestran mi trabajo con acceso a datos e integración de sistemas.",
+        "I turn product needs into requirements, designs, and verifiable releases. My work covers architecture, implementation, security, and maintenance. For Tolari I organized tools and workflows, prepared deployment, and continue improving the product. Data Forge and SchoolTrack show my work on data access and system integration."
+      ],
+      "cases": [
+        "tolari",
+        "data-forge",
+        "schooltrack"
+      ]
+    },
+    {
+      "title": [
+        "Estadía profesional en OMNARA · Cuatro meses",
+        "Professional placement at OMNARA · Four months"
+      ],
+      "body": [
+        "Desarrollé de forma individual automatizaciones con Python y n8n y un prototipo interno que asignaba tareas a un modelo general o a un especialista según el trabajo y el coste. Definí el flujo, integré componentes y revisé sus resultados.",
+        "I independently built Python and n8n automations and an internal prototype that routed tasks to a general or specialist model based on the work and cost. I defined the workflow, integrated components, and reviewed the results."
+      ],
+      "cases": []
+    },
+    {
+      "title": [
+        "Desarrollo independiente y laboratorios de IA",
+        "Independent development and AI labs"
+      ],
+      "body": [
+        "Construí herramientas para comparar configuraciones de IA e investigué búsqueda heurística, clasificación, agrupamiento y aprendizaje por refuerzo. Registro las condiciones de cada experimento y dejo visibles los resultados y sus límites.",
+        "I built tools for comparing AI configurations and experimented with heuristic search, classification, clustering, and reinforcement learning. I record experimental conditions and make the results and limitations visible."
+      ],
+      "cases": [
+        "chat-lab",
+        "hill-climbing",
+        "digitos"
+      ]
+    }
   ],
   "method": [
-    {"title":["Entender","Understand"],"body":["Defino el problema, requisitos, restricciones y criterios de aceptación. Evalúo viabilidad y riesgos.","Define the problem, requirements, constraints and acceptance criteria. Assess feasibility and risk."]},
-    {"title":["Diseñar","Design"],"body":["Elijo tecnologías, delimito componentes y datos. Planifico entregables con iteraciones Scrum o Kanban según el contexto.","Choose technologies and define component and data boundaries. Plan deliverables in Scrum or Kanban iterations as appropriate."]},
-    {"title":["Implementar e integrar","Implement and integrate"],"body":["Trabajo en cambios pequeños y trazables. Utilizo agentes para tareas delimitadas y reviso las decisiones del cambio.","Work in small, traceable changes. Use agents for scoped tasks and review the decisions behind each change."]},
-    {"title":["Verificar","Verify"],"body":["Reproduzco el escenario, reviso dependencias, pruebo acceso y regresiones y documento evidencias.","Reproduce the scenario, review dependencies, test access and regressions, and document evidence."]},
-    {"title":["Entregar y mantener","Ship and maintain"],"body":["Preparo despliegue y reproducción. Reviso el comportamiento, atiendo fallos e incorporo mejoras a partir de lo observado.","Prepare deployment and reproducibility. Review behavior, respond to failures and iterate on what the system shows." ]}
+    {
+      "title": [
+        "Entender",
+        "Understand"
+      ],
+      "body": [
+        "Defino el problema, requisitos, restricciones y criterios de aceptación. Evalúo viabilidad y riesgos.",
+        "Define the problem, requirements, constraints and acceptance criteria. Assess feasibility and risk."
+      ]
+    },
+    {
+      "title": [
+        "Diseñar",
+        "Design"
+      ],
+      "body": [
+        "Elijo tecnologías, delimito componentes y datos. Planifico entregables con iteraciones Scrum o Kanban según el contexto.",
+        "Choose technologies and define component and data boundaries. Plan deliverables in Scrum or Kanban iterations as appropriate."
+      ]
+    },
+    {
+      "title": [
+        "Implementar e integrar",
+        "Implement and integrate"
+      ],
+      "body": [
+        "Trabajo en cambios pequeños y trazables. Utilizo agentes para tareas delimitadas y reviso las decisiones del cambio.",
+        "Work in small, traceable changes. Use agents for scoped tasks and review the decisions behind each change."
+      ]
+    },
+    {
+      "title": [
+        "Verificar",
+        "Verify"
+      ],
+      "body": [
+        "Reproduzco el escenario, reviso dependencias, pruebo acceso y regresiones y documento evidencias.",
+        "Reproduce the scenario, review dependencies, test access and regressions, and document evidence."
+      ]
+    },
+    {
+      "title": [
+        "Entregar y mantener",
+        "Ship and maintain"
+      ],
+      "body": [
+        "Preparo despliegue y reproducción. Reviso el comportamiento, atiendo fallos e incorporo mejoras a partir de lo observado.",
+        "Prepare deployment and reproducibility. Review behavior, respond to failures and iterate on what the system shows."
+      ]
+    }
   ],
-  "education": ["Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Tecnológica de San Juan del Río. Trayecto de TSU en Desarrollo de Software Multiplataforma. Graduación prevista en abril de 2028. Español nativo e inglés intermedio (B1 declarado).", "Information Technology and Digital Innovation Engineering, in progress at Universidad Tecnológica de San Juan del Río, with prior technical coursework in multiplatform software development. Expected graduation April 2028. Native Spanish and self-reported B1 English."],
+  "education": [
+    "Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Tecnológica de San Juan del Río. Trayecto de TSU en Desarrollo de Software Multiplataforma. Graduación prevista en abril de 2028. Español nativo e inglés intermedio (B1 declarado).",
+    "Information Technology and Digital Innovation Engineering, in progress at Universidad Tecnológica de San Juan del Río, with prior technical coursework in multiplatform software development. Expected graduation April 2028. Native Spanish and self-reported B1 English."
+  ],
   "credentials": [
-    ["Scrum Fundamentals Certified (SFC)", "SCRUMstudy · 2026", "Certificación", "Certification"],
-    ["Enterprise Design Thinking Practitioner", "IBM SkillsBuild · 2026", "Insignia", "Badge"],
-    ["Python Essentials 1 y 2 / Fundamentos de Linux", "Cisco Networking Academy · 2025", "Cursos", "Courses"],
-    ["API Beginner Learning Path", "Postman Academy · 2026", "Curso", "Course"],
-    ["AWS Cloud Practitioner Essentials", "AWS Training and Certification · 2026", "Curso", "Course"],
-    ["Innovation Through Design: Think, Make, Break, Repeat", "The University of Sydney / Coursera · 2025", "Curso", "Course"]
-  ],
-  "training": ["Formación complementaria en prompting responsable, fundamentos de ChatGPT, IA y productividad, y Copilot para Microsoft 365.","Additional coursework in responsible prompting, ChatGPT fundamentals, AI and productivity, and Microsoft 365 Copilot." ]
+    {
+      "id": "scrum",
+      "title": "Scrum Fundamentals Certified (SFC)",
+      "issuer": "SCRUMstudy",
+      "date": "2026-11-03",
+      "kind": "certification",
+      "skills": [
+        "Fundamentos de Scrum y trabajo iterativo.",
+        "Scrum foundations and iterative delivery."
+      ],
+      "source": "https://www.scrumstudy.com/classes/sfc-course-overview",
+      "featured": true
+    },
+    {
+      "id": "ibm",
+      "title": "Enterprise Design Thinking Practitioner",
+      "issuer": "IBM SkillsBuild",
+      "date": "2026-02-16",
+      "kind": "badge",
+      "skills": [
+        "Investigación de usuarios, síntesis y prototipado.",
+        "User research, synthesis, and prototyping."
+      ],
+      "source": "https://www.ibm.com/training/enterprise-design-thinking/courses",
+      "featured": true
+    },
+    {
+      "id": "python1",
+      "title": "Fundamentos de Python 1",
+      "issuer": "Cisco Networking Academy",
+      "date": "2025-05-26",
+      "kind": "course",
+      "skills": [
+        "Tipos, flujo de control, colecciones y funciones.",
+        "Types, control flow, collections, and functions."
+      ],
+      "source": "https://www.netacad.com/courses/python-essentials-1",
+      "featured": true
+    },
+    {
+      "id": "python2",
+      "title": "Python Essentials 2",
+      "issuer": "Cisco Networking Academy",
+      "date": "2025-07-03",
+      "kind": "course",
+      "skills": [
+        "Módulos, excepciones, archivos y programación orientada a objetos.",
+        "Modules, exceptions, files, and object-oriented programming."
+      ],
+      "source": "https://www.netacad.com/courses/python-essentials-2",
+      "featured": true
+    },
+    {
+      "id": "linux",
+      "title": "Fundamentos de Linux",
+      "issuer": "Cisco Networking Academy",
+      "date": "2025-04-14",
+      "kind": "course",
+      "skills": [
+        "Línea de comandos y fundamentos del sistema operativo.",
+        "Command-line and operating-system foundations."
+      ],
+      "source": "https://www.netacad.com/courses/linux-essentials",
+      "featured": true
+    },
+    {
+      "id": "postman",
+      "title": "API Beginner Learning Path",
+      "issuer": "Postman Academy",
+      "date": "2026-02-16",
+      "kind": "course",
+      "skills": [
+        "Conceptos y práctica inicial de APIs y solicitudes HTTP.",
+        "API fundamentals and introductory HTTP request practice."
+      ],
+      "source": "https://www.postman.com/learn/",
+      "featured": true
+    },
+    {
+      "id": "aws",
+      "title": "AWS Cloud Practitioner Essentials",
+      "issuer": "AWS Training and Certification",
+      "date": "2026-11-30",
+      "kind": "course",
+      "skills": [
+        "Cómputo, redes, almacenamiento, responsabilidad compartida y precios.",
+        "Compute, networking, storage, shared responsibility, and pricing."
+      ],
+      "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/training/approved/pdfs/classroom-training/aws-cloud-practitioner-essentials.pdf",
+      "featured": true
+    },
+    {
+      "id": "design",
+      "title": "Innovation Through Design: Think, Make, Break, Repeat",
+      "issuer": "The University of Sydney / Coursera",
+      "date": "2025-06-02",
+      "kind": "course",
+      "skills": [
+        "Planteamiento del problema, prototipado y prueba de soluciones.",
+        "Problem framing, prototyping, and testing solutions."
+      ],
+      "source": "https://www.coursera.org/learn/innovation-through-design/",
+      "featured": true
+    },
+    {
+      "id": "python-short",
+      "title": "Python",
+      "issuer": "",
+      "date": "2025-06-22",
+      "kind": "course",
+      "skills": [
+        "Práctica introductoria de programación.",
+        "Introductory programming practice."
+      ],
+      "source": "",
+      "featured": false
+    },
+    {
+      "id": "chatgpt",
+      "title": "Fundamentos de ChatGPT",
+      "issuer": "",
+      "date": "2025-06-22",
+      "kind": "course",
+      "skills": [
+        "Conceptos iniciales de interacción con asistentes de IA.",
+        "Introductory interaction with AI assistants."
+      ],
+      "source": "",
+      "featured": false
+    },
+    {
+      "id": "prompt",
+      "title": "Prompting responsable: maximiza la IA en tu negocio",
+      "issuer": "",
+      "date": "2025-06-22",
+      "kind": "course",
+      "skills": [
+        "Formulación de instrucciones y uso responsable.",
+        "Writing instructions and using AI responsibly."
+      ],
+      "source": "",
+      "featured": false
+    },
+    {
+      "id": "copilot",
+      "title": "Copilot: domina la IA en Microsoft 365",
+      "issuer": "",
+      "date": "2025-06-22",
+      "kind": "course",
+      "skills": [
+        "Uso de Copilot en flujos de productividad.",
+        "Using Copilot in productivity workflows."
+      ],
+      "source": "",
+      "featured": false
+    },
+    {
+      "id": "productivity",
+      "title": "Google: Inteligencia Artificial y productividad",
+      "issuer": "",
+      "date": "2025-06-22",
+      "kind": "course",
+      "skills": [
+        "Aplicaciones de IA a tareas de productividad.",
+        "AI applications for productivity tasks."
+      ],
+      "source": "",
+      "featured": false
+    }
+  ]
 }
