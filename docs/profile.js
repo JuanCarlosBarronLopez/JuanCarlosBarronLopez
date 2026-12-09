@@ -1,25 +1,37 @@
 const rotation = document.querySelector('#rotor');
 const motionButton = document.querySelector('#motion');
 const motionSetting = matchMedia('(prefers-reduced-motion: reduce)');
-const specialties = ['Aplicaciones web', 'Inteligencia artificial aplicada', 'Algoritmos y datos', 'Calidad y seguridad'];
+const specialties = ['Arquitectura, seguridad e inteligencia integrada.', 'La velocidad construye prototipos.', 'La arquitectura construye sistemas.'];
 let specialtyIndex = 0;
+let length = specialties[0].length;
+let deleting = true;
 let paused = motionSetting.matches;
 let rotationTimer;
 
+function typeNext() {
+  if (deleting && length === 0) {
+    specialtyIndex = (specialtyIndex + 1) % specialties.length;
+    deleting = false;
+  }
+  const phrase = specialties[specialtyIndex];
+  length += deleting ? -1 : 1;
+  rotation.textContent = phrase.slice(0, length);
+  if (!deleting && length === phrase.length) {
+    deleting = true;
+    rotationTimer = setTimeout(typeNext, 1650);
+  } else {
+    rotationTimer = setTimeout(typeNext, deleting ? 31 : 57);
+  }
+}
+
 function updateMotion() {
-  clearInterval(rotationTimer);
+  clearTimeout(rotationTimer);
   const label = paused ? 'Iniciar rotación' : 'Pausar rotación';
   motionButton.setAttribute('aria-label', label);
   motionButton.title = label;
   motionButton.firstElementChild.textContent = paused ? '▷' : 'Ⅱ';
-  if (!paused) {
-    rotationTimer = setInterval(() => {
-      specialtyIndex = (specialtyIndex + 1) % specialties.length;
-      rotation.classList.remove('swap');
-      rotation.textContent = specialties[specialtyIndex];
-      requestAnimationFrame(() => rotation.classList.add('swap'));
-    }, 2800);
-  }
+  rotation.dataset.active = String(!paused);
+  if (!paused) rotationTimer = setTimeout(typeNext, 1250);
 }
 
 motionButton.hidden = false;
@@ -86,23 +98,44 @@ panel.tabIndex = 0;
 selectCategory('todos');
 readLocation(true);
 
-tabList.addEventListener('click', event => {
-  const tab = event.target.closest('[role="tab"]');
-  if (tab) chooseTab(tab);
-});
-tabList.addEventListener('keydown', event => {
-  const index = tabs.indexOf(event.target);
-  if (index === -1) return;
-  const next = {
-    ArrowLeft: (index + tabs.length - 1) % tabs.length,
-    ArrowRight: (index + 1) % tabs.length,
-    Home: 0,
-    End: tabs.length - 1,
-  }[event.key];
-  if (next === undefined) return;
-  event.preventDefault();
-  tabs[next].focus();
-  chooseTab(tabs[next]);
-});
+function wireTabs(menu, controls, activate) {
+  menu.addEventListener('click', event => {
+    const tab = event.target.closest('[role="tab"]');
+    if (tab) activate(tab);
+  });
+  menu.addEventListener('keydown', event => {
+    const index = controls.indexOf(event.target);
+    if (index === -1) return;
+    const next = {
+      ArrowLeft: (index + controls.length - 1) % controls.length,
+      ArrowRight: (index + 1) % controls.length,
+      Home: 0,
+      End: controls.length - 1,
+    }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    controls[next].focus();
+    activate(controls[next]);
+  });
+}
+wireTabs(tabList, tabs, chooseTab);
 window.addEventListener('hashchange', () => readLocation(true));
 window.addEventListener('popstate', () => readLocation(true));
+
+const bioMenu = document.querySelector('#bio-tabs');
+const bios = [...bioMenu.querySelectorAll('[role="tab"]')];
+function chooseBio(active) {
+  for (const tab of bios) {
+    const section = document.getElementById(tab.getAttribute('aria-controls'));
+    const selected = tab === active;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    section.hidden = !selected;
+    section.tabIndex = 0;
+    section.setAttribute('role', 'tabpanel');
+    section.setAttribute('aria-labelledby', tab.id);
+  }
+}
+bioMenu.hidden = false;
+wireTabs(bioMenu, bios, chooseBio);
+chooseBio(bios[0]);

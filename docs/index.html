@@ -14,7 +14,7 @@
     <div class="shell topbar">
       <a class="identity" href="#inicio"><span aria-hidden="true">JB</span><strong>Juan Carlos Barrón López</strong></a>
       <nav aria-label="Secciones del portafolio">
-        <a href="#competencias">Competencias</a><a href="#resultados">Resultados</a><a href="#experiencia">Experiencia</a>
+        <a href="#competencias">Proyectos</a><a href="#stack">Stack</a><a href="#resultados">Resultados</a><a href="#experiencia">Trayectoria</a>
       </nav>
       <a class="header-contact" href="https://www.linkedin.com/in/juancarlos-barron/">Contacto <span aria-hidden="true">↗</span></a>
     </div>
@@ -25,15 +25,15 @@
         <p class="role">Desarrollador de software · Fundador de OMNARA S.A.S.</p>
         <h1 id="nombre">Juan Carlos<br>Barrón López<span class="dot">.</span></h1>
         <div class="rotation">
-          <p id="rotor" aria-label="Aplicaciones web, inteligencia artificial aplicada, algoritmos y datos">Aplicaciones web</p>
+          <p id="rotor">Arquitectura, seguridad e inteligencia integrada.</p>
           <button type="button" class="motion-toggle" id="motion" aria-label="Pausar rotación" title="Pausar rotación" hidden><span aria-hidden="true">Ⅱ</span></button>
         </div>
-        <p class="intro">Me gusta llevar un proyecto desde la primera pregunta hasta la prueba que demuestra que funciona. En este portafolio puedes abrir el código, recorrer los productos y ver qué decisiones tomé en cada caso.</p>
+        <p class="intro">Diseño sistemas desde la arquitectura. Trabajo en aplicaciones web, integración de modelos y experimentos de datos. En cada proyecto puedes ver qué construí y cómo comprobé el resultado.</p>
         <div class="hero-actions"><a class="primary" href="#competencias">Explorar proyectos</a><a class="secondary" href="https://github.com/JuanCarlosBarronLopez">Ver GitHub <span aria-hidden="true">↗</span></a></div>
       </div>
       <a class="hero-project" href="#schooltrack" aria-label="Ver el proyecto destacado SchoolTrack">
         <div class="feature-top"><span class="project-mark"><span aria-hidden="true"></span> Proyecto destacado</span><span>OMNARA S.A.S.</span></div>
-        <img src="assets/schooltrack.webp" width="960" height="917" alt="Planificador de SchoolTrack con el recorrido vial de San Juan del Río y sus giros" fetchpriority="high">
+        <img src="assets/cards/schooltrack.webp" width="720" height="456" alt="Planificador de SchoolTrack con el recorrido vial de San Juan del Río y sus giros" fetchpriority="high">
         <div class="feature-bottom"><div><strong>SchoolTrack</strong><span>Mapas y transporte en tiempo real</span></div><span class="direction" aria-hidden="true">↗</span></div>
       </a>
     </section>
@@ -52,7 +52,7 @@
           <aside class="competency-note" id="competency-note" hidden><strong id="competency-title"></strong><p id="competency-description"></p><span id="competency-stack"></span></aside>
           <div class="cards">
             <article class="project" id="data-forge" data-domains="software calidad">
-              <img src="assets/data-forge.webp" width="960" height="675" alt="Consola SQL y catálogo de tablas de Data Forge" loading="lazy">
+              <img src="assets/cards/data-forge.webp" width="720" height="456" alt="Consola SQL y catálogo de tablas de Data Forge" loading="lazy">
               <div class="project-body"><div class="card-meta"><span class="ownership">OMNARA S.A.S.</span><span>Aplicación web</span></div><h3>Data Forge</h3>
                 <p>Diseñé un espacio para administrar bases MySQL desde el navegador. Puedes crear tablas, editar registros y exportar datos desde la misma interfaz.</p>
                 <details><summary>Decisiones y tecnologías</summary><p>PHP y PDO consultan el esquema para generar formularios. La consola SQL es de solo lectura. PHPUnit comprueba el catálogo, las migraciones y los eventos del panel.</p></details>
@@ -60,7 +60,7 @@
               </div>
             </article>
             <article class="project" id="schooltrack" data-domains="software calidad">
-              <img src="assets/schooltrack.webp" width="960" height="917" alt="Ruta por calles, paradas y tiempo estimado en SchoolTrack" loading="lazy">
+              <img src="assets/cards/schooltrack.webp" width="720" height="456" alt="Ruta por calles, paradas y tiempo estimado en SchoolTrack" loading="lazy">
               <div class="project-body"><div class="card-meta"><span class="ownership">OMNARA S.A.S.</span><span>Tiempo real</span></div><h3>SchoolTrack</h3>
                 <p>Coordinación define paradas y consulta el trazado por calles. Conducción comparte el GPS y cada familia sigue la unidad asignada.</p>
                 <details><summary>Decisiones y tecnologías</summary><p>Vue, Express, MongoDB, Socket.IO y OSRM. El servidor comprueba qué unidades puede ver cada cuenta. El cliente recupera el último estado mediante HTTP si se interrumpe el canal.</p></details>
@@ -68,7 +68,7 @@
               </div>
             </article>
             <article class="project" id="tolari" data-domains="software">
-              <img src="assets/tolari.webp" width="960" height="627" alt="Tolari con el buscador y su catálogo de herramientas en español" loading="lazy">
+              <img src="assets/cards/tolari.webp" width="720" height="456" alt="Tolari con el buscador y su catálogo de herramientas en español" loading="lazy">
               <div class="project-body"><div class="card-meta"><span class="ownership">OMNARA S.A.S.</span><span>Producto publicado</span></div><h3>Tolari</h3>
                 <p>Reuní herramientas para trabajar con archivos, texto y cálculos. Las organicé por tareas, como convertir fotos en un PDF o preparar imágenes para la web.</p>
                 <details><summary>Qué puedes comprobar</summary><p>Las fichas de las herramientas explican dónde se procesan los archivos. El formateador de JSON permite probar la aplicación desde el navegador.</p></details>
@@ -76,7 +76,7 @@
               </div>
             </article>
             <article class="project" id="chat-lab" data-domains="software ia calidad">
-              <img src="assets/chat-lab.webp" width="840" height="940" alt="Comparación A/B de dos configuraciones en Chat Lab" loading="lazy">
+              <img src="assets/cards/chat-lab.webp" width="720" height="456" alt="Comparación A/B de dos configuraciones en Chat Lab" loading="lazy">
               <div class="project-body"><div class="card-meta"><span>Laboratorio</span><span>Integración de modelos</span></div><h3>Chat Lab</h3>
                 <p>Conecté varios proveedores en una sola interfaz. El laboratorio permite comparar dos configuraciones con el mismo mensaje y exportar las respuestas.</p>
                 <details><summary>Decisiones y tecnologías</summary><p>Next.js, React y TypeScript. El servidor consulta catálogos, admite conexiones locales como Ollama y ofrece un modo demo con respuestas de ejemplo. Las pruebas usan Vitest.</p></details>
@@ -84,23 +84,49 @@
               </div>
             </article>
             <article class="project" id="hill-climbing" data-domains="datos calidad">
-              <img src="assets/hill-climbing.webp" width="960" height="683" alt="Simulador de Hill Climbing con laberinto y panel de decisiones" loading="lazy">
+              <img src="assets/cards/hill-climbing.webp" width="720" height="456" alt="Simulador de Hill Climbing con laberinto y panel de decisiones" loading="lazy">
               <div class="project-body"><div class="card-meta"><span>Simulador</span><span>Búsqueda heurística</span></div><h3>Hill Climbing</h3>
                 <p>Construí un simulador para ver cuándo una búsqueda que elige el mejor paso inmediato se atasca en un laberinto.</p>
                 <details><summary>Decisiones y tecnologías</summary><p>Python calcula las variantes de búsqueda y conserva las decisiones. La comparación independiente con A* confirma una ruta mínima de 16 movimientos desde la salida del mapa B.</p></details>
                 <div class="project-links"><a href="https://github.com/JuanCarlosBarronLopez/Hill-climbing">Repositorio</a><a href="https://github.com/JuanCarlosBarronLopez/Hill-climbing/blob/main/docs/imagenes/demostracion-web.mp4">Ver recorrido</a></div>
               </div>
             </article>
-            <article class="project colab" id="colab" data-domains="ia datos">
-              <img src="assets/segmentacion.webp" width="960" height="532" alt="Dispersión y centroides de los cinco grupos del experimento K-Means" loading="lazy">
-              <div class="project-body"><div class="card-meta"><span>Experimentos en Colab</span><span>Aprendizaje automático</span></div><h3>Tres cuadernos reproducibles</h3>
-                <p>Comparé clasificadores de dígitos, entrené un agente de almacén y evalué cuántos grupos describían mejor una muestra de clientes.</p>
-                <details><summary>Decisiones y tecnologías</summary><p>Python, NumPy, pandas y scikit-learn. Los cuadernos documentan modelos, datos, evaluación y errores. El experimento de refuerzo comprueba las rutas con búsqueda en anchura.</p></details>
-                <div class="project-links"><a href="https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos">Dígitos</a><a href="https://github.com/JuanCarlosBarronLopez/robot-almacen-q-learning">Robot</a><a href="https://github.com/JuanCarlosBarronLopez/segmentacion-clientes-kmeans">Segmentación</a></div>
+            <article class="project colab" id="digitos" data-domains="ia datos">
+              <img src="assets/cards/digitos.webp" width="720" height="456" alt="Gráfica de errores de KNN, SVM y MLP" loading="lazy">
+              <div class="project-body"><div class="card-meta"><span>Cuaderno académico</span><span>Clasificación</span></div><h3>Reconocimiento de dígitos</h3>
+                <p>Comparé tres clasificadores de dígitos manuscritos y revisé qué errores cambiaban al ampliar los datos de entrenamiento.</p>
+                <details><summary>Decisiones y tecnologías</summary><p>Python y scikit-learn. Comparación de KNN, SVM y MLP sobre imágenes de 8 × 8, con casos de error visibles en el cuaderno.</p></details>
+                <div class="project-links"><a href="https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos">Repositorio</a><a href="https://colab.research.google.com/github/JuanCarlosBarronLopez/reconocimiento-digitos/blob/main/reconocimiento_digitos.ipynb">Abrir en Colab</a></div>
+              </div>
+            </article>
+            <article class="project colab" id="robot" data-domains="ia datos">
+              <img src="assets/cards/robot.webp" width="720" height="456" alt="Dos rutas que evitan estantes en las cuadrículas del robot de almacén" loading="lazy">
+              <div class="project-body"><div class="card-meta"><span>Cuaderno académico</span><span>Aprendizaje por refuerzo</span></div><h3>Robot de almacén</h3>
+                <p>Entrené un agente para mover un paquete desde la salida hasta la entrega en dos mapas de un almacén.</p>
+                <details><summary>Decisiones y tecnologías</summary><p>Q-learning tabular, exploración y recompensas en Python. Verifiqué los recorridos de 8 y 14 pasos mediante búsqueda en anchura.</p></details>
+                <div class="project-links"><a href="https://github.com/JuanCarlosBarronLopez/robot-almacen-q-learning">Repositorio</a><a href="https://colab.research.google.com/github/JuanCarlosBarronLopez/robot-almacen-q-learning/blob/main/robot_almacen.ipynb">Abrir en Colab</a></div>
+              </div>
+            </article>
+            <article class="project colab" id="segmentacion" data-domains="datos">
+              <img src="assets/cards/segmentacion.webp" width="720" height="456" alt="Dispersión y centroides de cinco grupos de clientes" loading="lazy">
+              <div class="project-body"><div class="card-meta"><span>Cuaderno académico</span><span>Agrupamiento</span></div><h3>Segmentación de clientes</h3>
+                <p>Evalué qué agrupación describía mejor el ingreso y el gasto de una muestra de 200 clientes de un centro comercial.</p>
+                <details><summary>Decisiones y tecnologías</summary><p>pandas y scikit-learn. Estandaricé las dos variables y elegí la configuración de cinco grupos a partir de la silueta media de esa muestra.</p></details>
+                <div class="project-links"><a href="https://github.com/JuanCarlosBarronLopez/segmentacion-clientes-kmeans">Repositorio</a><a href="https://colab.research.google.com/github/JuanCarlosBarronLopez/segmentacion-clientes-kmeans/blob/main/segmentacion_clientes.ipynb">Abrir en Colab</a></div>
               </div>
             </article>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="shell stack-section" id="stack" aria-labelledby="stack-title">
+      <header class="section-heading"><div><p class="section-label">Herramientas y criterio</p><h2 id="stack-title">Stack técnico</h2></div><p>Qué uso y en qué proyectos puedes verlo.</p></header>
+      <div class="stack-grid">
+        <article><h3>Aplicaciones y APIs</h3><div class="tech-pills"><span>TypeScript</span><span>React</span><span>Next.js</span><span>Vue</span><span>PHP</span><span>Express</span></div><p>Interfaces de operación, catálogos de modelos y aplicaciones con servidor.</p></article>
+        <article><h3>Datos y tiempo real</h3><div class="tech-pills"><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Socket.IO</span><span>GeoJSON</span></div><p>Esquemas, persistencia y actualizaciones en vivo. Práctica adicional con PostgreSQL y Neo4j.</p></article>
+        <article><h3>IA y experimentación</h3><div class="tech-pills"><span>Python</span><span>Ollama</span><span>NumPy</span><span>pandas</span><span>scikit-learn</span><span>Colab</span></div><p>Integración de modelos y análisis de resultados reproducibles.</p></article>
+        <article><h3>Calidad y entrega</h3><div class="tech-pills"><span>Git</span><span>GitHub Actions</span><span>Docker Compose</span><span>Jest</span><span>PHPUnit</span><span>Vitest</span></div><p>Pruebas de flujos, integración, seguridad y regresiones.</p></article>
       </div>
     </section>
 
@@ -128,9 +154,22 @@
 
     <section class="shell experience" id="experiencia" aria-labelledby="experience-title">
       <header class="section-heading"><div><p class="section-label">Trayectoria</p><h2 id="experience-title">Experiencia y formación</h2></div></header>
-      <div class="experience-grid">
-        <article><h3>OMNARA S.A.S.</h3><p class="role">Fundador y desarrollador</p><p>Trabajo en el diseño, la implementación y la revisión de productos digitales. Data Forge, SchoolTrack y Tolari muestran tres tipos de trabajo dentro de la iniciativa, desde aplicaciones de gestión hasta herramientas de uso cotidiano.</p><a href="https://tolari.dev/es/">Conocer Tolari</a></article>
-        <article><h3>Universidad Tecnológica de San Juan del Río</h3><p class="role">Ingeniería en curso</p><p>Tecnologías de la Información e Innovación Digital, área de Desarrollo de Software Multiplataforma.</p><details><summary>Formación complementaria</summary><ul><li>Python Essentials 1 y 2 y Fundamentos de Linux, Cisco Networking Academy.</li><li>API Beginner Learning Path, Postman Academy.</li><li>Insignia Enterprise Design Thinking Practitioner, IBM SkillsBuild.</li><li>Scrum Fundamentals Certified, SCRUMstudy.</li><li>Curso AWS Cloud Practitioner Essentials.</li></ul></details></article>
+      <div class="work-tabs" id="bio-tabs" role="tablist" aria-label="Trayectoria profesional" hidden>
+        <button id="bio-omnara" type="button" role="tab" aria-controls="experiencia-omnara" aria-selected="true">Experiencia</button>
+        <button id="bio-academia" type="button" role="tab" aria-controls="formacion-universitaria" aria-selected="false" tabindex="-1">Formación universitaria</button>
+        <button id="bio-certificaciones" type="button" role="tab" aria-controls="certificaciones" aria-selected="false" tabindex="-1">Certificaciones y cursos</button>
+      </div>
+      <div id="experiencia-omnara" class="experience-grid timeline-content">
+        <article><h3>OMNARA S.A.S.</h3><p class="role">Fundador y desarrollador</p><p>Trabajo en el diseño, la implementación y la revisión de productos digitales. Data Forge, SchoolTrack y Tolari muestran tres tipos de trabajo, desde gestión de datos hasta herramientas de uso cotidiano.</p><a href="https://tolari.dev/es/">Conocer Tolari</a></article>
+        <article><h3>Laboratorios y práctica técnica</h3><p class="role">IA aplicada, algoritmos y datos</p><p>Integro modelos y diseño experimentos para comparar alternativas. También exploro APIs con FastAPI y aplicaciones de grafos con Neo4j. En los proyectos públicos puedes seguir las decisiones en código, documentación y pruebas.</p></article>
+      </div>
+      <div id="formacion-universitaria" class="experience-grid timeline-content">
+        <article><h3>Universidad Tecnológica de San Juan del Río</h3><p class="role">Ingeniería en curso</p><p>Tecnologías de la Información e Innovación Digital, área de Desarrollo de Software Multiplataforma.</p><a href="https://www.utsjr.edu.mx/ofertaEducativa.php">Oferta educativa</a></article>
+        <article><h3>Trabajo académico aplicado</h3><p class="role">Programación, datos e IA</p><p>Desarrollé cuadernos reproducibles de clasificación de imágenes, aprendizaje por refuerzo y agrupamiento. Los tres incluyen visualizaciones y explican cómo repetir las evaluaciones.</p></article>
+      </div>
+      <div id="certificaciones" class="experience-grid timeline-content">
+        <article><h3>Tecnología</h3><ul><li>Python Essentials 1 y 2 y Fundamentos de Linux, Cisco Networking Academy.</li><li>API Beginner Learning Path, Postman Academy.</li><li>Curso AWS Cloud Practitioner Essentials, AWS Training and Certification.</li></ul></article>
+        <article><h3>Diseño, métodos e IA</h3><ul><li>Enterprise Design Thinking Practitioner, insignia de IBM SkillsBuild.</li><li>Scrum Fundamentals Certified, SCRUMstudy.</li><li>Innovation Through Design: Think, Make, Break, Repeat, The University of Sydney y Coursera.</li><li>Cursos de fundamentos de ChatGPT, prompting responsable, productividad con IA y Copilot en Microsoft 365.</li></ul></article>
       </div>
     </section>
   </main>
