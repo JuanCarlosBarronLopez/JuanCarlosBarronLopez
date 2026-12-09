@@ -1,60 +1,169 @@
 # Juan Carlos Barrón López
 
-**Desarrollo de software · IA aplicada · Diseño de sistemas**
+**Desarrollador de software · Fundador de OMNARA S.A.S.**
 
-Construyo aplicaciones web y herramientas de datos. Al diseñarlas, me importa que las personas puedan completar su tarea y que el sistema controle quién accede a los datos y se recupere cuando falla una conexión. Estudio ingeniería en la UTSJR y soy fundador de **OMNARA S.A.S.**
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/especialidades.webp">
+  <img src="docs/assets/especialidades.gif" width="960" height="180" alt="Aplicaciones web, inteligencia artificial aplicada, algoritmos y datos, calidad y seguridad">
+</picture>
 
-[Proyectos](#proyectos) · [Cómo trabajo](#cómo-trabajo) · [Tecnologías](#tecnologías) · [OMNARA](#omnara) · [Formación](#formación) · [Contacto](#contacto)
+Me gusta trabajar en software que se pueda poner sobre la mesa y probar. En este perfil puedes recorrer una ruta de transporte, comparar modelos de IA, administrar una base de datos o ver en qué punto falla un algoritmo. Estudio ingeniería en la UTSJR y desarrollo productos en **OMNARA S.A.S.**
 
-## Proyectos
+**[Abrir el portafolio interactivo ↗](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/)** · [Formación](#formación) · [Contacto](#contacto)
 
-### Aplicaciones web y producto
+<p>
+  <a href="#software-y-producto"><kbd>Software y producto</kbd></a>
+  <a href="#ia-aplicada"><kbd>IA aplicada</kbd></a>
+  <a href="#algoritmos-y-datos"><kbd>Algoritmos y datos</kbd></a>
+  <a href="#calidad-y-seguridad"><kbd>Calidad y seguridad</kbd></a>
+  <a href="#omnara"><kbd>OMNARA</kbd></a>
+</p>
 
-**Data Forge** es una consola web para administrar bases MySQL. Permite crear tablas, editar registros y exportar datos desde la misma interfaz. El proyecto incluye un editor SQL de solo lectura, una bitácora de cambios y pruebas sobre la API y la base de datos. [Repositorio de Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge)
+## Software y producto
 
-**SchoolTrack** ayuda a coordinar el transporte escolar. Calcula recorridos por calles reales con OpenStreetMap y OSRM, y permite que cada familia siga la unidad que le corresponde. El seguimiento usa WebSockets y conserva una vía por HTTP si se interrumpe el canal. [Repositorio de SchoolTrack](https://github.com/JuanCarlosBarronLopez/SchoolTrack)
+He trabajado en aplicaciones donde la interfaz debe explicar decisiones que ocurren en el servidor. En Data Forge, las tablas determinan los formularios. En SchoolTrack, la asignación de una unidad determina qué ubicación puede ver cada familia. En Tolari, la tarea del usuario determina qué herramientas necesita y en qué orden.
 
-**Tolari** reúne herramientas para trabajar con PDF, imágenes, texto y cálculos desde el navegador. Sus flujos guían tareas concretas, como convertir varias fotos en un PDF o preparar una imagen para la web. [Abrir Tolari en español](https://tolari.dev/es/)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JuanCarlosBarronLopez/DataForge"><img src="docs/assets/data-forge.webp" width="100%" alt="Consola SQL y catálogo de tablas de Data Forge"></a>
+<h3>Data Forge</h3>
+<p><strong>OMNARA S.A.S.</strong> · Gestión de bases de datos</p>
+<p>Diseñé una consola web para crear tablas MySQL, editar registros y exportar datos. Los formularios se generan a partir del esquema de cada tabla.</p>
+<p><strong>PHP · PDO · MySQL · Docker Compose</strong></p>
+<p><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Código y puesta en marcha</a> · <a href="https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181634603">Pruebas</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack"><img src="docs/assets/schooltrack.webp" width="100%" alt="Planificador de SchoolTrack con ruta, paradas y giros calculados"></a>
+<h3>SchoolTrack</h3>
+<p><strong>OMNARA S.A.S.</strong> · Transporte en tiempo real</p>
+<p>Coordinación planifica rutas por calles reales. Los conductores comparten la ubicación de su unidad y cada familia consulta el vehículo asignado.</p>
+<p><strong>Vue · Express · MongoDB · Socket.IO · OSRM</strong></p>
+<p><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Código y capturas</a> · <a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack/blob/main/docs/ARCHITECTURE.md">Arquitectura</a></p>
+</td>
+</tr>
+</table>
 
-### IA aplicada e integración de modelos
+<details>
+<summary><strong>Qué resolví en Data Forge y SchoolTrack</strong></summary>
 
-**Chat Lab** permite elegir modelos de distintos proveedores y comparar dos configuraciones con el mismo mensaje. Consulta los catálogos disponibles, admite modelos locales mediante Ollama y exporta las comparaciones. [Repositorio de Chat Lab](https://github.com/JuanCarlosBarronLopez/ChatBot)
+- **Data Forge.** Separé la exploración de datos de las operaciones de edición. La consola SQL permite lecturas y el panel usa Server-Sent Events para mostrar actividad sin recargar la página. PHPUnit cubre autenticación, catálogo, migraciones y entrega de eventos. [Caso técnico de Data Forge](portfolio/evidencia.md#data-forge--administrar-bases-mysql-desde-la-web)
+- **SchoolTrack.** El servidor persiste las posiciones y verifica permisos antes de entregar cada evento. Si se interrumpe Socket.IO, la interfaz consulta y recupera el estado mediante HTTP. OSRM calcula el recorrido y las indicaciones a partir de la red vial de OpenStreetMap. [Caso técnico de SchoolTrack](portfolio/evidencia.md#schooltrack--transporte-escolar-y-ubicación-en-tiempo-real)
 
-### Algoritmos, aprendizaje automático y datos
+</details>
 
-**Hill Climbing** muestra por qué un algoritmo que elige la mejor opción inmediata puede quedar atrapado en un laberinto. El simulador en Python permite comparar variantes, inspeccionar cada decisión y reproducir el experimento. [Repositorio de Hill Climbing](https://github.com/JuanCarlosBarronLopez/Hill-climbing)
+### Tolari
 
-En Colab documento tres experimentos de aprendizaje automático. Cada cuaderno describe los datos, el método y cómo repetir la evaluación. [Reconocimiento de dígitos](https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos) · [Robot de almacén con Q-learning](https://github.com/JuanCarlosBarronLopez/robot-almacen-q-learning) · [Segmentación con K-Means](https://github.com/JuanCarlosBarronLopez/segmentacion-clientes-kmeans)
+<a href="https://tolari.dev/es/"><img src="docs/assets/tolari.webp" width="700" height="457" alt="Tolari en español con un buscador, accesos a herramientas y guías de tareas"></a>
 
-**[Ver los casos técnicos, las pruebas y la demostración animada](portfolio/evidencia.md)**
+**OMNARA S.A.S. · Producto disponible en la web.** Tolari reúne herramientas de PDF, imágenes, texto y cálculos. Organicé la entrada alrededor de tareas concretas, como preparar una imagen para la web o combinar varias fotos en un solo documento. Cada ficha explica cómo se procesan los datos de esa herramienta. [Abrir Tolari](https://tolari.dev/es/) · [Probar el formateador JSON](https://tolari.dev/devutility/es/tools/json-format.html)
 
-<a href="portfolio/evidencia.md#schooltrack--transporte-escolar-y-ubicación-en-tiempo-real"><img src="portfolio/media/schooltrack.webp" width="620" height="592" alt="Planificador de SchoolTrack con una ruta real en San Juan del Río, una parada, distancia e indicaciones de giro"></a>
+## IA aplicada
 
-## Cómo trabajo
+He usado asistentes de IA para desarrollar software y también he integrado modelos dentro de aplicaciones. En el primer caso reviso los cambios y compruebo el resultado. En el segundo, diseño el flujo para elegir proveedores, comparar configuraciones y entender qué ocurre cuando un servicio falla.
 
-1. **Defino qué debe resolver el producto.** Aclaro quién lo usa, qué datos necesita y qué condiciones deben cumplirse para dar una tarea por terminada.
-2. **Diseño y compruebo el cambio.** Uso asistentes de IA para explorar opciones, revisar código y preparar pruebas. Verifico el resultado con código, datos de prueba y el comportamiento de la aplicación.
-3. **Dejo una forma de reproducirlo.** Documento el arranque y las decisiones que afectan el mantenimiento. En SchoolTrack, por ejemplo, las pruebas verifican quién puede recibir la posición de una unidad. [Ver la ejecución en GitHub Actions](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209)
+<table>
+<tr>
+<td width="48%" valign="top"><a href="https://github.com/JuanCarlosBarronLopez/ChatBot"><img src="docs/assets/chat-lab.webp" width="100%" alt="Comparación A/B de dos respuestas en Chat Lab"></a></td>
+<td width="52%" valign="top">
+<h3>Chat Lab</h3>
+<p><strong>Laboratorio de integración de modelos</strong></p>
+<p>Elige un proveedor y consulta qué modelos ofrece. Puedes comparar dos configuraciones con el mismo mensaje, registrar un modelo manualmente y exportar las respuestas para revisarlas.</p>
+<p><strong>Next.js · React · TypeScript · Vitest</strong></p>
+<p><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repositorio</a> · <a href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/main/lib/ai">Integración de proveedores</a> · <a href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/main/tests">Pruebas</a></p>
+</td>
+</tr>
+</table>
 
-## Tecnologías
+<details>
+<summary><strong>Cómo funciona la comparación</strong></summary>
 
-- **Aplicaciones y APIs** · TypeScript, React y Next.js en Chat Lab. Vue, Vite, Node.js y Express en SchoolTrack. PHP y PDO en Data Forge.
-- **Datos y sistemas en tiempo real** · MySQL para esquemas y transacciones. MongoDB y Socket.IO para el seguimiento. Server-Sent Events para actualizar el panel de Data Forge.
-- **IA y experimentación** · Python, NumPy, pandas, scikit-learn y Jupyter/Colab. Integración de modelos locales y remotos en aplicaciones.
-- **Pruebas y entrega** · Git, GitHub Actions y Docker Compose. PHPUnit y PHPStan en Data Forge, Jest en SchoolTrack y Vitest en Chat Lab.
+- El servidor consulta los catálogos de proveedores como Gemini, OpenAI, Anthropic y OpenRouter. También puede conectarse con Ollama para usar modelos locales.
+- La comparación mantiene el mensaje en común y permite cambiar modelo o configuración. El modo de demostración usa respuestas de ejemplo para recorrer la interfaz.
+- Las pruebas cubren el descubrimiento de modelos, la validación de solicitudes, la generación y los componentes. [Ver los casos y la implementación](portfolio/evidencia.md#ia-aplicada)
 
-También exploro APIs con FastAPI y bases de datos de grafos con Neo4j en prototipos locales.
+</details>
+
+## Algoritmos y datos
+
+Me interesa ver dónde falla una solución y poder repetir las condiciones del fallo. En estos proyectos comparé variantes de un algoritmo, revisé errores de clasificación y medí cómo cambian los resultados con distintos datos o parámetros.
+
+### Hill Climbing
+
+<a href="https://github.com/JuanCarlosBarronLopez/Hill-climbing"><img src="docs/assets/hill-climbing.webp" width="700" height="498" alt="Simulador web con un laberinto, controles de ejecución y el razonamiento de cada movimiento"></a>
+
+Construí un simulador para explicar por qué elegir el mejor siguiente paso puede dejarte atrapado en un laberinto. Puedes cambiar el mapa y la variante, avanzar paso a paso y abrir el historial de decisiones. El motor está escrito en Python. [Abrir el repositorio](https://github.com/JuanCarlosBarronLopez/Hill-climbing) · [Ver la demostración](portfolio/evidencia.md#hill-climbing--reproducir-un-fallo-de-la-búsqueda-local)
+
+<details>
+<summary><strong>Ver la gráfica del experimento</strong></summary>
+
+<img src="docs/assets/benchmark.webp" width="720" height="308" alt="En el mapa B el método de mayor mejora llega desde 24 de 50 celdas y la penalización por revisitas llega desde 50 de 50">
+
+La comparación usa distancia Manhattan, cuatro direcciones y los mismos 50 puntos de partida. Una implementación independiente de A* confirma una ruta mínima de 16 movimientos desde la salida marcada. [Datos y método del experimento](https://github.com/JuanCarlosBarronLopez/Hill-climbing/blob/main/results/tabla_metricas.md)
+
+</details>
+
+### Laboratorio de aprendizaje automático en Colab
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/assets/digitos.webp" width="100%" alt="Gráfica de errores de KNN, SVM y MLP con dos estrategias de entrenamiento">
+<h3>Reconocimiento de dígitos</h3>
+<p>Comparé KNN, SVM y una red MLP sobre imágenes de 8 × 8 píxeles. Revisé qué errores cambian al aumentar el conjunto de entrenamiento.</p>
+<p><a href="https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos">Ver modelos y errores</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="docs/assets/robot.webp" width="100%" alt="Rutas de 8 y 14 movimientos en dos cuadrículas de almacén">
+<h3>Robot de almacén</h3>
+<p>Entrené un agente con Q-learning y comprobé las rutas de 8 y 14 movimientos con búsqueda en anchura en dos mapas de prueba.</p>
+<p><a href="https://github.com/JuanCarlosBarronLopez/robot-almacen-q-learning">Ver entrenamiento y evaluación</a></p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Segmentación de clientes con K-Means</strong></summary>
+
+<img src="docs/assets/segmentacion.webp" width="640" height="355" alt="Dispersión de ingresos y gasto con los centroides de cinco grupos">
+
+Estandaricé ingreso y gasto y comparé configuraciones de dos a diez grupos en una muestra de 200 clientes. Cinco obtuvo la mejor silueta media en esa muestra. El cuaderno documenta la comparación y describe los perfiles resultantes. [Ver el análisis de segmentación](https://github.com/JuanCarlosBarronLopez/segmentacion-clientes-kmeans)
+
+</details>
+
+## Calidad y seguridad
+
+Para revisar un cambio vuelvo al escenario que debe funcionar. En SchoolTrack, la prueba importante es que dos cuentas con unidades distintas reciban ubicaciones distintas. En Data Forge, es que la consola respete la política de lectura. En el simulador, es que otra persona pueda ejecutar el mismo caso y comprobar el resultado.
+
+| Trabajo | Ejemplo que puedes revisar |
+| --- | --- |
+| Permisos y recuperación | SchoolTrack verifica la audiencia del GPS y la recuperación de la sesión. [Verificación en GitHub Actions](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209) |
+| Validación de datos | Data Forge valida consultas, registra cambios y prueba migraciones. [Pruebas de Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge/tree/main/tests) |
+| Integración y mantenimiento | Chat Lab prueba catálogos, entradas y respuestas ante distintos proveedores. [Pruebas de Chat Lab](https://github.com/JuanCarlosBarronLopez/ChatBot/tree/main/tests) |
+
+<details>
+<summary><strong>Mapa de tecnologías y dónde las uso</strong></summary>
+
+- **Interfaces web** · Vue, Pinia y Vite en SchoolTrack. React, Next.js y TypeScript en Chat Lab.
+- **Backend** · PHP y PDO en Data Forge. Node.js y Express en SchoolTrack. Práctica local con FastAPI.
+- **Persistencia** · MySQL en Data Forge, MongoDB en SchoolTrack y Redis como opción para el límite de solicitudes. Exploración local de relaciones con Neo4j.
+- **Datos e IA** · Python, NumPy, pandas y scikit-learn en los cuadernos. APIs de modelos y Ollama en Chat Lab.
+- **Verificación y entrega** · Git, GitHub Actions, Docker Compose, Jest, Vitest, PHPUnit y PHPStan.
+
+</details>
 
 ## OMNARA
 
-Fundé **OMNARA S.A.S.** para desarrollar productos digitales y explorar la automatización y la IA aplicada. En mis proyectos participo en la definición del problema, el diseño técnico, la implementación y la revisión antes de entregar. Tolari permite ver esa labor en un producto disponible en la web.
+**Fundador y desarrollador de OMNARA S.A.S.** Me ocupo de definir el problema, elegir la arquitectura, desarrollar y verificar lo que se entrega. Data Forge, SchoolTrack y Tolari llevan esta marca. Los laboratorios y cuadernos de este perfil muestran mi práctica en otras áreas.
+
+[Ver la experiencia en OMNARA](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#experiencia)
 
 ## Formación
 
-**Ingeniería en Tecnologías de la Información e Innovación Digital**, en curso en la Universidad Tecnológica de San Juan del Río. Área de Desarrollo de Software Multiplataforma. [Oferta educativa de la UTSJR](https://www.utsjr.edu.mx/ofertaEducativa.php)
+**Ingeniería en Tecnologías de la Información e Innovación Digital**, en curso en la Universidad Tecnológica de San Juan del Río. Mi área es Desarrollo de Software Multiplataforma. [Oferta educativa de la UTSJR](https://www.utsjr.edu.mx/ofertaEducativa.php)
 
 <details>
-<summary>Ver formación complementaria</summary>
+<summary><strong>Ver cursos, insignias y certificaciones</strong></summary>
 
 - **Cisco Networking Academy** · Fundamentos de Linux y Python Essentials 1 y 2.
 - **Postman Academy** · API Beginner Learning Path.
@@ -67,4 +176,4 @@ Fundé **OMNARA S.A.S.** para desarrollar productos digitales y explorar la auto
 
 ## Contacto
 
-Me interesan oportunidades de desarrollo de software, backend e integración de IA. [Conectar en LinkedIn](https://www.linkedin.com/in/juancarlos-barron/)
+Me interesan oportunidades de desarrollo de software, backend e integración de IA. [LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [Portafolio interactivo](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) · [Casos técnicos](portfolio/evidencia.md)
