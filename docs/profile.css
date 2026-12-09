@@ -72,11 +72,21 @@ h1 { margin-top: .75rem; font-size: clamp(3.15rem, 6.1vw, 5.7rem); letter-spacin
 .feature-bottom div > span { margin-top: .2rem; color: #cdddEE; font-size: .84rem; }
 .direction { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; flex: none; border: 1px solid #8fa3bd; border-radius: 50%; }
 .portfolio { background: var(--card); border-block: 1px solid var(--line); }
-.portfolio .shell, .results .shell, .experience, .stack-section { padding-block: clamp(2.4rem, 5vw, 5rem); }
+.portfolio .shell, .results .shell, .experience, .stack-section, .method-section { padding-block: clamp(2.4rem, 5vw, 5rem); }
+.technical { padding-block: 0 clamp(2.4rem, 5vw, 5rem); }
 .section-heading { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(13rem, .85fr); gap: .9rem 2.5rem; align-items: end; margin-bottom: 1.7rem; }
 .section-heading > p { max-width: 45ch; color: var(--muted); }
 .section-label { color: var(--rust); font-weight: 730; font-size: .86rem; }
 h2 { font-size: clamp(2rem, 4.2vw, 3.75rem); letter-spacing: -.06em; line-height: .99; margin-top: .3rem; }
+.focus-grid { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); gap: 1.15rem; align-items: start; }
+.focus-figure { background: #241831; border-radius: 12px; overflow: hidden; }
+.focus-figure img { width: 100%; height: auto; }
+.work-tabs.focus-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.focus-panel { padding: 1.05rem; border: 1px solid var(--line); border-radius: 9px; background: var(--card); }
+.focus-panel + .focus-panel { margin-top: .65rem; }
+.focus-panel[hidden] + .focus-panel { margin-top: 0; }
+.focus-panel p { color: var(--muted); margin-top: .5rem; }
+.focus-panel a { display: inline-flex; align-items: center; min-height: 44px; margin-top: .22rem; font-weight: 670; }
 .work-tabs { display: flex; flex-wrap: wrap; gap: .46rem; margin-bottom: .85rem; }
 .work-tabs button { min-height: 44px; background: var(--card); color: var(--ink); border: 1px solid #7788a0; border-radius: 6px; padding: .48rem .76rem; font-weight: 650; }
 .work-tabs button:hover { background: #efe4f8; }
@@ -108,6 +118,8 @@ summary { min-height: 44px; padding-block: .55rem; font-weight: 670; }
 .stack-grid article:nth-child(2) { border-top: 3px solid #17695c; color: #155e52; }
 .stack-grid article:nth-child(3) { border-top: 3px solid #6c389a; color: #60318b; }
 .stack-grid article:nth-child(4) { border-top: 3px solid #914625; color: #7b3d21; }
+.stack-grid article:nth-child(5) { border-top: 3px solid #6c389a; color: #60318b; }
+.stack-grid article:nth-child(6) { border-top: 3px solid #17695c; color: #155e52; }
 .stack-grid p { margin-top: .5rem; color: var(--muted); }
 .tech-pills { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .65rem; }
 .tech-pills span { display: inline-block; padding: .12rem .42rem; background: #f0ebf7; border-radius: 4px; font-weight: 690; font-size: .84rem; }
@@ -128,6 +140,12 @@ figcaption span { font-size: .85rem; line-height: 1.42; }
 .fill.full { width: 100%; background: var(--mint); }
 .benchmark > p { margin-top: .76rem; font-size: .8rem; }
 .lab-evidence img { width: 100%; height: auto; margin-top: .8rem; border-radius: 5px; background: white; }
+.method-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .7rem; list-style: none; counter-reset: step; margin: 0; padding: 0; }
+.method-steps li { min-width: 0; padding: .95rem; border-top: 3px solid #8f65b4; background: var(--card); border-radius: 6px; }
+.method-steps li::before { counter-increment: step; content: counter(step); display: grid; align-content: center; justify-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--navy); color: white; margin-bottom: .53rem; font-weight: 700; }
+.method-steps strong { color: var(--ink); }
+.method-steps p { margin-top: .25rem; color: var(--muted); font-size: .91rem; }
+.experience { padding-top: 0; }
 .experience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
 .experience-grid article { border-top: 3px solid var(--navy); padding: .85rem 0; }
 .experience-grid p { margin-top: .45rem; max-width: 65ch; }
@@ -144,7 +162,7 @@ figcaption span { font-size: .85rem; line-height: 1.42; }
 }
 @media (max-width: 47rem) {
   .shell { width: min(calc(100% - 2rem), 74rem); }
-  .hero, .section-heading { grid-template-columns: minmax(0, 1fr); }
+  .hero, .section-heading, .focus-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 1.45rem; }
   h1 { font-size: clamp(3.15rem, 11vw, 5.4rem); }
   .hero-project { max-width: 32rem; }

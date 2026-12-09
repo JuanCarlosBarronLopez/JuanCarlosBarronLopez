@@ -2,7 +2,7 @@
 
 # Juan Carlos Barrón López
 
-**Desarrollo de software · IA aplicada · Arquitectura de soluciones**
+**Desarrollo de software · Ingeniería de IA aplicada · Arquitectura y seguridad**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/escritura-estatica.png">
@@ -11,7 +11,7 @@
 
 [![Abrir portafolio](https://img.shields.io/badge/Portafolio-interactivo-6D3EB3?style=flat-square)](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Carlos%20Barr%C3%B3n-2268A4?style=flat-square)](https://www.linkedin.com/in/juancarlos-barron/)
 
-[Sobre mí](#sobre-mí) · [Enfoque técnico](#enfoque-técnico) · [Stack](#stack) · [Repositorios](#repositorios) · [Experiencia](#experiencia) · [Certificaciones](#certificaciones-y-formación) · [Resultados](#resultados)
+[Sobre mí](#sobre-mí) · [Enfoque técnico](#enfoque-técnico) · [Stack](#stack) · [Repositorios](#repositorios) · [Experiencia](#experiencia) · [Cómo trabajo](#cómo-trabajo) · [Formación](#certificaciones-y-formación) · [Resultados](#resultados)
 
 </div>
 
@@ -19,22 +19,28 @@
 
 ## Sobre mí
 
-Diseño sistemas desde la arquitectura, con atención a la seguridad, la privacidad y la recuperación ante fallos. Me interesa entender cómo se conectan las piezas de un producto, desde lo que ve una persona en la pantalla hasta los permisos y los datos que sostienen esa operación.
+Soy desarrollador de software y oriento mi carrera hacia la ingeniería de inteligencia artificial. Me atraen los problemas que exigen entender tanto los modelos y los datos como el sistema que los pone en manos de las personas. La arquitectura, la seguridad y la privacidad forman parte de ese trabajo desde el diseño.
 
-Integro inteligencia artificial con un propósito concreto. La uso para explorar soluciones, revisar cambios y preparar pruebas. Cuando el producto incorpora modelos, como en Chat Lab, me interesa que elegir una opción, comparar respuestas y revisar el resultado sean parte del mismo flujo.
+Disfruto investigar por qué algo funciona, encontrar el origen de un fallo y explicar una decisión técnica con claridad. Puedo llevar una idea desde sus requisitos hasta la entrega o incorporarme a un sistema existente para integrar una función, corregir un problema o mejorar su estructura. Cuando necesito aprender una tecnología, parto de la documentación y la pongo a prueba con un caso concreto.
 
-Soy fundador de **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la Información e Innovación Digital en la **Universidad Tecnológica de San Juan del Río**. Trabajo tanto en productos web como en laboratorios de algoritmos y datos donde puedo comprobar cómo cambia un resultado y por qué.
+Fundé **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la Información e Innovación Digital en la **Universidad Tecnológica de San Juan del Río**. Me interesa aportar a equipos de software, backend e IA aplicada donde pueda construir, aprender y compartir lo que descubro.
 
 ## Enfoque técnico
 
+<p align="center"><img src="docs/assets/mapa-competencias.webp" width="790" height="515" alt="Mapa de competencias conectado por seis áreas: ingeniería de IA, arquitectura, seguridad, calidad y entrega, datos y grafos y desarrollo de software"></p>
+
 <table>
 <tr>
-<td width="50%" valign="top"><h3>Arquitectura y producto</h3><p>Diseño interfaces, servicios y almacenamiento alrededor de la tarea que la aplicación debe resolver.</p><p><a href="#software-y-producto">Proyectos de software</a></p></td>
-<td width="50%" valign="top"><h3>Seguridad y privacidad</h3><p>Defino permisos, valido entradas y pruebo cómo se comporta la aplicación ante fallos.</p><p><a href="#calidad-y-seguridad">Pruebas y decisiones</a></p></td>
+<td width="50%" valign="top"><h3>Ingeniería de IA aplicada</h3><p>Integro modelos locales y remotos, diseño flujos con agentes y comparo resultados. Me interesa cómo elegir un modelo según la calidad que exige la tarea, su latencia y su coste.</p><p><a href="#ia-aplicada">Proyectos de IA</a></p></td>
+<td width="50%" valign="top"><h3>Arquitectura e integración</h3><p>Traduzco requisitos en componentes, APIs y modelos de datos. Documento las decisiones y trabajo con adaptadores, eventos y vías de recuperación cuando un servicio falla.</p><p><a href="#software-y-producto">Proyectos de software</a></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Inteligencia artificial aplicada</h3><p>Integro proveedores, modelos locales y flujos de comparación dentro de aplicaciones.</p><p><a href="#ia-aplicada">Laboratorios de IA</a></p></td>
-<td width="50%" valign="top"><h3>Algoritmos y datos</h3><p>Reproduzco experimentos de búsqueda, clasificación, agrupamiento y aprendizaje por refuerzo.</p><p><a href="#algoritmos-y-datos">Simulador y cuadernos</a></p></td>
+<td width="50%" valign="top"><h3>Seguridad y privacidad</h3><p>Trabajo con autenticación, sesiones, control de acceso, validación y protección de datos. Reviso qué información y herramientas necesita cada componente, también cuando intervienen agentes o modelos.</p><p><a href="#calidad-y-seguridad">Controles y pruebas</a></p></td>
+<td width="50%" valign="top"><h3>Desarrollo y mantenimiento</h3><p>Construyo interfaces, servicios y automatizaciones. En código existente, reproduzco el fallo, busco el cambio que lo resuelve y compruebo que el resto del flujo siga funcionando.</p><p><a href="#cómo-trabajo">Cómo trabajo</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Algoritmos, datos y grafos</h3><p>Modelo relaciones con Neo4j y Cypher, exploro recorridos y visualizo conexiones. También preparo datos y diseño experimentos de búsqueda, clasificación, agrupamiento y aprendizaje por refuerzo.</p><p><a href="#algoritmos-y-datos">Simulador y cuadernos</a></p></td>
+<td width="50%" valign="top"><h3>Calidad y entrega</h3><p>Defino criterios de aceptación, reviso código, depuro con registros y pruebas aisladas, y preparo entregas que se puedan reproducir y mantener.</p><p><a href="#calidad-y-seguridad">Verificación y entrega</a></p></td>
 </tr>
 </table>
 
@@ -42,17 +48,17 @@ Soy fundador de **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la In
 
 <div align="center">
 
-**Lenguajes y web**
+**Lenguajes y fundamentos web**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,php,html,css&amp;theme=dark" width="282" height="44" alt="Python, TypeScript, JavaScript, PHP, HTML y CSS">
+<img src="https://skillicons.dev/icons?i=python,ts,js,cs,cpp,php,html,css&amp;theme=dark" width="376" height="44" alt="Python, TypeScript, JavaScript, C#, C++, PHP, HTML y CSS">
 
 **Interfaces, backend y APIs**
 
-<img src="https://skillicons.dev/icons?i=vue,react,nextjs,nodejs,express,fastapi&amp;theme=dark" width="282" height="44" alt="Vue, React, Next.js, Node.js, Express y FastAPI">
+<img src="https://skillicons.dev/icons?i=vue,react,nextjs,nodejs,express,fastapi,django,vite&amp;theme=dark" width="376" height="44" alt="Vue, React, Next.js, Node.js, Express, FastAPI, Django y Vite">
 
 **Datos e infraestructura**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,docker,linux&amp;theme=dark" width="282" height="44" alt="MySQL, MongoDB, Redis, PostgreSQL, Docker y Linux">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,sqlite,docker,linux,cloudflare&amp;theme=dark" width="376" height="44" alt="MySQL, MongoDB, Redis, PostgreSQL, SQLite, Docker, Linux y Cloudflare">
 
 **Control de cambios, pruebas y entrega**
 
@@ -60,13 +66,23 @@ Soy fundador de **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la In
 
 </div>
 
-| Área | Dónde lo aplico |
+| Área | Tecnologías y alcance |
 | :--- | :--- |
-| Aplicaciones web | Vue, Pinia y Vite en SchoolTrack. React, Next.js y TypeScript en Chat Lab. PHP y PDO en Data Forge. |
-| Persistencia y tiempo real | MySQL y Server-Sent Events en Data Forge. MongoDB, Socket.IO y GeoJSON en SchoolTrack. Redis como opción para el límite de solicitudes en Data Forge. |
-| IA y datos | APIs de modelos y Ollama en Chat Lab. Python, NumPy, pandas y scikit-learn en los cuadernos de experimentación. |
-| Calidad y entrega | Git, GitHub Actions y Docker Compose. PHPUnit y PHPStan en Data Forge, Jest en SchoolTrack y Vitest en Chat Lab. |
-| Prototipos locales | Práctica de APIs y persistencia con FastAPI y PostgreSQL. Exploración de relaciones con Neo4j y visualización de grafos. |
+| Lenguajes | Python, JavaScript y TypeScript para aplicaciones, APIs, automatización y datos. C# y C++ forman parte de mi práctica de programación. PHP para aplicaciones web y familiaridad con Dart. |
+| Aplicaciones y APIs | React, Next.js, Vue, Pinia, Vite, Node.js, Express y PHP/PDO. Prototipos locales con FastAPI y Django. APIs REST, integraciones por webhooks, WebSockets y Server-Sent Events. |
+| Ingeniería de IA | APIs de modelos como OpenAI y Gemini, modelos locales con Ollama, comparación A/B, agentes con herramientas y flujos con MCP e instrucciones reutilizables. Codex y OpenCode forman parte de mi entorno de desarrollo. |
+| Datos, algoritmos y grafos | SQL, MySQL, MongoDB, Redis, SQLite, NumPy, pandas, scikit-learn y Jupyter/Colab. En proyectos locales, PostgreSQL, SQLAlchemy, Neo4j, consultas Cypher y visualización con Cytoscape.js. |
+| Modelado y seguridad | Diagramas UML y entidad-relación, flujos y documentación con Mermaid. Autenticación, autorización por roles, JWT y sesiones, hashing, validación y consultas parametrizadas. |
+| Automatización, pruebas y operación | Git, Playwright, Postman, Python, n8n, Linux, Docker Compose y configuración de DNS y TLS con Cloudflare. Las suites del portafolio incluyen Jest, Vitest, PHPUnit y PHPStan, con verificaciones en GitHub Actions. |
+
+<details>
+<summary><strong>Otras áreas de práctica y formación</strong></summary>
+
+- **Plataformas de datos.** Familiaridad con Supabase y Firebase. Preparación, limpieza y filtrado de datos con Power BI.
+- **Infraestructura.** Fundamentos de servicios cloud y orquestación con Kubernetes. Formación en AWS Cloud Practitioner Essentials.
+- **Organización del trabajo.** Planificación con Scrum y Kanban, documentación de decisiones y seguimiento de entregables.
+
+</details>
 
 ---
 
@@ -175,7 +191,7 @@ En cada tarjeta encontrarás qué hace el proyecto, con qué lo construí y dón
 
 ## OMNARA
 
-**OMNARA S.A.S.** es la empresa desde la que desarrollo productos digitales. Data Forge y SchoolTrack son los proyectos de código público que muestro aquí. Tolari es un producto web publicado para tareas cotidianas.
+Fundé **OMNARA S.A.S.** para desarrollar productos digitales y trabajar en problemas que combinan software, automatización e IA. Mi participación abarca requisitos, decisiones de arquitectura, desarrollo y verificación. Tolari es el producto web que se puede abrir directamente. Data Forge y SchoolTrack permiten revisar el código y las decisiones técnicas.
 
 <table>
 <tr>
@@ -186,32 +202,44 @@ En cada tarjeta encontrarás qué hace el proyecto, con qué lo construí y dón
 
 ## Experiencia
 
-Además del código, trabajo en las decisiones que definen un proyecto. Aclaro el problema, reviso si la solución es viable, diseño cómo se conectan sus partes y compruebo el resultado con escenarios de uso. El portafolio reúne evidencia de ese trabajo en distintos ámbitos.
+Mi experiencia reúne desarrollo de productos, automatización e investigación aplicada. También he trabajado sobre aplicaciones que ya existían, donde la prioridad es entender el comportamiento actual y mejorar una parte sin perder lo que funciona.
 
 <details open>
 <summary><strong>Desarrollo de productos en OMNARA</strong></summary>
 
-En Data Forge trabajé con formularios que dependen del esquema de la base. En SchoolTrack, con permisos de seguimiento y rutas por calles. En Tolari, con la organización de herramientas y recorridos para tareas concretas. Estos casos me han permitido ocuparme tanto de la interfaz como del comportamiento del sistema.
+Como fundador y desarrollador, he trabajado con requisitos, interfaces, servicios, datos y despliegue. Durante una estadía profesional de cuatro meses desarrollé de forma individual automatizaciones con Python y n8n, y un prototipo interno que coordinaba distintos modelos de IA.
 
 </details>
 
 <details>
 <summary><strong>IA, automatización y experimentación</strong></summary>
 
-He integrado modelos remotos y locales, y he construido flujos que permiten comparar configuraciones. En mis prácticas con Python he trabajado con búsqueda, aprendizaje por refuerzo, clasificación y agrupamiento. También exploro APIs con FastAPI y modelos de relaciones con Neo4j en prototipos locales.
+He integrado modelos remotos y locales, construido flujos de comparación y practicado con agentes que usan herramientas. Mi trabajo de datos incluye limpieza y transformación, diseño de experimentos y análisis de errores. También he desarrollado prototipos con FastAPI y explorado relaciones y dependencias con Neo4j y Cypher.
 
 </details>
 
 <details>
 <summary><strong>Verificación, documentación y entrega</strong></summary>
 
-Uso Git para mantener trazables los cambios y documento el arranque y las decisiones que afectan el mantenimiento. He trabajado con pruebas de interfaz, integración, permisos y datos, y con entregas que se pueden comprobar mediante GitHub Actions y Docker Compose.
+Trabajo con requisitos y criterios de aceptación, revisión de código, depuración y pruebas de regresión. Uso Git para mantener los cambios trazables y documento lo necesario para ejecutar, revisar o mantener una aplicación. Adapto mi forma de trabajar a las convenciones del equipo y al alcance de la entrega.
 
 </details>
+
+## Cómo trabajo
+
+<p align="center"><img src="docs/assets/modo-de-trabajo.webp" width="790" height="219" alt="Flujo de trabajo en cinco pasos: entender, diseñar, implementar, verificar y entregar"></p>
+
+1. **Entender.** Defino qué debe cambiar, quién lo necesita y cómo sabremos si se resolvió.
+2. **Diseñar.** Comparo alternativas, sitúo los datos y los permisos, y decido qué vale la pena automatizar.
+3. **Implementar.** Trabajo en cambios revisables. Cuando uso asistentes de IA, delimito la tarea y compruebo el código resultante.
+4. **Verificar.** Reproduzco el caso, pruebo los escenarios límite y reviso el comportamiento después del cambio.
+5. **Entregar.** Documento las decisiones, preparo el despliegue o la reproducción y dejo claro qué mantiene operativo el sistema.
 
 ## Certificaciones y formación
 
 **Ingeniería en Tecnologías de la Información e Innovación Digital**, en curso en la Universidad Tecnológica de San Juan del Río. Área de Desarrollo de Software Multiplataforma. [Oferta educativa de la UTSJR](https://www.utsjr.edu.mx/ofertaEducativa.php)
+
+**Idiomas** · Español nativo e inglés intermedio (B1).
 
 <details open>
 <summary><strong>Credenciales y cursos principales</strong></summary>
@@ -241,9 +269,9 @@ Uso Git para mantener trazables los cambios y documento el arranque y las decisi
 
 | Área | Práctica actual |
 | :--- | :--- |
-| APIs y persistencia | Prototipos con FastAPI y PostgreSQL para practicar validación y modelos de datos. |
-| Grafos | Exploración de relaciones con Neo4j y visualizaciones para consultar conexiones. |
-| Automatización educativa | Experimentos locales de producción de material técnico. |
+| Agentes y evaluación | Prototipos para coordinar herramientas, delimitar permisos y comparar calidad, latencia y coste. |
+| Grafos y contexto | Exploración de Neo4j y Cypher para recorrer y visualizar relaciones. |
+| APIs y automatización | Práctica local con FastAPI, PostgreSQL y flujos para producción de material técnico. |
 
 ## Resultados
 

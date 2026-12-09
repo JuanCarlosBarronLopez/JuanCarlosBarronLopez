@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portafolio de Juan Carlos Barrón López. Aplicaciones web, IA aplicada, algoritmos y datos. Proyectos, decisiones técnicas y pruebas.">
+  <meta name="description" content="Juan Carlos Barrón López. Desarrollo de software e ingeniería de IA aplicada con bases en arquitectura, seguridad, algoritmos y grafos.">
   <title>Juan Carlos Barrón López · Portafolio</title>
-  <link rel="stylesheet" href="profile.css">
-  <script src="profile.js" defer></script>
+  <link rel="stylesheet" href="profile.css?v=4">
+  <script src="profile.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Ir al contenido</a>
@@ -22,14 +22,14 @@
   <main id="contenido">
     <section class="shell hero" id="inicio" aria-labelledby="nombre">
       <div class="hero-copy">
-        <p class="role">Desarrollador de software · Fundador de OMNARA S.A.S.</p>
+        <p class="role">Desarrollador de software · Ingeniería de IA aplicada</p>
         <h1 id="nombre">Juan Carlos<br>Barrón López<span class="dot">.</span></h1>
         <div class="rotation">
           <p id="rotor">Arquitectura, seguridad e inteligencia integrada.</p>
           <button type="button" class="motion-toggle" id="motion" aria-label="Pausar rotación" title="Pausar rotación" hidden><span aria-hidden="true">Ⅱ</span></button>
         </div>
-        <p class="intro">Diseño sistemas desde la arquitectura. Trabajo en aplicaciones web, integración de modelos y experimentos de datos. En cada proyecto puedes ver qué construí y cómo comprobé el resultado.</p>
-        <div class="hero-actions"><a class="primary" href="#competencias">Explorar proyectos</a><a class="secondary" href="https://github.com/JuanCarlosBarronLopez">Ver GitHub <span aria-hidden="true">↗</span></a></div>
+        <p class="intro">Me interesa construir los sistemas que ponen modelos y datos al servicio de las personas. Trabajo desde la arquitectura y la seguridad, y disfruto tanto dar forma a una idea como mejorar una aplicación que ya está en marcha.</p>
+        <div class="hero-actions"><a class="primary" href="#competencias">Explorar proyectos</a><a class="secondary" href="#enfoque">Ver mi enfoque</a></div>
       </div>
       <a class="hero-project" href="#schooltrack" aria-label="Ver el proyecto destacado SchoolTrack">
         <div class="feature-top"><span class="project-mark"><span aria-hidden="true"></span> Proyecto destacado</span><span>OMNARA S.A.S.</span></div>
@@ -38,9 +38,32 @@
       </a>
     </section>
 
+    <section class="shell technical" id="enfoque" aria-labelledby="focus-title">
+      <header class="section-heading"><div><p class="section-label">Qué sé hacer</p><h2 id="focus-title">Enfoque técnico</h2></div><p>Me gusta entender un problema completo. A veces la tarea es elegir un modelo o definir una API. Otras veces es encontrar el origen de un fallo y corregirlo.</p></header>
+      <div class="focus-grid">
+        <figure class="focus-figure"><img src="assets/mapa-competencias.webp" width="1120" height="730" alt="Mapa de competencias con seis áreas conectadas: ingeniería de IA, arquitectura, seguridad, calidad y entrega, datos y grafos y desarrollo" loading="lazy"></figure>
+        <div class="focus-directory">
+          <div class="work-tabs focus-tabs" id="focus-tabs" role="tablist" aria-label="Explorar áreas técnicas" hidden>
+            <button id="focus-ia-tab" type="button" role="tab" aria-controls="focus-ia" aria-selected="true">Ingeniería de IA</button>
+            <button id="focus-arquitectura-tab" type="button" role="tab" aria-controls="focus-arquitectura" aria-selected="false" tabindex="-1">Arquitectura</button>
+            <button id="focus-seguridad-tab" type="button" role="tab" aria-controls="focus-seguridad" aria-selected="false" tabindex="-1">Seguridad</button>
+            <button id="focus-desarrollo-tab" type="button" role="tab" aria-controls="focus-desarrollo" aria-selected="false" tabindex="-1">Desarrollo</button>
+            <button id="focus-datos-tab" type="button" role="tab" aria-controls="focus-datos" aria-selected="false" tabindex="-1">Datos y grafos</button>
+            <button id="focus-calidad-tab" type="button" role="tab" aria-controls="focus-calidad" aria-selected="false" tabindex="-1">Calidad y entrega</button>
+          </div>
+          <section class="focus-panel" id="focus-ia"><h3>Ingeniería de IA aplicada</h3><p>Integro modelos locales y remotos, diseño flujos con agentes y comparo su comportamiento. Me interesa elegir modelos y herramientas según la calidad que exige la tarea, la latencia y el coste.</p><a href="#ia">Ver proyectos de IA</a></section>
+          <section class="focus-panel" id="focus-arquitectura"><h3>Arquitectura e integración</h3><p>Convierto requisitos en componentes, APIs y modelos de datos. Documento decisiones y diseño adaptadores que facilitan cambiar una integración o recuperar un flujo ante un fallo.</p><a href="#software">Ver aplicaciones</a></section>
+          <section class="focus-panel" id="focus-seguridad"><h3>Seguridad y privacidad</h3><p>Trabajo con autenticación, permisos, sesiones y validación. En integraciones de IA, también reviso qué datos y herramientas necesita cada parte del sistema.</p><a href="#calidad">Ver controles y pruebas</a></section>
+          <section class="focus-panel" id="focus-desarrollo"><h3>Desarrollo y mantenimiento</h3><p>Construyo interfaces, servicios y automatizaciones. Cuando trabajo sobre código existente, reproduzco el problema y compruebo el cambio junto con los flujos que deben mantenerse.</p><a href="#metodo">Ver cómo trabajo</a></section>
+          <section class="focus-panel" id="focus-datos"><h3>Datos, algoritmos y grafos</h3><p>Modelo relaciones con Neo4j y Cypher, exploro recorridos y visualizo conexiones. También preparo datos y diseño experimentos de búsqueda, clasificación y aprendizaje por refuerzo.</p><a href="#datos">Ver simulador y cuadernos</a></section>
+          <section class="focus-panel" id="focus-calidad"><h3>Calidad y entrega</h3><p>Defino criterios de aceptación, depuro con registros y pruebas aisladas, y preparo entregas reproducibles. Documento las decisiones que ayudan a mantener el sistema.</p><a href="#metodo">Ver el flujo de entrega</a></section>
+        </div>
+      </div>
+    </section>
+
     <section class="portfolio" id="competencias" aria-labelledby="work-title">
       <div class="shell">
-        <header class="section-heading"><div><p class="section-label">Portafolio técnico</p><h2 id="work-title">Competencias y proyectos</h2></div><p>En cada proyecto puedes ver qué construí, dónde se aplica y qué evidencia respalda el resultado.</p></header>
+        <header class="section-heading"><div><p class="section-label">Portafolio técnico</p><h2 id="work-title">Proyectos por competencia</h2></div><p>Aplicaciones, experimentos y cuadernos con código, pruebas o resultados reproducibles.</p></header>
         <div class="work-tabs" id="work-tabs" role="tablist" aria-label="Filtrar por competencia" hidden>
           <button type="button" id="tab-todos" role="tab" aria-selected="true" aria-controls="work-panel" data-key="todos">Todos</button>
           <button type="button" id="tab-software" role="tab" aria-selected="false" aria-controls="work-panel" data-key="software" tabindex="-1">Software y producto</button>
@@ -123,11 +146,24 @@
     <section class="shell stack-section" id="stack" aria-labelledby="stack-title">
       <header class="section-heading"><div><p class="section-label">Herramientas y criterio</p><h2 id="stack-title">Stack técnico</h2></div><p>Qué uso y en qué proyectos puedes verlo.</p></header>
       <div class="stack-grid">
-        <article><h3>Aplicaciones y APIs</h3><div class="tech-pills"><span>TypeScript</span><span>React</span><span>Next.js</span><span>Vue</span><span>PHP</span><span>Express</span></div><p>Interfaces de operación, catálogos de modelos y aplicaciones con servidor.</p></article>
-        <article><h3>Datos y tiempo real</h3><div class="tech-pills"><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Socket.IO</span><span>GeoJSON</span></div><p>Esquemas, persistencia y actualizaciones en vivo. Práctica adicional con PostgreSQL y Neo4j.</p></article>
-        <article><h3>IA y experimentación</h3><div class="tech-pills"><span>Python</span><span>Ollama</span><span>NumPy</span><span>pandas</span><span>scikit-learn</span><span>Colab</span></div><p>Integración de modelos y análisis de resultados reproducibles.</p></article>
-        <article><h3>Calidad y entrega</h3><div class="tech-pills"><span>Git</span><span>GitHub Actions</span><span>Docker Compose</span><span>Jest</span><span>PHPUnit</span><span>Vitest</span></div><p>Pruebas de flujos, integración, seguridad y regresiones.</p></article>
+        <article><h3>Lenguajes</h3><div class="tech-pills"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>C#</span><span>C++</span><span>PHP</span><span>HTML y CSS</span></div><p>Aplicaciones, automatización y fundamentos de programación. También tengo familiaridad con Dart.</p></article>
+        <article><h3>Aplicaciones y APIs</h3><div class="tech-pills"><span>React</span><span>Next.js</span><span>Vue y Pinia</span><span>Node.js</span><span>Express</span><span>FastAPI</span><span>Django</span></div><p>Interfaces y backend, REST, webhooks, WebSockets y Server-Sent Events. FastAPI y Django en prototipos locales.</p></article>
+        <article><h3>Ingeniería de IA</h3><div class="tech-pills"><span>OpenAI y Gemini</span><span>Ollama</span><span>Agentes</span><span>MCP</span><span>Codex</span><span>OpenCode</span><span>n8n</span></div><p>Integración de proveedores, herramientas, automatización y comparación de modelos.</p></article>
+        <article><h3>Datos, grafos y análisis</h3><div class="tech-pills"><span>SQL y MySQL</span><span>MongoDB</span><span>PostgreSQL</span><span>SQLite</span><span>Redis</span><span>Neo4j y Cypher</span><span>Cytoscape.js</span></div><p>Modelado de datos, recorridos de grafos y experimentación con NumPy, pandas, scikit-learn y Colab.</p></article>
+        <article><h3>Arquitectura y seguridad</h3><div class="tech-pills"><span>UML</span><span>Mermaid</span><span>Entidad-relación</span><span>Autorización por roles</span><span>JWT y sesiones</span></div><p>Separación de componentes, validación, hashing y consultas parametrizadas.</p></article>
+        <article><h3>Calidad e infraestructura</h3><div class="tech-pills"><span>Git</span><span>Playwright</span><span>Postman</span><span>Linux</span><span>Docker Compose</span><span>Cloudflare</span></div><p>Depuración, pruebas y despliegue. Los repositorios incluyen suites con Jest, Vitest y PHPUnit y verificaciones en GitHub Actions.</p></article>
       </div>
+    </section>
+
+    <section class="shell method-section" id="metodo" aria-labelledby="method-title">
+      <header class="section-heading"><div><p class="section-label">De requisitos a entrega</p><h2 id="method-title">Cómo trabajo</h2></div><p>Un proceso que adapto tanto a una función nueva como a un problema en un sistema existente.</p></header>
+      <ol class="method-steps">
+        <li><strong>Entender</strong><p>Defino el cambio y cómo sabremos si resuelve el problema.</p></li>
+        <li><strong>Diseñar</strong><p>Comparo alternativas, permisos, datos y dependencias.</p></li>
+        <li><strong>Implementar</strong><p>Hago cambios revisables y compruebo lo que generan los asistentes.</p></li>
+        <li><strong>Verificar</strong><p>Reproduzco el caso y pruebo los límites y las regresiones.</p></li>
+        <li><strong>Entregar</strong><p>Documento las decisiones y cómo ejecutar o mantener el cambio.</p></li>
+      </ol>
     </section>
 
     <section class="results" id="resultados" aria-labelledby="results-title">
@@ -160,12 +196,12 @@
         <button id="bio-certificaciones" type="button" role="tab" aria-controls="certificaciones" aria-selected="false" tabindex="-1">Certificaciones y cursos</button>
       </div>
       <div id="experiencia-omnara" class="experience-grid timeline-content">
-        <article><h3>OMNARA S.A.S.</h3><p class="role">Fundador y desarrollador</p><p>Trabajo en el diseño, la implementación y la revisión de productos digitales. Data Forge, SchoolTrack y Tolari muestran tres tipos de trabajo, desde gestión de datos hasta herramientas de uso cotidiano.</p><a href="https://tolari.dev/es/">Conocer Tolari</a></article>
-        <article><h3>Laboratorios y práctica técnica</h3><p class="role">IA aplicada, algoritmos y datos</p><p>Integro modelos y diseño experimentos para comparar alternativas. También exploro APIs con FastAPI y aplicaciones de grafos con Neo4j. En los proyectos públicos puedes seguir las decisiones en código, documentación y pruebas.</p></article>
+        <article><h3>OMNARA S.A.S.</h3><p class="role">Fundador y desarrollador</p><p>Trabajo desde requisitos y arquitectura hasta pruebas y despliegue. Durante una estadía profesional de cuatro meses desarrollé individualmente automatizaciones con Python y n8n, y un prototipo interno de coordinación de modelos.</p><a href="https://tolari.dev/es/">Conocer Tolari</a></article>
+        <article><h3>Desarrollo y práctica técnica</h3><p class="role">Aplicaciones, IA y datos</p><p>He construido aplicaciones desde cero y mejorado código existente. Me interesa aportar en integraciones, mantenimiento y depuración, y compartir decisiones técnicas que otras personas puedan comprobar.</p><a href="#metodo">Mi forma de trabajo</a></article>
       </div>
       <div id="formacion-universitaria" class="experience-grid timeline-content">
         <article><h3>Universidad Tecnológica de San Juan del Río</h3><p class="role">Ingeniería en curso</p><p>Tecnologías de la Información e Innovación Digital, área de Desarrollo de Software Multiplataforma.</p><a href="https://www.utsjr.edu.mx/ofertaEducativa.php">Oferta educativa</a></article>
-        <article><h3>Trabajo académico aplicado</h3><p class="role">Programación, datos e IA</p><p>Desarrollé cuadernos reproducibles de clasificación de imágenes, aprendizaje por refuerzo y agrupamiento. Los tres incluyen visualizaciones y explican cómo repetir las evaluaciones.</p></article>
+        <article><h3>Trabajo académico aplicado</h3><p class="role">Programación, datos e IA</p><p>Desarrollé cuadernos reproducibles de clasificación de imágenes, aprendizaje por refuerzo y agrupamiento.</p><p>Español nativo e inglés intermedio (B1).</p></article>
       </div>
       <div id="certificaciones" class="experience-grid timeline-content">
         <article><h3>Tecnología</h3><ul><li>Python Essentials 1 y 2 y Fundamentos de Linux, Cisco Networking Academy.</li><li>API Beginner Learning Path, Postman Academy.</li><li>Curso AWS Cloud Practitioner Essentials, AWS Training and Certification.</li></ul></article>
@@ -173,6 +209,6 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="shell"><div><strong>Juan Carlos Barrón López</strong><p>Desarrollo de software e integración de IA.</p></div><nav aria-label="Enlaces de contacto"><a href="https://github.com/JuanCarlosBarronLopez">GitHub</a><a href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a href="#inicio">Volver arriba</a></nav></div></footer>
+  <footer class="site-footer"><div class="shell"><div><strong>Juan Carlos Barrón López</strong><p>Desarrollo de software, backend e ingeniería de IA aplicada.</p></div><nav aria-label="Enlaces de contacto"><a href="https://github.com/JuanCarlosBarronLopez">GitHub</a><a href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a href="#inicio">Volver arriba</a></nav></div></footer>
 </body>
 </html>

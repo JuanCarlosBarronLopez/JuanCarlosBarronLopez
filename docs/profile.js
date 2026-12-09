@@ -41,10 +41,10 @@ updateMotion();
 
 const categories = {
   todos: ['Experiencia por proyecto', 'Aplicaciones de OMNARA, laboratorios y ejercicios reproducibles.', ''],
-  software: ['Software y producto', 'He trabajado con interfaces, APIs y bases de datos desde el primer diseño hasta las pruebas. Data Forge, SchoolTrack y Tolari muestran cómo cambia ese trabajo según la tarea de quien usa el producto.', 'PHP · TypeScript · Vue · React · Express · MySQL · MongoDB'],
-  ia: ['IA aplicada', 'En Chat Lab integré distintos modelos en una interfaz que permite compararlos. En los cuadernos de Colab probé clasificación y aprendizaje por refuerzo con condiciones documentadas.', 'Next.js · APIs de modelos · Ollama · Python · scikit-learn'],
-  datos: ['Algoritmos y datos', 'He implementado búsquedas heurísticas y comparado modelos sobre muestras definidas. Los cuadernos muestran cómo se prepararon los datos y qué mide cada evaluación.', 'Python · NumPy · pandas · scikit-learn · Jupyter y Colab'],
-  calidad: ['Calidad y seguridad', 'En SchoolTrack probé la separación de permisos y la recuperación del seguimiento. En Data Forge trabajé con validación, consultas de lectura y pruebas de la base de datos. En los laboratorios uso casos reproducibles para comprobar el comportamiento.', 'GitHub Actions · Docker Compose · Jest · Vitest · PHPUnit · PHPStan'],
+  software: ['Software y producto', 'Desarrollo interfaces, servicios y sistemas de datos. También mantengo código existente y reviso cómo afecta un cambio a las personas que usan la aplicación.', 'PHP · TypeScript · Vue · React · Express · MySQL · MongoDB'],
+  ia: ['IA aplicada', 'Integro modelos locales y remotos, preparo comparaciones y exploro flujos con agentes y herramientas. En experimentación trabajo con clasificación y aprendizaje por refuerzo.', 'APIs de modelos · Ollama · Python · scikit-learn'],
+  datos: ['Algoritmos y datos', 'Modelo relaciones, preparo datos e implemento búsquedas y experimentos reproducibles. Me interesa poder explicar qué mide cada evaluación y cuándo cambia su resultado.', 'Python · NumPy · pandas · Neo4j · Cypher · Colab'],
+  calidad: ['Calidad y seguridad', 'Diseño permisos, pruebo fallos y verifico regresiones. Las pruebas del portafolio cubren acceso a datos, APIs, integración de proveedores y comportamiento de la interfaz.', 'Playwright · Docker Compose · GitHub Actions · Jest · Vitest · PHPUnit'],
 };
 
 const tabList = document.querySelector('#work-tabs');
@@ -122,20 +122,23 @@ wireTabs(tabList, tabs, chooseTab);
 window.addEventListener('hashchange', () => readLocation(true));
 window.addEventListener('popstate', () => readLocation(true));
 
-const bioMenu = document.querySelector('#bio-tabs');
-const bios = [...bioMenu.querySelectorAll('[role="tab"]')];
-function chooseBio(active) {
-  for (const tab of bios) {
-    const section = document.getElementById(tab.getAttribute('aria-controls'));
-    const selected = tab === active;
-    tab.setAttribute('aria-selected', String(selected));
-    tab.tabIndex = selected ? 0 : -1;
-    section.hidden = !selected;
-    section.tabIndex = 0;
-    section.setAttribute('role', 'tabpanel');
-    section.setAttribute('aria-labelledby', tab.id);
+function wirePanelTabs(menu) {
+  const controls = [...menu.querySelectorAll('[role="tab"]')];
+  function activate(active) {
+    for (const tab of controls) {
+      const section = document.getElementById(tab.getAttribute('aria-controls'));
+      const selected = tab === active;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      section.hidden = !selected;
+      section.tabIndex = 0;
+      section.setAttribute('role', 'tabpanel');
+      section.setAttribute('aria-labelledby', tab.id);
+    }
   }
+  menu.hidden = false;
+  wireTabs(menu, controls, activate);
+  activate(controls[0]);
 }
-bioMenu.hidden = false;
-wireTabs(bioMenu, bios, chooseBio);
-chooseBio(bios[0]);
+wirePanelTabs(document.querySelector('#focus-tabs'));
+wirePanelTabs(document.querySelector('#bio-tabs'));
