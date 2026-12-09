@@ -140,8 +140,10 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <meta property="og:locale" content="{label('es_MX', 'en_US', lang)}">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{structured}</script>
-  <link rel="stylesheet" href="{prefix}profile.css?v=6">
-  <script src="{prefix}profile.js?v=6" defer></script>
+  <link rel="stylesheet" href="{prefix}evidence.css?v=1">
+  <link rel="stylesheet" href="{prefix}skills.css?v=1">
+  <script src="{prefix}evidence.js?v=1" defer></script>
+  <script src="{prefix}skills.js?v=1" defer></script>
 </head>
 <body>
 {NOTE}
@@ -228,7 +230,7 @@ def competency_explorer(lang):
     </form>
     <p class="skill-count" id="competency-count" role="status" hidden></p>
     <p class="skill-empty" id="competency-empty" hidden>{label('Prueba otro término o amplía los filtros.', 'Try another term or broaden the filters.', lang)}</p>
-    <div class="stack-grid">{''.join(panels)}</div>'''
+    <div class="skill-groups">{''.join(panels)}</div>'''
 
 
 def home_page(lang):
@@ -452,15 +454,55 @@ def markdown_cases(lang):
     return "\n\n".join(lines) + "\n"
 
 
+def spanish_credentials():
+    featured = [item for item in PERSON['credentials'] if item['featured']]
+    header = ['| Formación | Entidad | Tipo y año |', '| :--- | :--- | :--- |']
+    for item in featured:
+        kind = pick(CREDENTIAL_TYPES[item['kind']], 0)
+        title = md_link(item['title'], item['source']) if item['source'] else item['title']
+        header.append(f'| {title} | {item["issuer"]} | {kind} · {item["date"][:4]} |')
+    return '\n'.join(header)
+
+
+def spanish_credential_panels():
+    technical_ids = {'python1', 'python2', 'linux', 'postman', 'aws'}
+    panels = []
+    for name, predicate in [('Tecnología y cloud', True), ('Diseño y métodos de trabajo', False)]:
+        items = [item for item in PERSON['credentials'] if item['featured'] and (item['id'] in technical_ids) == predicate]
+        content = ''.join(credential_markup(item, 0) for item in items)
+        panels.append(f'        <article><h3>{name}</h3><ul class="credential-list">{content}</ul></article>')
+    extra = ''.join(credential_markup(item, 0) for item in PERSON['credentials'] if not item['featured'])
+    panels.append(f'        <details class="credential-extra"><summary>Formación complementaria</summary><ul class="credential-list">{extra}</ul></details>')
+    return '\n'.join(panels)
+
+
+def with_region(document_text, key, content):
+    start = f'<!-- BEGIN {key} -->\n'
+    end = f'<!-- END {key} -->'
+    before, start_marker, tail = document_text.partition(start)
+    _, end_marker, after = tail.partition(end)
+    if not start_marker or not end_marker or start in after:
+        raise ValueError(f'Expected one region for {key}')
+    return before + start_marker + content.strip('\n') + '\n' + end_marker + after
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Report stale output without writing files")
     options = parser.parse_args()
-    files = {}
+    spanish_readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+    spanish_readme = with_region(spanish_readme, 'CREDENCIALES', spanish_credentials())
+    additional = '\n'.join(f'- {item["title"]} · {item["date"][:4]}.' for item in PERSON['credentials'] if not item['featured'])
+    spanish_readme = with_region(spanish_readme, 'FORMACIÓN COMPLEMENTARIA', additional)
+    spanish_home = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
+    spanish_home = with_region(spanish_home, 'EXPLORADOR', competency_explorer(0))
+    spanish_home = with_region(spanish_home, 'CREDENCIALES', spanish_credential_panels())
+    files = {'README.md': spanish_readme, 'docs/index.html': spanish_home}
     urls = []
     for lang, site_dir in enumerate(("docs/", "docs/en/")):
-        files[site_dir + "index.html"] = home_page(lang)
-        files[["README.md", "README.en.md"][lang]] = readme(lang)
+        if lang:
+            files[site_dir + "index.html"] = home_page(lang)
+            files["README.en.md"] = readme(lang)
         files[["portfolio/evidencia.md", "portfolio/evidence.en.md"][lang]] = markdown_cases(lang)
         files[["portfolio/STACK_PROFESIONAL_ES.md", "portfolio/STACK_PROFESIONAL_EN.md"][lang]] = professional_stack(lang)
         urls.append(loc_url("", lang))

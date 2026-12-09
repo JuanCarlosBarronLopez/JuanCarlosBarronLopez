@@ -1,6 +1,6 @@
 # Mantener el portafolio
 
-Los datos públicos en español e inglés están en `content/profile.json`, `content/projects.json` y `content/competencies.json`. El generador comparte las credenciales, el stack, las fichas de proyectos y sus fuentes entre GitHub y el portafolio. Usa Python 3.11 o posterior con su biblioteca estándar.
+Los datos públicos en español e inglés están en `content/profile.json`, `content/projects.json` y `content/competencies.json`. El generador actualiza las credenciales y el explorador en las regiones marcadas del README y la portada en español. El resto de sus secciones se edita en `README.md` y `docs/index.html`. Los casos, los catálogos de competencias y la edición inglesa se regeneran desde los datos. Usa Python 3.11 o posterior con su biblioteca estándar.
 
 ```sh
 python scripts/build_portfolio.py
