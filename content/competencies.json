@@ -34,7 +34,9 @@
           "Express",
           "PHP",
           "HTML",
-          "CSS"
+          "CSS",
+          "Tailwind CSS",
+          "Vue Router"
         ],
         "cases": [
           "chat-lab",
@@ -177,7 +179,8 @@
           "Ollama",
           "OpenRouter",
           "Google Gemini",
-          "REST"
+          "REST",
+          "OpenAI"
         ],
         "cases": [
           "chat-lab"
@@ -380,7 +383,8 @@
         "tech": [
           "OSRM",
           "GeoJSON",
-          "OpenStreetMap"
+          "OpenStreetMap",
+          "Leaflet"
         ],
         "cases": [
           "schooltrack"
@@ -402,7 +406,9 @@
           "REST",
           "JSON",
           "TypeScript",
-          "Express"
+          "Express",
+          "Joi",
+          "Supertest"
         ],
         "cases": [
           "chat-lab",
@@ -480,7 +486,8 @@
           "Express",
           "Socket.IO",
           "MongoDB",
-          "PHP"
+          "PHP",
+          "Mongoose"
         ],
         "cases": [
           "schooltrack",
@@ -524,7 +531,9 @@
           "PDO",
           "MySQL",
           "PHP",
-          "CSRF"
+          "CSRF",
+          "Argon2id",
+          "bcrypt"
         ],
         "cases": [
           "data-forge"
@@ -567,7 +576,9 @@
           "Vitest",
           "pytest",
           "Playwright",
-          "PHPStan"
+          "PHPStan",
+          "Supertest",
+          "Testing Library"
         ],
         "cases": [
           "data-forge",
@@ -661,8 +672,8 @@
           "Graph modeling and traversal"
         ],
         "body": [
-          "Modelo relaciones con Neo4j y Cypher, exploro recorridos y uso Cytoscape.js para visualizar conexiones en un prototipo local.",
-          "I model relationships with Neo4j and Cypher, inspect paths, and use Cytoscape.js to visualize connections in a local prototype."
+          "Implementé el modelado y la consulta de relaciones en un proyecto interno con Neo4j y Cypher, y la visualización de recorridos con Cytoscape.js.",
+          "I implemented graph modeling and queries in an internal project using Neo4j and Cypher, with path visualization in Cytoscape.js."
         ],
         "tech": [
           "Neo4j",
@@ -676,12 +687,12 @@
         "id": "persistence-local",
         "status": "practice",
         "title": [
-          "Servicios y persistencia en prototipos",
-          "Services and persistence in prototypes"
+          "Servicios y persistencia en aplicaciones internas",
+          "Services and persistence in internal applications"
         ],
         "body": [
-          "Integro APIs Python con bases relacionales, acceso por ORM y migraciones según el prototipo.",
-          "I integrate Python APIs with relational databases, ORM access, and migrations depending on the prototype."
+          "Integré APIs Python con acceso relacional mediante ORM y migraciones en aplicaciones internas.",
+          "I integrated Python APIs with relational data access through an ORM and migrations in internal applications."
         ],
         "tech": [
           "FastAPI",

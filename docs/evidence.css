@@ -145,6 +145,7 @@ h3 { font-size: 1.36rem; line-height: 1.14; letter-spacing: -.025em; }
 .credentials .credential-meta { color: var(--accent); font-weight: 670; font-size: .83rem; }
 .credentials p { font-size: .9rem; }
 .credentials a { display: inline-flex; align-items: center; min-height: 40px; font-size: .83rem; font-weight: 650; }
+.credential-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
 .credential-more { margin-top: .7rem; }
 .credential-more summary { min-height: 44px; padding-block: .45rem; font-weight: 690; cursor: pointer; }
 @media (min-width: 64rem) {

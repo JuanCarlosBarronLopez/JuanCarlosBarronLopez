@@ -12,13 +12,13 @@ Construyo aplicaciones y servicios, depuro fallos y valido cambios en sistemas n
 
 Desarrollo interfaces, rutas HTTP y flujos de datos entre frontend y backend.
 
-**En proyecto público.** TypeScript, JavaScript, React, Next.js, Vue, Pinia, Vite, Node.js, Express, PHP, HTML, CSS · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html)
+**En proyecto público.** TypeScript, JavaScript, React, Next.js, Vue, Pinia, Vite, Node.js, Express, PHP, HTML, CSS, Tailwind CSS, Vue Router · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html)
 
 ### Programación y fundamentos
 
 Uso Python para automatización y algoritmos. Practico programación estructurada y orientada a objetos en C# y C++.
 
-**Práctica y prototipos.** Python, C#, C++
+**Experiencia aplicada.** Python, C#, C++
 
 ### Depuración y mantenimiento
 
@@ -42,7 +42,7 @@ Organizo contenido bilingüe y estructuro páginas públicas que se pueden consu
 
 He trabajado en aplicaciones de escritorio, móviles y de consola además de sistemas web. Mantengo los casos reproducibles centrados en las implementaciones que se pueden revisar.
 
-**Práctica y prototipos.** C#, C++, Dart, Python
+**Experiencia aplicada.** C#, C++, Dart, Python
 
 ## Ingeniería de IA aplicada
 
@@ -52,7 +52,7 @@ Integro modelos, preparo comparaciones y delimito qué contexto y herramientas r
 
 Normalizo catálogos, filtro modelos que no generan texto y conservo la entrada al comparar configuraciones.
 
-**En proyecto público.** TypeScript, Ollama, OpenRouter, Google Gemini, REST · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html)
+**En proyecto público.** TypeScript, Ollama, OpenRouter, Google Gemini, REST, OpenAI · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html)
 
 ### Inferencia local y modos de ejecución
 
@@ -64,13 +64,13 @@ Integro un servidor de modelos local con un adaptador y distingo la demo con res
 
 Delimito tareas, permisos y fuentes. Configuro conexiones MCP, instrucciones persistentes y skills reutilizables para tareas de ingeniería.
 
-**Práctica y prototipos.** MCP, Codex, OpenCode, Skills
+**Experiencia aplicada.** MCP, Codex, OpenCode, Skills
 
 ### Orquestación multimodelo
 
 En la estadía prototipé la distribución entre trabajo general y modelos especializados, considerando capacidad y coste.
 
-**Práctica y prototipos.** Python, n8n, LLM APIs
+**Experiencia aplicada.** Python, n8n, LLM APIs
 
 ### Implementación asistida y revisión
 
@@ -110,25 +110,25 @@ Combino eventos y consultas HTTP para retomar el seguimiento después de una des
 
 Integro cálculo de rutas por calles y valido la geometría antes de mostrarla a la familia.
 
-**En proyecto público.** OSRM, GeoJSON, OpenStreetMap · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html)
+**En proyecto público.** OSRM, GeoJSON, OpenStreetMap, Leaflet · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html)
 
 ### Contratos HTTP e integración
 
 Valido entradas y respuestas externas y distingo en los flujos de integración los errores de datos de los fallos de servicio.
 
-**En proyecto público.** HTTP, REST, JSON, TypeScript, Express · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html)
+**En proyecto público.** HTTP, REST, JSON, TypeScript, Express, Joi, Supertest · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html)
 
 ### Requisitos y documentación técnica
 
 Convierto necesidades en criterios de aceptación, casos de prueba y decisiones que se pueden revisar durante el desarrollo.
 
-**Práctica y prototipos.** Git, Markdown, Historias de usuario
+**Experiencia aplicada.** Git, Markdown, Historias de usuario
 
 ### Eventos y webhooks
 
 Integro eventos HTTP en automatizaciones y separo las tareas de consulta, notificación y procesamiento.
 
-**Práctica y prototipos.** Webhooks, HTTP, n8n
+**Experiencia aplicada.** Webhooks, HTTP, n8n
 
 ## Seguridad, calidad y verificación
 
@@ -138,7 +138,7 @@ Compruebo permisos en el servidor, límites de acceso y comportamiento ante entr
 
 Compruebo que usuarios autenticados solo consulten las ubicaciones y datos que les corresponden.
 
-**En proyecto público.** Express, Socket.IO, MongoDB, PHP · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html)
+**En proyecto público.** Express, Socket.IO, MongoDB, PHP, Mongoose · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html)
 
 ### Autenticación y sesiones
 
@@ -150,7 +150,7 @@ Modelo la sesión y su ciclo de vida e implemento controles de servidor para ope
 
 Aplico consultas parametrizadas, roles de lectura y protección CSRF cuando corresponden al flujo.
 
-**En proyecto público.** PDO, MySQL, PHP, CSRF · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html)
+**En proyecto público.** PDO, MySQL, PHP, CSRF, Argon2id, bcrypt · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html)
 
 ### Límites de intentos y errores
 
@@ -162,13 +162,13 @@ Centralizo límites de intentos y tratamiento de errores. La aplicación PHP con
 
 Cubierto en repositorios con pruebas de unidad, integración e interfaz, más revisión de compilación y análisis estático según el proyecto.
 
-**En proyecto público.** PHPUnit, Jest, Vitest, pytest, Playwright, PHPStan · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html) · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html) · [Hill Climbing](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/hill-climbing.html)
+**En proyecto público.** PHPUnit, Jest, Vitest, pytest, Playwright, PHPStan, Supertest, Testing Library · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/data-forge.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html) · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/chat-lab.html) · [Hill Climbing](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/hill-climbing.html)
 
 ### Seguridad al usar agentes
 
 Reviso qué datos y herramientas necesita cada tarea, y uso alcances pequeños para poder validar y atribuir los cambios.
 
-**Práctica y prototipos.** MCP, Git
+**Experiencia aplicada.** MCP, Git
 
 ## Datos, métricas y grafos
 
@@ -188,15 +188,15 @@ Modelo ubicaciones, rutas y sesiones con documentos e índices y represento rela
 
 ### Modelado y recorrido de grafos
 
-Modelo relaciones con Neo4j y Cypher, exploro recorridos y uso Cytoscape.js para visualizar conexiones en un prototipo local.
+Implementé el modelado y la consulta de relaciones en un proyecto interno con Neo4j y Cypher, y la visualización de recorridos con Cytoscape.js.
 
-**Práctica y prototipos.** Neo4j, Cypher, Cytoscape.js, Django
+**Experiencia aplicada.** Neo4j, Cypher, Cytoscape.js, Django
 
-### Servicios y persistencia en prototipos
+### Servicios y persistencia en aplicaciones internas
 
-Integro APIs Python con bases relacionales, acceso por ORM y migraciones según el prototipo.
+Integré APIs Python con acceso relacional mediante ORM y migraciones en aplicaciones internas.
 
-**Práctica y prototipos.** FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Alembic
+**Experiencia aplicada.** FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Alembic
 
 ### Preparación y análisis exploratorio
 
@@ -208,7 +208,7 @@ Estandarizo variables, compruebo particiones y visualizo datos y errores de mode
 
 Preparo y transformo datos con Power BI. Los cuadernos muestran cómo documento las decisiones de un análisis técnico.
 
-**Práctica y prototipos.** Power BI
+**Experiencia aplicada.** Power BI
 
 ## Algoritmos y aprendizaje automático
 
@@ -264,13 +264,13 @@ Mantengo un producto web público cuyo punto de entrada se configura en Cloudfla
 
 He trabajado con Cloudflare Pages para publicación, DNS para dominios y R2 para almacenamiento de objetos.
 
-**Práctica y prototipos.** Cloudflare Pages, Cloudflare DNS, Cloudflare R2, TLS
+**Experiencia aplicada.** Cloudflare Pages, Cloudflare DNS, Cloudflare R2, TLS
 
 ### Práctica en proveedores cloud
 
 He trabajado con máquinas virtuales en Oracle Cloud y AWS, servicios de IA en AWS, datos documentales y clave-valor en Azure y cómputo de pago por uso en Google Cloud.
 
-**Práctica y prototipos.** Oracle Cloud Infrastructure, AWS, Microsoft Azure, Google Cloud
+**Experiencia aplicada.** Oracle Cloud Infrastructure, AWS, Microsoft Azure, Google Cloud
 
 ### Fundamentos de infraestructura AWS
 
@@ -282,7 +282,7 @@ Completé formación en cómputo, redes, almacenamiento, responsabilidad compart
 
 Uso Linux, SSH, permisos, DNS y TLS para preparar servicios y revisar despliegues. Kubernetes forma parte de mi formación técnica.
 
-**Práctica y prototipos.** Linux, SSH, DNS, TLS, Kubernetes
+**Experiencia aplicada.** Linux, SSH, DNS, TLS, Kubernetes
 
 ### Plataformas de servicios
 
@@ -298,7 +298,7 @@ Convierto tareas repetibles en flujos de software y organizo la entrega alrededo
 
 Durante la estadía construí flujos con Python y n8n y definí cuándo derivar tareas a especialistas.
 
-**Práctica y prototipos.** Python, n8n, APIs
+**Experiencia aplicada.** Python, n8n, APIs
 
 ### Producto web y organización de funcionalidades
 
@@ -310,7 +310,7 @@ Organizo un directorio bilingüe, guías y recorridos por tarea, y verifico func
 
 Trabajo de prototipo con etapas de preparación, narración y composición de video.
 
-**Práctica y prototipos.** Python, FFmpeg, Remotion, TTS
+**Experiencia aplicada.** Python, FFmpeg, Remotion, TTS
 
 ### Scrum, descubrimiento e iteración
 
@@ -322,4 +322,4 @@ Formación en Scrum, diseño centrado en el usuario, prototipado e iteración de
 
 Organizo el trabajo por entregables, documento decisiones y explico cómo reproducir resultados o verificar cambios.
 
-**Práctica y prototipos.** Git, Scrum, Kanban, Markdown
+**Experiencia aplicada.** Git, Scrum, Kanban, Markdown

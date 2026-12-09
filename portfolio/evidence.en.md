@@ -8,7 +8,7 @@
 
 **Reproducible application.** Compare two AI configurations using the same input and keep their responses for review.
 
-**Contribution.** I defined the provider and A/B configuration workflow and organized the integration around adapters for discovery and generation. A sample-response mode lets visitors try the same interface.
+**Contribution.** I organized provider catalogs and generation through adapters so each API can use its own format. I designed the A/B comparison around a shared input and verified the workflow with test responses, including manual model selection by ID.
 
 **Decisions.** Next.js keeps provider calls on the server. Adapters cover OpenAI, Gemini, Anthropic and OpenRouter. Ollama connects to a local server, while the OpenAI-compatible connector uses the capabilities of the configured API. Tests cover validation, discovery, generation and UI.
 
@@ -18,9 +18,9 @@
 
 ## Tolari
 
-**Live product.** Browser tools for common file, data and calculation tasks without installing an app.
+**Live product.** A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations.
 
-**Contribution.** As founder and developer, I worked on organizing tools and workflows, shipping the public site and maintaining it. The directory brings together tool pages and guides in Spanish and English.
+**Contribution.** I designed the directory and its guided workflows around concrete tasks. Sending one PDF takes the user through image conversion, merging, and compression. I set up bilingual publishing and static asset delivery on Cloudflare Workers.
 
 **Decisions.** Navigation separates the directory, guides and individual tool pages. The JSON formatter and word counter process text in the browser. Tool pages describe their data handling, and the home page declares canonical and localized alternate URLs.
 
@@ -32,7 +32,7 @@
 
 **Reproducible application.** Manage MySQL schemas, edit records and export data from a web console.
 
-**Contribution.** I worked on the catalog, schema-driven forms and query and export workflows. Review covered validation, authentication, migrations and the activity panel.
+**Contribution.** I designed the table catalog and schema-driven MySQL forms. I separated editing operations from the read-only console and worked on input validation, migrations, and activity logging. CI checks the published revision.
 
 **Decisions.** PHP and PDO read MySQL metadata to generate forms. The SQL editor enforces a read-only policy. The dashboard receives SSE events, and request limits can use local storage or optional Redis. PHPUnit covers authentication, the catalog, migrations and events.
 
@@ -42,9 +42,9 @@
 
 ## SchoolTrack
 
-**Application and demo.** Plan along the street network and let each family track its assigned vehicle.
+**Application and demo.** Plans routes along real streets and lets families track their assigned vehicle in real time.
 
-**Contribution.** I worked on map integration, route persistence and tracking authorization. I checked the guardian and driver flows and recovery of the latest position.
+**Contribution.** I integrated the Leaflet map with OSRM routing and worked on persisting stops, routes, and locations. For live tracking, I scoped subscriptions to the assigned vehicle and verified HTTP recovery when Socket.IO is interrupted.
 
 **Decisions.** OSRM calculates routes and directions on the OpenStreetMap network. Leaflet displays GeoJSON. Express and MongoDB retain positions and assignments; Socket.IO delivers authorized events and HTTP recovers state. Tests cover isolation and temporary QR passes.
 

@@ -12,13 +12,13 @@ I build applications and services, diagnose defects, and verify changes in new a
 
 I build interfaces, HTTP endpoints, and data flows between frontend and backend.
 
-**In public project.** TypeScript, JavaScript, React, Next.js, Vue, Pinia, Vite, Node.js, Express, PHP, HTML, CSS · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html)
+**In public project.** TypeScript, JavaScript, React, Next.js, Vue, Pinia, Vite, Node.js, Express, PHP, HTML, CSS, Tailwind CSS, Vue Router · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html)
 
 ### Programming fundamentals
 
 I use Python for automation and algorithms and practice structured and object-oriented programming in C# and C++.
 
-**Hands-on practice.** Python, C#, C++
+**Hands-on experience.** Python, C#, C++
 
 ### Debugging and maintenance
 
@@ -42,7 +42,7 @@ I organize bilingual content and structure public pages that remain readable wit
 
 I have worked on desktop, mobile, and command-line apps alongside web systems. My reproducible case studies focus on implementations that can be reviewed.
 
-**Hands-on practice.** C#, C++, Dart, Python
+**Hands-on experience.** C#, C++, Dart, Python
 
 ## Applied AI engineering
 
@@ -52,7 +52,7 @@ I integrate models, design comparisons, and define the context and tools availab
 
 I normalize catalogs, filter out models that do not generate text, and keep inputs fixed when comparing configurations.
 
-**In public project.** TypeScript, Ollama, OpenRouter, Google Gemini, REST · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html)
+**In public project.** TypeScript, Ollama, OpenRouter, Google Gemini, REST, OpenAI · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html)
 
 ### Local inference and execution modes
 
@@ -64,13 +64,13 @@ I integrate a local model server through an adapter and distinguish sample demo 
 
 I scope tasks, permissions, and sources. I configure MCP connections, persistent instructions, and reusable skills for engineering tasks.
 
-**Hands-on practice.** MCP, Codex, OpenCode, Skills
+**Hands-on experience.** MCP, Codex, OpenCode, Skills
 
 ### Multi-model orchestration
 
 During my placement, I prototyped routing between general and specialist models, taking capability and cost into account.
 
-**Hands-on practice.** Python, n8n, LLM APIs
+**Hands-on experience.** Python, n8n, LLM APIs
 
 ### AI-assisted implementation and review
 
@@ -110,25 +110,25 @@ I combine event delivery and HTTP queries to resume tracking after a disconnect.
 
 I integrate road routing and validate the geometry before showing it to families.
 
-**In public project.** OSRM, GeoJSON, OpenStreetMap · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html)
+**In public project.** OSRM, GeoJSON, OpenStreetMap, Leaflet · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html)
 
 ### HTTP contracts and integration
 
 I validate requests and external responses and distinguish data errors from dependency failures.
 
-**In public project.** HTTP, REST, JSON, TypeScript, Express · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html)
+**In public project.** HTTP, REST, JSON, TypeScript, Express, Joi, Supertest · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html)
 
 ### Requirements and technical documentation
 
 I turn user needs into acceptance criteria, test cases, and design decisions that can be reviewed during development.
 
-**Hands-on practice.** Git, Markdown, Historias de usuario
+**Hands-on experience.** Git, Markdown, Historias de usuario
 
 ### Events and webhooks
 
 I integrate HTTP events into automations and separate lookup, notification, and processing tasks.
 
-**Hands-on practice.** Webhooks, HTTP, n8n
+**Hands-on experience.** Webhooks, HTTP, n8n
 
 ## Security, quality, and verification
 
@@ -138,7 +138,7 @@ I verify server-side permissions, access boundaries, and behavior with invalid i
 
 I verify that authenticated accounts can retrieve only locations and records they are allowed to see.
 
-**In public project.** Express, Socket.IO, MongoDB, PHP · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html)
+**In public project.** Express, Socket.IO, MongoDB, PHP, Mongoose · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html) · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html)
 
 ### Authentication and sessions
 
@@ -150,7 +150,7 @@ I model session lifetime and use server-side checks for sensitive operations.
 
 I apply parameterized queries, read-only roles, and CSRF protection where the workflow calls for them.
 
-**In public project.** PDO, MySQL, PHP, CSRF · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html)
+**In public project.** PDO, MySQL, PHP, CSRF, Argon2id, bcrypt · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html)
 
 ### Rate limits and error handling
 
@@ -162,13 +162,13 @@ I centralize rate limits and error handling. The PHP application supports a fall
 
 Repositories cover unit, integration, and UI checks, with builds and static analysis where relevant.
 
-**In public project.** PHPUnit, Jest, Vitest, pytest, Playwright, PHPStan · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html) · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html) · [Hill Climbing](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/hill-climbing.html)
+**In public project.** PHPUnit, Jest, Vitest, pytest, Playwright, PHPStan, Supertest, Testing Library · [Data Forge](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/data-forge.html) · [SchoolTrack](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/schooltrack.html) · [Chat Lab](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/chat-lab.html) · [Hill Climbing](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cases/hill-climbing.html)
 
 ### Agent permissions and privacy
 
 I review the data and tools each task needs and keep change scopes small enough to verify and attribute them.
 
-**Hands-on practice.** MCP, Git
+**Hands-on experience.** MCP, Git
 
 ## Data, measurement, and graphs
 
@@ -188,15 +188,15 @@ I model locations, routes, and sessions with documents and indexes and choose re
 
 ### Graph modeling and traversal
 
-I model relationships with Neo4j and Cypher, inspect paths, and use Cytoscape.js to visualize connections in a local prototype.
+I implemented graph modeling and queries in an internal project using Neo4j and Cypher, with path visualization in Cytoscape.js.
 
-**Hands-on practice.** Neo4j, Cypher, Cytoscape.js, Django
+**Hands-on experience.** Neo4j, Cypher, Cytoscape.js, Django
 
-### Services and persistence in prototypes
+### Services and persistence in internal applications
 
-I integrate Python APIs with relational databases, ORM access, and migrations depending on the prototype.
+I integrated Python APIs with relational data access through an ORM and migrations in internal applications.
 
-**Hands-on practice.** FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Alembic
+**Hands-on experience.** FastAPI, Django, PostgreSQL, SQLite, SQLAlchemy, Alembic
 
 ### Data preparation and exploratory analysis
 
@@ -208,7 +208,7 @@ I standardize features, check dataset splits, and visualize data and model error
 
 I prepare and transform data with Power BI. The notebooks show how I document analytical decisions.
 
-**Hands-on practice.** Power BI
+**Hands-on experience.** Power BI
 
 ## Algorithms and machine learning
 
@@ -264,13 +264,13 @@ I maintain a public web product whose entry point is configured through Cloudfla
 
 I have worked with Cloudflare Pages for publishing, DNS for domains, and R2 for object storage.
 
-**Hands-on practice.** Cloudflare Pages, Cloudflare DNS, Cloudflare R2, TLS
+**Hands-on experience.** Cloudflare Pages, Cloudflare DNS, Cloudflare R2, TLS
 
 ### Cloud platform practice
 
 I have worked with virtual machines on Oracle Cloud and AWS, AI services on AWS, document and key-value data on Azure, and limited metered compute on Google Cloud.
 
-**Hands-on practice.** Oracle Cloud Infrastructure, AWS, Microsoft Azure, Google Cloud
+**Hands-on experience.** Oracle Cloud Infrastructure, AWS, Microsoft Azure, Google Cloud
 
 ### AWS infrastructure fundamentals
 
@@ -282,7 +282,7 @@ I completed coursework in AWS compute, networking, storage, shared responsibilit
 
 I use Linux, SSH, permissions, DNS, and TLS to prepare services and check deployments. Kubernetes is part of my technical foundations.
 
-**Hands-on practice.** Linux, SSH, DNS, TLS, Kubernetes
+**Hands-on experience.** Linux, SSH, DNS, TLS, Kubernetes
 
 ### Managed-service platforms
 
@@ -298,7 +298,7 @@ I turn repeatable tasks into software workflows and organize delivery around con
 
 During my placement, I built workflows with Python and n8n and defined when to route tasks to specialist models.
 
-**Hands-on practice.** Python, n8n, APIs
+**Hands-on experience.** Python, n8n, APIs
 
 ### Web product and feature structure
 
@@ -310,7 +310,7 @@ I organize a bilingual directory, guides, and task flows and verify features wit
 
 Prototype work covering preparation, narration, and video composition.
 
-**Hands-on practice.** Python, FFmpeg, Remotion, TTS
+**Hands-on experience.** Python, FFmpeg, Remotion, TTS
 
 ### Scrum, discovery, and iteration
 
@@ -322,4 +322,4 @@ Training in Scrum, user-centered design, prototyping, and solution iteration.
 
 I plan around deliverables, document decisions, and explain how to reproduce results or verify changes.
 
-**Hands-on practice.** Git, Scrum, Kanban, Markdown
+**Hands-on experience.** Git, Scrum, Kanban, Markdown

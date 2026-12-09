@@ -38,19 +38,19 @@
       <p class="project-meta">Aplicación reproducible · Portafolio personal</p>
       <h1>Chat Lab</h1><p class="intro">Compara dos configuraciones de IA con el mismo mensaje y conserva sus respuestas para revisarlas.</p><p>Versión revisada <code>1200da5</code></p>
       <div class="actions"><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repositorio</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/lib/ai">Adaptadores y catálogos</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/tests">Suite de pruebas</a></div></div>
-      <figure><img src="../assets/cards/chat-lab.webp" width="720" height="456" alt="Pantalla real de comparación A/B de dos configuraciones en Chat Lab" fetchpriority="high" decoding="async"><figcaption>Catálogo por proveedor, conector para Ollama y suites de integración.</figcaption></figure>
+      <figure><img src="../assets/cards/chat-lab.webp" width="720" height="456" alt="Pantalla real de comparación A/B de dos configuraciones en Chat Lab" fetchpriority="high" decoding="async"><figcaption>Catálogo por proveedor, selección manual por ID, conector para Ollama y pruebas de integración.</figcaption></figure>
     </header>
     <div class="case-reading"><div class="case-prose">
       <section><h2>Problema</h2><p>Probar dos modelos desde interfaces separadas obliga a reconstruir las entradas y dificulta ver qué cambió. Chat Lab reúne esa comparación en un mismo flujo, con catálogo, búsqueda y exportación.</p></section>
-      <section><h2>Mi contribución</h2><p>Definí el flujo de selección de proveedor y configuración A/B. Organicé la integración para que los catálogos y la generación utilicen adaptadores. El modo de demostración permite recorrer el mismo flujo con respuestas de ejemplo.</p></section>
+      <section><h2>Mi contribución</h2><p>Organicé los catálogos y la generación mediante adaptadores para que cada proveedor use su propio formato sin trasladar esa complejidad a la interfaz. Diseñé la comparación A/B sobre la misma entrada y comprobé el flujo con respuestas de prueba, incluida la selección manual por ID.</p></section>
       <section id="arquitectura"><h2>Decisiones técnicas</h2><p>Next.js separa la interfaz del código de servidor. Los adaptadores cubren OpenAI, Gemini, Anthropic y OpenRouter. Ollama usa un servidor local y el conector compatible con OpenAI admite catálogos y generación según la API disponible. Las pruebas comprueban validación, catálogos, generación y UI.</p><ol class="case-flow" aria-label="Flujo técnico"><li>Mensaje y ajustes</li><li>Adaptador de servidor</li><li>Proveedor local o remoto</li><li>Comparación y exportación</li></ol></section>
       <section id="limites"><h2>Validación y alcance</h2><p>Las respuestas reales requieren configurar un proveedor o un servidor local. La comparación conserva la entrada, pero la salida puede cambiar por versión, parámetros o variación del modelo. Es un laboratorio de integración, con suites versionadas.</p></section>
-    </div><aside class="case-summary"><h2>Tecnologías</h2><p>TypeScript · Next.js · React · Ollama</p><h2>Evidencia</h2><p>Catálogo por proveedor, conector para Ollama y suites de integración.</p></aside></div>
+    </div><aside class="case-summary"><h2>Tecnologías</h2><p>TypeScript · Next.js · React · Ollama</p><h2>Evidencia</h2><p>Catálogo por proveedor, selección manual por ID, conector para Ollama y pruebas de integración.</p></aside></div>
   </article>
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>Contacto profesional</h2><p>Desarrollo de software, backend, integraciones e IA aplicada.</p></div>
-    <nav aria-label="Enlaces profesionales"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">GitHub</a></nav>
+    <div><h2>Contacto profesional</h2><p>Conversemos sobre el trabajo de tu equipo en backend, integración de IA o mantenimiento de software.</p></div>
+    <nav aria-label="Enlaces profesionales"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">Escríbeme en LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">Código en GitHub</a></nav>
   </div></footer>
 </body>
 </html>

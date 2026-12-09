@@ -42,15 +42,15 @@
     </header>
     <div class="case-reading"><div class="case-prose">
       <section><h2>Problem</h2><p>An operator needs to explore tables and edit data without creating a bespoke interface for each schema. The application separates editing from read-only SQL and records activity.</p></section>
-      <section><h2>My contribution</h2><p>I worked on the catalog, schema-driven forms and query and export workflows. Review covered validation, authentication, migrations and the activity panel.</p></section>
+      <section><h2>My contribution</h2><p>I designed the table catalog and schema-driven MySQL forms. I separated editing operations from the read-only console and worked on input validation, migrations, and activity logging. CI checks the published revision.</p></section>
       <section id="arquitectura"><h2>Technical decisions</h2><p>PHP and PDO read MySQL metadata to generate forms. The SQL editor enforces a read-only policy. The dashboard receives SSE events, and request limits can use local storage or optional Redis. PHPUnit covers authentication, the catalog, migrations and events.</p><ol class="case-flow" aria-label="Technical flow"><li>Management UI</li><li>Validation and access</li><li>PDO and MySQL</li><li>Events and export</li></ol></section>
       <section id="limites"><h2>Validation and scope</h2><p>The case describes the Docker Compose setup and its CI run. The repository is MIT licensed. A successful run supports the tested behavior at that revision.</p></section>
     </div><aside class="case-summary"><h2>Technologies</h2><p>PHP · PDO · MySQL · Docker Compose</p><h2>Evidence</h2><p>Schema-driven forms, a read-only SQL console and a successful CI run on 6629fd9.</p></aside></div>
   </article>
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>Professional contact</h2><p>Software development, backend, integrations and applied AI.</p></div>
-    <nav aria-label="Professional links"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">GitHub</a></nav>
+    <div><h2>Professional contact</h2><p>Let’s talk about your team’s work in backend development, AI integration, or software maintenance.</p></div>
+    <nav aria-label="Professional links"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">Contact me on LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">Code on GitHub</a></nav>
   </div></footer>
 </body>
 </html>

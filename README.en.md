@@ -12,7 +12,7 @@ I build applications, APIs and automations, integrate AI models, and work in exi
 
 ## Professional profile
 
-I’m a software developer and founder of OMNARA S.A.S. I work from requirements and architecture through implementation, testing, deployment and maintenance. I can start a product or join an existing application and work within a team’s conventions.
+I am a software developer and founder of OMNARA S.A.S. I build and maintain web applications, APIs, and AI integrations. I work in existing codebases to understand behavior, resolve defects, and deliver changes others can verify.
 
 ## Selected projects
 
@@ -20,7 +20,7 @@ I’m a software developer and founder of OMNARA S.A.S. I work from requirements
 
 **Reproducible application · Personal portfolio**
 
-Compare two AI configurations using the same input and keep their responses for review. Provider-specific catalogs, Ollama support and integration tests. [Repository](https://github.com/JuanCarlosBarronLopez/ChatBot) · [Case study](portfolio/evidence.en.md#chat-lab)
+Compare two AI configurations using the same input and keep their responses for review. Provider catalogs, manual model selection by ID, an Ollama connector, and integration tests. [Repository](https://github.com/JuanCarlosBarronLopez/ChatBot) · [Case study](portfolio/evidence.en.md#chat-lab)
 
 <img src="docs/assets/cards/chat-lab.webp" width="404" height="256" alt="Actual Chat Lab screen comparing two configurations side by side">
 
@@ -28,7 +28,7 @@ Compare two AI configurations using the same input and keep their responses for 
 
 **Live product · OMNARA S.A.S.**
 
-Browser tools for common file, data and calculation tasks without installing an app. 378 tools, 14 platforms and 3 featured workflows in the reviewed directory. [English directory](https://tolari.dev/) · [Case study](portfolio/evidence.en.md#tolari)
+A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations. 378 tools across 14 platforms, with guided workflows and examples that can be verified on the live site. [English directory](https://tolari.dev/) · [Case study](portfolio/evidence.en.md#tolari)
 
 <img src="docs/assets/cards/tolari.webp" width="404" height="256" alt="Tolari home page showing tools and guided workflows in Spanish">
 
@@ -44,7 +44,7 @@ Manage MySQL schemas, edit records and export data from a web console. Schema-dr
 
 **Application and demo · OMNARA S.A.S.**
 
-Plan along the street network and let each family track its assigned vehicle. Tests cover GPS isolation and HTTP recovery. CI passed on a249034. [Repository](https://github.com/JuanCarlosBarronLopez/SchoolTrack) · [Case study](portfolio/evidence.en.md#schooltrack)
+Plans routes along real streets and lets families track their assigned vehicle in real time. Tests cover GPS isolation and HTTP recovery. CI passed on a249034. [Repository](https://github.com/JuanCarlosBarronLopez/SchoolTrack) · [Case study](portfolio/evidence.en.md#schooltrack)
 
 <img src="docs/assets/cards/schooltrack.webp" width="404" height="256" alt="SchoolTrack map showing a street route and its directions">
 
@@ -76,7 +76,7 @@ More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) ·
 - **AI engineering.** I integrate local and hosted models, design agent workflows and set up comparisons with shared inputs. [Chat Lab](portfolio/evidence.en.md#chat-lab)
 - **Architecture and integration.** I define component, API and data boundaries and design recovery paths for connection or dependency failures. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
 - **Applied security.** I define which resources each role can read or change, enforce permissions on the server and test cross-account access. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
-- **Quality and delivery.** I check for regressions, prepare reproducible deployments and document how to build and verify a change. [Data Forge](portfolio/evidence.en.md#data-forge)
+- **Quality and delivery.** I turn critical failures into reproducible checks and use the results to decide whether a change is ready to ship. [Data Forge](portfolio/evidence.en.md#data-forge)
 - **Data and graphs.** I prepare datasets, work with SQL and model relationships with Neo4j and Cypher. For experiments, I record conditions and errors. [Hill Climbing](portfolio/evidence.en.md#hill-climbing)
 
 ## AI-assisted development and AI engineering
@@ -88,9 +88,9 @@ More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) ·
 
 ## Experience and OMNARA
 
-- **Founder and developer · OMNARA S.A.S.**. I turn product needs into requirements, designs, and verifiable releases. My work covers architecture, implementation, security, and maintenance. For Tolari I organized tools and workflows, prepared deployment, and continue improving the product. Data Forge and SchoolTrack show my work on data access and system integration.
-- **Professional placement at OMNARA · Four months**. I independently built Python and n8n automations and an internal prototype that routed tasks to a general or specialist model based on the work and cost. I defined the workflow, integrated components, and reviewed the results.
-- **Independent development and AI labs**. I built tools for comparing AI configurations and experimented with heuristic search, classification, clustering, and reinforcement learning. I record experimental conditions and make the results and limitations visible.
+- **Founder and developer · OMNARA S.A.S.**. For Tolari, I organized the catalog around user tasks, set up bilingual deployment, and verified browser workflows. On Data Forge and SchoolTrack, I worked on data administration, permissions, and recovery paths. My responsibilities span design, implementation, and delivery.
+- **Professional placement at OMNARA · Four months**. I implemented Python and n8n automations and an internal workflow that routed tasks to a general or specialist model. I defined inputs and routing criteria, integrated the components, and verified each stage.
+- **Independent applications and reproducible labs**. I built Chat Lab to compare model configurations using shared inputs. I also implemented heuristic search, classification, clustering, and reinforcement learning in reproducible projects with documented conditions and results.
 
 ## Technical stack
 
@@ -117,24 +117,24 @@ More notebooks · [Warehouse robot](portfolio/evidence.en.md#warehouse-robot) ·
 
 Information Technology and Digital Innovation Engineering, in progress at Universidad Tecnológica de San Juan del Río, with prior technical coursework in multiplatform software development. Expected graduation April 2028. Native Spanish and self-reported B1 English.
 
-- **Scrum Fundamentals Certified (SFC).** SCRUMstudy · Certification · 2026.
-- **Enterprise Design Thinking Practitioner.** IBM SkillsBuild · Badge · 2026.
-- **Fundamentos de Python 1.** Cisco Networking Academy · Course · 2025.
-- **Python Essentials 2.** Cisco Networking Academy · Course · 2025.
-- **Fundamentos de Linux.** Cisco Networking Academy · Course · 2025.
-- **API Beginner Learning Path.** Postman Academy · Course · 2026.
-- **AWS Cloud Practitioner Essentials.** AWS Training and Certification · Course · 2026.
-- **Innovation Through Design: Think, Make, Break, Repeat.** The University of Sydney / Coursera · Course · 2025.
+- **Scrum Fundamentals Certified (SFC).** SCRUMstudy · Certification · 3 Nov 2026. [View credential](docs/certificados/scrum.pdf)
+- **Enterprise Design Thinking Practitioner.** IBM SkillsBuild · Badge · 16 Feb 2026. [View credential](docs/certificados/ibm.pdf)
+- **Fundamentos de Python 1.** Cisco Networking Academy · Course · 26 May 2025. [View credential](docs/certificados/python1.pdf)
+- **Python Essentials 2.** Cisco Networking Academy · Course · 3 Jul 2025. [View credential](docs/certificados/python2.pdf)
+- **Fundamentos de Linux.** Cisco Networking Academy · Course · 14 Apr 2025. [View credential](docs/certificados/linux.pdf)
+- **API Beginner Learning Path.** Postman Academy · Course · 16 Feb 2026. [View credential](https://verify.skilljar.com/c/mz4d55vp7iap)
+- **AWS Cloud Practitioner Essentials (Español LATAM).** AWS Training and Certification · Course · 30 Nov 2026. [View credential](docs/certificados/aws.pdf)
+- **Innovation Through Design: Think, Make, Break, Repeat.** The University of Sydney / Coursera · Course · 2 Jun 2025. [View credential](https://coursera.org/verify/OXGZVHDUO1OF)
 
 <details>
 
 <summary>Additional coursework</summary>
 
-- **Python.** Course · 2025.
-- **Fundamentos de ChatGPT.** Course · 2025.
-- **Prompting responsable: maximiza la IA en tu negocio.** Course · 2025.
-- **Copilot: domina la IA en Microsoft 365.** Course · 2025.
-- **Google: Inteligencia Artificial y productividad.** Course · 2025.
+- **Python.** Santander Open Academy · Course · 22 Jun 2025. [View credential](docs/certificados/python-short.pdf)
+- **Fundamentos de ChatGPT.** Santander Open Academy · Course · 22 Jun 2025. [View credential](docs/certificados/chatgpt.pdf)
+- **Prompting responsable: maximiza la IA en tu negocio.** Santander Open Academy · Course · 22 Jun 2025. [View credential](docs/certificados/prompt.pdf)
+- **Copilot: domina la IA en Microsoft 365.** Santander Open Academy · Course · 22 Jun 2025. [View credential](docs/certificados/copilot.pdf)
+- **Google: Inteligencia Artificial y productividad.** Santander Open Academy · Course · 22 Jun 2025. [View credential](docs/certificados/productivity.pdf)
 
 </details>
 

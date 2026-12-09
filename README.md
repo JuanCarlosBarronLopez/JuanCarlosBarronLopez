@@ -19,11 +19,11 @@
 
 ## Sobre mí
 
-Soy desarrollador de software y oriento mi carrera hacia la ingeniería de inteligencia artificial. Me atraen los problemas que exigen entender tanto los modelos y los datos como el sistema que los pone en manos de las personas. La arquitectura, la seguridad y la privacidad forman parte de ese trabajo desde el diseño.
+Soy desarrollador de software. Construyo y mantengo aplicaciones web, APIs e integraciones de IA. Puedo incorporarme a una base de código existente, entender dónde falla un flujo y llevar una mejora hasta una entrega que el equipo pueda revisar y reproducir.
 
-Disfruto investigar por qué algo funciona, encontrar el origen de un fallo y explicar una decisión técnica con claridad. Puedo llevar una idea desde sus requisitos hasta la entrega o incorporarme a un sistema existente para integrar una función, corregir un problema o mejorar su estructura. Cuando necesito aprender una tecnología, parto de la documentación y la pongo a prueba con un caso concreto.
+Me gusta trabajar cerca del problema que debe resolver el software. Antes de elegir un modelo, una base de datos o un servicio, aclaro quién va a usarlo, qué información necesita y qué debe ocurrir si algo falla. Ese criterio guía cómo diseño los permisos, la arquitectura y las pruebas.
 
-Fundé **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la Información e Innovación Digital en la **Universidad Tecnológica de San Juan del Río**. Me interesa aportar a equipos de software, backend e IA aplicada donde pueda construir, aprender y compartir lo que descubro.
+Fundé **OMNARA S.A.S.**, donde desarrollo y mantengo productos web. Estudio Ingeniería en Tecnologías de la Información e Innovación Digital en la **Universidad Tecnológica de San Juan del Río**. Busco aportar en equipos de desarrollo, backend o IA aplicada.
 
 ## Enfoque técnico
 
@@ -40,7 +40,7 @@ Fundé **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la Informació
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>Algoritmos, datos y grafos</h3><p>Modelo relaciones con Neo4j y Cypher, exploro recorridos y visualizo conexiones. También preparo datos y diseño experimentos de búsqueda, clasificación, agrupamiento y aprendizaje por refuerzo.</p><p><a href="#algoritmos-y-datos">Simulador y cuadernos</a></p></td>
-<td width="50%" valign="top"><h3>Calidad y entrega</h3><p>Defino criterios de aceptación, reviso código, depuro con registros y pruebas aisladas, y preparo entregas que se puedan reproducir y mantener.</p><p><a href="#calidad-y-seguridad">Verificación y entrega</a></p></td>
+<td width="50%" valign="top"><h3>Calidad y entrega</h3><p>Convierto los fallos importantes en escenarios de prueba. Compruebo qué ocurre cuando se corta una conexión, falla un proveedor o una cuenta intenta acceder a datos fuera de su alcance.</p><p><a href="#calidad-y-seguridad">Ver casos y comprobaciones</a></p></td>
 </tr>
 </table>
 
@@ -69,11 +69,12 @@ Fundé **OMNARA S.A.S.** y estudio Ingeniería en Tecnologías de la Informació
 | Área | Tecnologías y alcance |
 | :--- | :--- |
 | Lenguajes | Python, JavaScript y TypeScript para aplicaciones, APIs, automatización y datos. C# y C++ forman parte de mi práctica de programación. PHP para aplicaciones web y familiaridad con Dart. |
-| Aplicaciones y APIs | React, Next.js, Vue, Pinia, Vite, Node.js, Express y PHP/PDO. Prototipos locales con FastAPI y Django. APIs REST, integraciones por webhooks, WebSockets y Server-Sent Events. |
-| Ingeniería de IA | APIs de modelos como OpenAI y Gemini, modelos locales con Ollama, comparación A/B, agentes con herramientas y flujos con MCP e instrucciones reutilizables. Codex y OpenCode forman parte de mi entorno de desarrollo. |
-| Datos, algoritmos y grafos | SQL, MySQL, MongoDB, Redis, SQLite, NumPy, pandas, scikit-learn y Jupyter/Colab. En proyectos locales, PostgreSQL, SQLAlchemy, Neo4j, consultas Cypher y visualización con Cytoscape.js. |
-| Modelado y seguridad | Diagramas UML y entidad-relación, flujos y documentación con Mermaid. Autenticación, autorización por roles, JWT y sesiones, hashing, validación y consultas parametrizadas. |
-| Automatización, pruebas y operación | Git, Playwright, Postman, Python, n8n, Linux, Docker Compose y configuración de DNS y TLS con Cloudflare. Las suites del portafolio incluyen Jest, Vitest, PHPUnit y PHPStan, con verificaciones en GitHub Actions. |
+| Aplicaciones y APIs | React, Next.js, Tailwind CSS, Vue, Vue Router, Pinia, Vite, Node.js, Express y PHP con PDO. FastAPI y Django en aplicaciones internas. APIs REST, webhooks, Socket.IO, WebSockets y Server-Sent Events. |
+| Ingeniería de IA | APIs de OpenAI, Gemini y OpenRouter, modelos locales mediante Ollama, catálogos por proveedor y comparaciones A/B. Trabajo con agentes, herramientas MCP e instrucciones reutilizables en Codex y OpenCode. |
+| Datos, mapas y grafos | SQL, MySQL, MongoDB con Mongoose, Redis y SQLite. Mapas con Leaflet y OpenStreetMap, cálculo de rutas con OSRM y geometría GeoJSON. PostgreSQL, SQLAlchemy, Alembic, Neo4j, Cypher y Cytoscape.js en proyectos internos. |
+| Aprendizaje automático y análisis | NumPy, pandas, scikit-learn, Matplotlib y Jupyter/Colab. Clasificación, agrupamiento, aprendizaje por refuerzo y análisis de errores. Preparación y transformación de datos con Power BI. |
+| Modelado y seguridad | Diagramas UML, entidad-relación y Mermaid. Autenticación, roles, JWT, rotación de sesiones, hashing, CSRF, validación con Joi y consultas parametrizadas. |
+| Automatización, pruebas y operación | Python y n8n para automatización. Git, Linux, Docker Compose, Postman y Playwright. Los repositorios incluyen pruebas con Jest, Supertest, Vitest, Testing Library y PHPUnit, análisis con PHPStan y verificaciones en GitHub Actions. |
 | Infraestructura cloud | Tolari se publica con recursos estáticos de Cloudflare Workers. También he trabajado con Cloudflare Pages y R2, máquinas virtuales en Oracle Cloud y AWS, datos documentales y clave-valor en Azure, y cómputo de pago por uso en Google Cloud. |
 
 [Ver competencias y sus evidencias](portfolio/STACK_PROFESIONAL_ES.md) · [Buscar por tecnología en el portafolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#explorador)
@@ -107,14 +108,14 @@ En cada tarjeta encontrarás qué hace el proyecto, con qué lo construí y dón
 <td width="50%" valign="top">
 <a href="https://github.com/JuanCarlosBarronLopez/DataForge"><img src="docs/assets/cards/data-forge.webp" width="100%" alt="Consola SQL y catálogo de tablas de Data Forge"></a>
 <h4>Data Forge</h4><p><strong>OMNARA S.A.S.</strong> · Gestión de datos</p>
-<p>Consola para administrar bases MySQL desde la web. Crea tablas, edita registros, ejecuta lecturas SQL y exporta datos desde el mismo espacio.</p>
+<p>Diseñé los formularios que se adaptan al esquema de MySQL y separé la edición de la consola SQL de lectura. Así se pueden inspeccionar y exportar datos desde la misma herramienta.</p>
 <p><sub>PHP · PDO · MySQL · Docker Compose</sub></p>
 <p><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Repositorio</a> · <a href="https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991">Pruebas</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack"><img src="docs/assets/cards/schooltrack.webp" width="100%" alt="Planificador de SchoolTrack con una ruta, paradas e indicaciones"></a>
 <h4>SchoolTrack</h4><p><strong>OMNARA S.A.S.</strong> · Transporte escolar</p>
-<p>Planifica recorridos por calles y comparte el GPS desde la unidad asignada. Cada familia consulta su vehículo y sus paradas desde el mapa.</p>
+<p>Integré el cálculo de rutas por calles y el seguimiento en vivo. La familia consulta solo la unidad asignada y el mapa recupera la última posición mediante HTTP si se corta el canal.</p>
 <p><sub>Vue · Express · MongoDB · Socket.IO · OSRM</sub></p>
 <p><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Repositorio</a> · <a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209">Pruebas</a></p>
 </td>
@@ -127,8 +128,8 @@ En cada tarjeta encontrarás qué hace el proyecto, con qué lo construí y dón
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JuanCarlosBarronLopez/ChatBot"><img src="docs/assets/cards/chat-lab.webp" width="100%" alt="Comparación A/B de dos configuraciones en Chat Lab"></a>
-<h4>Chat Lab</h4><p><strong>Laboratorio</strong> · Integración de modelos</p>
-<p>Compara dos configuraciones con el mismo mensaje. Consulta los catálogos por proveedor, agrega modelos manualmente y exporta las respuestas.</p>
+<h4>Chat Lab</h4><p><strong>Aplicación</strong> · Evaluación e integración de modelos</p>
+<p>Diseñé la comparación A/B con una entrada común y adapté la consulta de catálogos por proveedor. Se pueden agregar modelos por ID, probar Ollama local y exportar los resultados.</p>
 <p><sub>Next.js · TypeScript · Ollama · Vitest</sub></p>
 <p><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repositorio</a> · <a href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/main/lib/ai">Integraciones</a></p>
 </td>
@@ -182,11 +183,11 @@ En cada tarjeta encontrarás qué hace el proyecto, con qué lo construí y dón
 ### Calidad y seguridad
 
 <details open>
-<summary><strong>Qué compruebo antes de dar un cambio por terminado</strong></summary>
+<summary><strong>Cómo compruebo los puntos que pueden fallar</strong></summary>
 
-- **Permisos y recuperación.** En SchoolTrack comprobé que una tutoría solo recibiera el GPS de su unidad y que el seguimiento siguiera disponible por HTTP ante un corte del canal. [Verificación de SchoolTrack](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209)
-- **Acceso a datos.** Data Forge separa las operaciones de edición de la consola SQL de lectura. Las pruebas cubren autenticación, catálogo, migraciones y eventos del panel. [Suite de Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge/tree/main/tests)
-- **Integraciones.** Chat Lab comprueba la consulta de catálogos, la validación de solicitudes y el flujo de generación. [Suite de Chat Lab](https://github.com/JuanCarlosBarronLopez/ChatBot/tree/main/tests)
+- **Datos visibles para cada familia.** En SchoolTrack comprobé que las suscripciones respetaran la unidad asignada. Probé también la consulta HTTP que recupera la última posición al interrumpirse el seguimiento en vivo. [Pruebas de seguimiento](https://github.com/JuanCarlosBarronLopez/SchoolTrack/blob/a24903455c37868b37a4284fd125e0e77bf621f9/backend/tests/websockets.test.js)
+- **Separación de lectura y escritura.** En Data Forge organicé la consola SQL alrededor de una conexión de lectura. El flujo de verificación incluye pruebas de aplicación, estilo y análisis estático. [Ejecución de CI](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991)
+- **Comportamiento de las integraciones.** En Chat Lab comprobé la selección de modelos, el catálogo y el historial con respuestas controladas. Así se pueden repetir las pruebas de integración aunque cambie un proveedor. [Suite de pruebas](https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/tests)
 
 </details>
 
@@ -194,32 +195,32 @@ En cada tarjeta encontrarás qué hace el proyecto, con qué lo construí y dón
 
 ## OMNARA
 
-Fundé **OMNARA S.A.S.** para desarrollar productos digitales y trabajar en problemas que combinan software, automatización e IA. Mi participación abarca requisitos, decisiones de arquitectura, desarrollo y verificación. Tolari es el producto web que se puede abrir directamente. Data Forge y SchoolTrack permiten revisar el código y las decisiones técnicas.
+En **OMNARA S.A.S.** soy fundador y desarrollador. Me encargo de convertir una necesidad de producto en algo que se pueda usar y mantener. Tolari muestra ese trabajo de principio a fin, desde organizar las tareas que debe resolver hasta publicar el sitio y verificar recorridos concretos. Data Forge y SchoolTrack muestran cómo aplico ese mismo criterio a la administración de datos y al seguimiento en tiempo real.
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://tolari.dev/es/"><img src="docs/assets/cards/tolari.webp" width="100%" alt="Portada de Tolari con buscador, accesos a herramientas y tareas guiadas"></a></td>
-<td width="50%" valign="top"><h3>Tolari</h3><p><strong>OMNARA S.A.S.</strong> · Producto web</p><p>Reúne herramientas de PDF, imágenes, texto y cálculos. El directorio registraba 378 herramientas y tres flujos destacados el 8 de diciembre de 2026.</p><p><a href="https://tolari.dev/es/">Abrir Tolari</a> · <a href="portfolio/evidencia.md#tolari">Caso técnico</a></p></td>
+<td width="50%" valign="top"><h3>Tolari</h3><p><strong>OMNARA S.A.S.</strong> · Producto desplegado</p><p>Quien necesita enviar un PDF puede convertir fotos en páginas, unirlas y comprimir el archivo en un recorrido guiado. Diseñé el catálogo bilingüe alrededor de tareas como esa. El directorio reúne 378 herramientas en 14 plataformas, al 8 dic 2026.</p><p><a href="https://tolari.dev/es/">Probar Tolari</a> · <a href="portfolio/evidencia.md#tolari">Ver decisiones y pruebas</a></p></td>
 </tr>
 </table>
 
 ## Experiencia
 
-Mi experiencia reúne desarrollo de productos, automatización e investigación aplicada. También he trabajado sobre aplicaciones que ya existían, donde la prioridad es entender el comportamiento actual y mejorar una parte sin perder lo que funciona.
+He trabajado en productos publicados, integraciones sobre aplicaciones existentes y automatizaciones internas. Los casos describen qué parte asumí y cómo se puede revisar el resultado.
 
 <details open>
 <summary><strong>Desarrollo de productos en OMNARA</strong></summary>
 
-Como fundador y desarrollador, trabajo desde los requisitos y las decisiones de arquitectura hasta las pruebas, el despliegue y el mantenimiento. En Tolari organicé el catálogo y las guías alrededor de las tareas de cada persona. En Data Forge y SchoolTrack trabajé con acceso a datos, integraciones y recuperación ante fallos.
+Llevé Tolari de la organización del catálogo a su publicación bilingüe. En Data Forge trabajé en los flujos de administración de bases MySQL; en SchoolTrack, en la integración de mapas, rutas y seguimiento protegido por cuenta. [Ver mi contribución en los tres casos](portfolio/evidencia.md)
 
-Durante mi estadía profesional de cuatro meses en OMNARA desarrollé individualmente automatizaciones con Python y n8n. También prototipé un flujo interno que derivaba tareas entre un modelo general y modelos especializados según el trabajo y su coste.
+Durante mi estadía profesional de cuatro meses en OMNARA desarrollé individualmente automatizaciones con Python y n8n. Definí las entradas, las acciones y las condiciones de derivación de un flujo interno que asignaba tareas a un modelo general o a uno especializado según el trabajo y el coste.
 
 </details>
 
 <details>
-<summary><strong>IA, automatización y experimentación</strong></summary>
+<summary><strong>Integración de IA y aplicaciones internas</strong></summary>
 
-Integro modelos remotos y locales, configuro herramientas de agentes con MCP y preparo comparaciones con una entrada común. Uso Codex y OpenCode con instrucciones y criterios de aceptación que me permiten revisar cada cambio. También desarrollo prototipos con FastAPI, modelo relaciones con Neo4j y Cypher y documento experimentos de clasificación, agrupamiento y aprendizaje por refuerzo.
+Implementé un laboratorio para comparar modelos remotos y locales, y trabajé en aplicaciones internas con FastAPI, PostgreSQL y Neo4j. En el entorno de desarrollo, configuro herramientas de agentes con MCP y uso Codex y OpenCode con criterios de aceptación y revisión de cambios. [Ver el caso Chat Lab](portfolio/evidencia.md#chat-lab)
 
 </details>
 
@@ -250,16 +251,16 @@ Trabajo con requisitos y criterios de aceptación, revisión de código, depurac
 <summary><strong>Credenciales y cursos principales</strong></summary>
 
 <!-- BEGIN CREDENCIALES -->
-| Formación | Entidad | Tipo y año |
+| Credencial | Entidad | Tipo y fecha |
 | :--- | :--- | :--- |
-| [Scrum Fundamentals Certified (SFC)](https://www.scrumstudy.com/classes/sfc-course-overview) | SCRUMstudy | Certificación · 2026 |
-| [Enterprise Design Thinking Practitioner](https://www.ibm.com/training/enterprise-design-thinking/courses) | IBM SkillsBuild | Insignia · 2026 |
-| [Fundamentos de Python 1](https://www.netacad.com/courses/python-essentials-1) | Cisco Networking Academy | Curso · 2025 |
-| [Python Essentials 2](https://www.netacad.com/courses/python-essentials-2) | Cisco Networking Academy | Curso · 2025 |
-| [Fundamentos de Linux](https://www.netacad.com/courses/linux-essentials) | Cisco Networking Academy | Curso · 2025 |
-| [API Beginner Learning Path](https://www.postman.com/learn/) | Postman Academy | Curso · 2026 |
-| [AWS Cloud Practitioner Essentials](https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/training/approved/pdfs/classroom-training/aws-cloud-practitioner-essentials.pdf) | AWS Training and Certification | Curso · 2026 |
-| [Innovation Through Design: Think, Make, Break, Repeat](https://www.coursera.org/learn/innovation-through-design/) | The University of Sydney / Coursera | Curso · 2025 |
+| [Scrum Fundamentals Certified (SFC)](docs/certificados/scrum.pdf) | SCRUMstudy | Certificación · 3 nov 2026 |
+| [Enterprise Design Thinking Practitioner](docs/certificados/ibm.pdf) | IBM SkillsBuild | Insignia · 16 feb 2026 |
+| [Fundamentos de Python 1](docs/certificados/python1.pdf) | Cisco Networking Academy | Curso · 26 may 2025 |
+| [Python Essentials 2](docs/certificados/python2.pdf) | Cisco Networking Academy | Curso · 3 jul 2025 |
+| [Fundamentos de Linux](docs/certificados/linux.pdf) | Cisco Networking Academy | Curso · 14 abr 2025 |
+| [API Beginner Learning Path](https://verify.skilljar.com/c/mz4d55vp7iap) | Postman Academy | Curso · 16 feb 2026 |
+| [AWS Cloud Practitioner Essentials (Español LATAM)](docs/certificados/aws.pdf) | AWS Training and Certification | Curso · 30 nov 2026 |
+| [Innovation Through Design: Think, Make, Break, Repeat](https://coursera.org/verify/OXGZVHDUO1OF) | The University of Sydney / Coursera | Curso · 2 jun 2025 |
 <!-- END CREDENCIALES -->
 
 </details>
@@ -268,24 +269,29 @@ Trabajo con requisitos y criterios de aceptación, revisión de código, depurac
 <summary><strong>Formación complementaria en IA y productividad</strong></summary>
 
 <!-- BEGIN FORMACIÓN COMPLEMENTARIA -->
-- Python · 2025.
-- Fundamentos de ChatGPT · 2025.
-- Prompting responsable: maximiza la IA en tu negocio · 2025.
-- Copilot: domina la IA en Microsoft 365 · 2025.
-- Google: Inteligencia Artificial y productividad · 2025.
+- [Python](docs/certificados/python-short.pdf) · Santander Open Academy · 22 jun 2025.
+- [Fundamentos de ChatGPT](docs/certificados/chatgpt.pdf) · Santander Open Academy · 22 jun 2025.
+- [Prompting responsable: maximiza la IA en tu negocio](docs/certificados/prompt.pdf) · Santander Open Academy · 22 jun 2025.
+- [Copilot: domina la IA en Microsoft 365](docs/certificados/copilot.pdf) · Santander Open Academy · 22 jun 2025.
+- [Google: Inteligencia Artificial y productividad](docs/certificados/productivity.pdf) · Santander Open Academy · 22 jun 2025.
 <!-- END FORMACIÓN COMPLEMENTARIA -->
 
 </details>
 
-## En construcción
-
-| Área | Práctica actual |
-| :--- | :--- |
-| Agentes y evaluación | Prototipos para coordinar herramientas, delimitar permisos y comparar calidad, latencia y coste. |
-| Grafos y contexto | Exploración de Neo4j y Cypher para recorrer y visualizar relaciones. |
-| APIs y automatización | Práctica local con FastAPI, PostgreSQL y flujos para producción de material técnico. |
-
 ## Resultados
+
+| Entrega | Qué quedó implementado | Evidencia |
+| :--- | :--- | :--- |
+| Tolari | Producto bilingüe en funcionamiento. El directorio organiza 378 herramientas en 14 plataformas y ofrece tres recorridos guiados destacados en portada al 8 dic 2026. | [Producto](https://tolari.dev/es/) · [Demostraciones](portfolio/evidencia.md#tolari) |
+| SchoolTrack | Cálculo de rutas sobre calles, seguimiento por unidad con permisos y recuperación del último GPS por HTTP. | [Caso técnico](portfolio/evidencia.md#schooltrack) · [Verificación](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209) |
+| Data Forge | Formularios generados a partir del esquema MySQL, exportaciones y consola SQL con acceso de lectura separado. | [Caso técnico](portfolio/evidencia.md#data-forge) · [Verificación](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991) |
+| Chat Lab | Catálogos por proveedor, selección manual de modelos, comparación A/B y exportación de resultados. | [Caso técnico](portfolio/evidencia.md#chat-lab) · [Pruebas](https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/tests) |
+
+**Cambios en el código** · [Separación de lectura en Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge/commit/0e7c2f0da9494a07e4444c013ef2368c8d96e081) · [Seguimiento y acceso en SchoolTrack](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) · [Integración de proveedores en Chat Lab](https://github.com/JuanCarlosBarronLopez/ChatBot/commit/1200da50aafcbbff12cf766211062d03cf0c5a7a)
+
+<details>
+
+<summary>Resultados de los laboratorios reproducibles</summary>
 
 <img src="docs/assets/benchmark.webp" width="720" height="308" alt="Mapa B de Hill Climbing: 24 de 50 partidas alcanzan la meta con mayor mejora y 50 de 50 con penalización por revisitas">
 
@@ -296,14 +302,12 @@ Trabajo con requisitos y criterios de aceptación, revisión de código, depurac
 | [Reconocimiento de dígitos](https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos) | SVM con datos originales y MLP con datos aumentados alcanzan 357 aciertos de 360 en el conjunto de prueba del cuaderno. |
 | [Segmentación](https://github.com/JuanCarlosBarronLopez/segmentacion-clientes-kmeans) | Cinco grupos obtienen la mejor silueta media entre las configuraciones comparadas en la muestra de 200 clientes. |
 
-[Ver casos técnicos, gráficas y grabación](portfolio/evidencia.md) · [Ver todas las gráficas en el portafolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#resultados)
+</details>
 
 ---
 
-<div align="center">
+## Contacto
 
-**Juan Carlos Barrón López · OMNARA S.A.S.**
+Me interesa conversar con equipos que estén construyendo APIs, integrando IA o mejorando aplicaciones en marcha.
 
-[LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [Portafolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) · [Volver arriba](#juan-carlos-barrón-lópez)
-
-</div>
+[Contacto profesional en LinkedIn](https://www.linkedin.com/in/juancarlos-barron/) · [Portafolio web](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) · [Casos y contribuciones](portfolio/evidencia.md)

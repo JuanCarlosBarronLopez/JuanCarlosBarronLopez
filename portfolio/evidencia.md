@@ -8,7 +8,7 @@
 
 **Aplicación reproducible.** Compara dos configuraciones de IA con el mismo mensaje y conserva sus respuestas para revisarlas.
 
-**Contribución.** Definí el flujo de selección de proveedor y configuración A/B. Organicé la integración para que los catálogos y la generación utilicen adaptadores. El modo de demostración permite recorrer el mismo flujo con respuestas de ejemplo.
+**Contribución.** Organicé los catálogos y la generación mediante adaptadores para que cada proveedor use su propio formato sin trasladar esa complejidad a la interfaz. Diseñé la comparación A/B sobre la misma entrada y comprobé el flujo con respuestas de prueba, incluida la selección manual por ID.
 
 **Decisiones.** Next.js separa la interfaz del código de servidor. Los adaptadores cubren OpenAI, Gemini, Anthropic y OpenRouter. Ollama usa un servidor local y el conector compatible con OpenAI admite catálogos y generación según la API disponible. Las pruebas comprueban validación, catálogos, generación y UI.
 
@@ -18,9 +18,9 @@
 
 ## Tolari
 
-**Producto desplegado.** Herramientas web para resolver tareas con archivos, datos y cálculos sin instalar aplicaciones.
+**Producto desplegado.** Producto web bilingüe que guía tareas con PDF, imágenes, texto y cálculos desde el navegador.
 
-**Contribución.** Como fundador y desarrollador, trabajé en la organización de funcionalidades y recorridos, la entrega web y el mantenimiento. El directorio reúne herramientas, fichas y guías en español e inglés.
+**Contribución.** Diseñé el directorio y los recorridos guiados a partir de tareas concretas. Para enviar un solo PDF, por ejemplo, la interfaz acompaña la conversión de imágenes, la unión de páginas y la compresión. Organicé la publicación bilingüe y la entrega de recursos estáticos en Cloudflare Workers.
 
 **Decisiones.** La navegación separa el directorio, las guías y las fichas de herramientas. El formateador JSON y el contador de palabras procesan texto en el navegador. Las fichas declaran cómo procesa los datos cada herramienta. La portada publica una URL canónica y alternas por idioma.
 
@@ -32,7 +32,7 @@
 
 **Aplicación reproducible.** Administra esquemas MySQL, edita registros y exporta datos desde una consola web.
 
-**Contribución.** Trabajé en el diseño del catálogo, los formularios derivados del esquema y los flujos de consulta y exportación. La revisión incluyó validación, autenticación, migraciones y el panel de actividad.
+**Contribución.** Diseñé el catálogo de tablas y los formularios que se adaptan al esquema MySQL. Separé las operaciones de edición de la consola de lectura y trabajé en validación, migraciones y registro de actividad. El flujo de CI comprueba el código de la revisión publicada.
 
 **Decisiones.** PHP y PDO leen metadatos de MySQL para generar formularios. La consola valida consultas de lectura. El panel recibe eventos mediante SSE y el límite de solicitudes usa almacenamiento local o Redis opcional. Las suites de PHPUnit cubren autenticación, catálogo, migraciones y eventos.
 
@@ -42,9 +42,9 @@
 
 ## SchoolTrack
 
-**Aplicación y demo.** Calcula recorridos por calles y permite a cada familia seguir la unidad que le corresponde.
+**Aplicación y demo.** Permite planificar rutas sobre calles y seguir en tiempo real la unidad que corresponde a cada familia.
 
-**Contribución.** Trabajé en la integración del mapa, el guardado de rutas y la autorización del seguimiento. Verifiqué escenarios de tutoría, conductor y recuperación de una posición reciente.
+**Contribución.** Integré Leaflet con el cálculo de recorridos de OSRM y trabajé en el guardado de paradas, rutas y posiciones. En el seguimiento, limité la suscripción a la unidad asignada y verifiqué el recorrido alternativo por HTTP cuando se interrumpe Socket.IO.
 
 **Decisiones.** OSRM calcula geometría e indicaciones sobre la red de OpenStreetMap. Leaflet representa GeoJSON. Express y MongoDB conservan posiciones y asignaciones; Socket.IO entrega eventos autorizados y HTTP recupera el estado. Las pruebas cubren aislamiento y pases QR temporales.
 

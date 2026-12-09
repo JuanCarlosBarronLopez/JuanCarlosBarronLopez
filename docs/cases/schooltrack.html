@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SchoolTrack | Juan Carlos Barrón López</title>
-  <meta name="description" content="Calcula recorridos por calles y permite a cada familia seguir la unidad que le corresponde.">
+  <meta name="description" content="Permite planificar rutas sobre calles y seguir en tiempo real la unidad que corresponde a cada familia.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html">
   <link rel="alternate" hreflang="es" href="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="SchoolTrack | Juan Carlos Barrón López">
-  <meta property="og:description" content="Calcula recorridos por calles y permite a cada familia seguir la unidad que le corresponde.">
+  <meta property="og:description" content="Permite planificar rutas sobre calles y seguir en tiempo real la unidad que corresponde a cada familia.">
   <meta property="og:url" content="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cases/schooltrack.html">
   <meta property="og:image" content="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/assets/cards/schooltrack.webp">
   <meta property="og:locale" content="es_MX">
@@ -36,21 +36,21 @@
     <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="../index.html#proyectos">Volver a proyectos</a></nav>
     <header class="case-hero"><div>
       <p class="project-meta">Aplicación y demo · OMNARA S.A.S.</p>
-      <h1>SchoolTrack</h1><p class="intro">Calcula recorridos por calles y permite a cada familia seguir la unidad que le corresponde.</p><p>Versión revisada <code>a249034</code></p>
+      <h1>SchoolTrack</h1><p class="intro">Permite planificar rutas sobre calles y seguir en tiempo real la unidad que corresponde a cada familia.</p><p>Versión revisada <code>a249034</code></p>
       <div class="actions"><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Repositorio</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/SchoolTrack/blob/a24903455c37868b37a4284fd125e0e77bf621f9/docs/ARCHITECTURE.md">Arquitectura</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209">Ejecución en GitHub Actions</a></div></div>
       <figure><img src="../assets/cards/schooltrack.webp" width="720" height="456" alt="Mapa de SchoolTrack con ruta calculada por calles y sus indicaciones" fetchpriority="high" decoding="async"><figcaption>Pruebas de aislamiento del GPS y recuperación por HTTP. CI exitosa en a249034.</figcaption></figure>
     </header>
     <div class="case-reading"><div class="case-prose">
       <section><h2>Problema</h2><p>La coordinación escolar necesita editar paradas y compartir posiciones. El reto es que cada cuenta reciba únicamente la información de su unidad y que el mapa tolere cortes de conexión.</p></section>
-      <section><h2>Mi contribución</h2><p>Trabajé en la integración del mapa, el guardado de rutas y la autorización del seguimiento. Verifiqué escenarios de tutoría, conductor y recuperación de una posición reciente.</p></section>
+      <section><h2>Mi contribución</h2><p>Integré Leaflet con el cálculo de recorridos de OSRM y trabajé en el guardado de paradas, rutas y posiciones. En el seguimiento, limité la suscripción a la unidad asignada y verifiqué el recorrido alternativo por HTTP cuando se interrumpe Socket.IO.</p></section>
       <section id="arquitectura"><h2>Decisiones técnicas</h2><p>OSRM calcula geometría e indicaciones sobre la red de OpenStreetMap. Leaflet representa GeoJSON. Express y MongoDB conservan posiciones y asignaciones; Socket.IO entrega eventos autorizados y HTTP recupera el estado. Las pruebas cubren aislamiento y pases QR temporales.</p><ol class="case-flow" aria-label="Flujo técnico"><li>GPS del conductor</li><li>Autorización en servidor</li><li>Posición en MongoDB</li><li>Mapa de la tutoría</li></ol></section>
       <section id="limites"><h2>Validación y alcance</h2><p>El caso usa cuentas de prueba y GPS emulado. Los tiempos de ruta son estimaciones del modelo vial. Cada instalación escolar debe configurar su proveedor de rutas y sus controles operativos.</p></section>
     </div><aside class="case-summary"><h2>Tecnologías</h2><p>Vue · Express · MongoDB · Socket.IO · OSRM</p><h2>Evidencia</h2><p>Pruebas de aislamiento del GPS y recuperación por HTTP. CI exitosa en a249034.</p></aside></div>
   </article>
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>Contacto profesional</h2><p>Desarrollo de software, backend, integraciones e IA aplicada.</p></div>
-    <nav aria-label="Enlaces profesionales"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">GitHub</a></nav>
+    <div><h2>Contacto profesional</h2><p>Conversemos sobre el trabajo de tu equipo en backend, integración de IA o mantenimiento de software.</p></div>
+    <nav aria-label="Enlaces profesionales"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">Escríbeme en LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">Código en GitHub</a></nav>
   </div></footer>
 </body>
 </html>

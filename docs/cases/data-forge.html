@@ -42,15 +42,15 @@
     </header>
     <div class="case-reading"><div class="case-prose">
       <section><h2>Problema</h2><p>Un operador necesita explorar tablas y editar datos sin preparar una interfaz distinta para cada esquema. La aplicación separa esa edición del acceso SQL de lectura y conserva un registro de actividad.</p></section>
-      <section><h2>Mi contribución</h2><p>Trabajé en el diseño del catálogo, los formularios derivados del esquema y los flujos de consulta y exportación. La revisión incluyó validación, autenticación, migraciones y el panel de actividad.</p></section>
+      <section><h2>Mi contribución</h2><p>Diseñé el catálogo de tablas y los formularios que se adaptan al esquema MySQL. Separé las operaciones de edición de la consola de lectura y trabajé en validación, migraciones y registro de actividad. El flujo de CI comprueba el código de la revisión publicada.</p></section>
       <section id="arquitectura"><h2>Decisiones técnicas</h2><p>PHP y PDO leen metadatos de MySQL para generar formularios. La consola valida consultas de lectura. El panel recibe eventos mediante SSE y el límite de solicitudes usa almacenamiento local o Redis opcional. Las suites de PHPUnit cubren autenticación, catálogo, migraciones y eventos.</p><ol class="case-flow" aria-label="Flujo técnico"><li>Interfaz de gestión</li><li>Validación y permisos</li><li>PDO y MySQL</li><li>Eventos y exportación</li></ol></section>
       <section id="limites"><h2>Validación y alcance</h2><p>El caso documenta la versión reproducible con Docker Compose y su ejecución CI. El repositorio identifica la licencia MIT. Una ejecución correcta acredita el alcance de esas pruebas en esa versión.</p></section>
     </div><aside class="case-summary"><h2>Tecnologías</h2><p>PHP · PDO · MySQL · Docker Compose</p><h2>Evidencia</h2><p>Formularios por esquema, consola de lectura y CI exitosa en 6629fd9.</p></aside></div>
   </article>
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>Contacto profesional</h2><p>Desarrollo de software, backend, integraciones e IA aplicada.</p></div>
-    <nav aria-label="Enlaces profesionales"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">GitHub</a></nav>
+    <div><h2>Contacto profesional</h2><p>Conversemos sobre el trabajo de tu equipo en backend, integración de IA o mantenimiento de software.</p></div>
+    <nav aria-label="Enlaces profesionales"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">Escríbeme en LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">Código en GitHub</a></nav>
   </div></footer>
 </body>
 </html>

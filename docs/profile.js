@@ -44,7 +44,7 @@ const categories = {
   software: ['Software y producto', 'Desarrollo interfaces, servicios y sistemas de datos. También mantengo código existente y reviso cómo afecta un cambio a las personas que usan la aplicación.', 'PHP · TypeScript · Vue · React · Express · MySQL · MongoDB'],
   ia: ['IA aplicada', 'Integro modelos locales y remotos, preparo comparaciones y exploro flujos con agentes y herramientas. En experimentación trabajo con clasificación y aprendizaje por refuerzo.', 'APIs de modelos · Ollama · Python · scikit-learn'],
   datos: ['Algoritmos y datos', 'Modelo relaciones, preparo datos e implemento búsquedas y experimentos reproducibles. Me interesa poder explicar qué mide cada evaluación y cuándo cambia su resultado.', 'Python · NumPy · pandas · Neo4j · Cypher · Colab'],
-  calidad: ['Calidad y seguridad', 'Diseño permisos, pruebo fallos y verifico regresiones. Las pruebas del portafolio cubren acceso a datos, APIs, integración de proveedores y comportamiento de la interfaz.', 'Playwright · Docker Compose · GitHub Actions · Jest · Vitest · PHPUnit'],
+  calidad: ['Calidad y seguridad', 'En SchoolTrack comprobé el aislamiento del GPS y la recuperación del seguimiento. En Data Forge y Chat Lab verifiqué controles de lectura e integraciones. Cada caso vincula esa decisión con una prueba o con el código.', 'Playwright · Docker Compose · GitHub Actions · Jest · Vitest · PHPUnit'],
 };
 
 const tabList = document.querySelector('#work-tabs');

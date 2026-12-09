@@ -38,19 +38,19 @@
       <p class="project-meta">Reproducible application · Personal portfolio</p>
       <h1>Chat Lab</h1><p class="intro">Compare two AI configurations using the same input and keep their responses for review.</p><p>Reviewed revision <code>1200da5</code></p>
       <div class="actions"><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repository</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/lib/ai">Adapters and catalogs</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez/ChatBot/tree/1200da50aafcbbff12cf766211062d03cf0c5a7a/tests">Test suite</a></div></div>
-      <figure><img src="../../assets/cards/chat-lab.webp" width="720" height="456" alt="Actual Chat Lab screen comparing two configurations side by side" fetchpriority="high" decoding="async"><figcaption>Provider-specific catalogs, Ollama support and integration tests.</figcaption></figure>
+      <figure><img src="../../assets/cards/chat-lab.webp" width="720" height="456" alt="Actual Chat Lab screen comparing two configurations side by side" fetchpriority="high" decoding="async"><figcaption>Provider catalogs, manual model selection by ID, an Ollama connector, and integration tests.</figcaption></figure>
     </header>
     <div class="case-reading"><div class="case-prose">
       <section><h2>Problem</h2><p>Testing models in separate interfaces makes it harder to keep inputs and settings consistent. Chat Lab brings discovery, comparison and export into one workflow.</p></section>
-      <section><h2>My contribution</h2><p>I defined the provider and A/B configuration workflow and organized the integration around adapters for discovery and generation. A sample-response mode lets visitors try the same interface.</p></section>
+      <section><h2>My contribution</h2><p>I organized provider catalogs and generation through adapters so each API can use its own format. I designed the A/B comparison around a shared input and verified the workflow with test responses, including manual model selection by ID.</p></section>
       <section id="arquitectura"><h2>Technical decisions</h2><p>Next.js keeps provider calls on the server. Adapters cover OpenAI, Gemini, Anthropic and OpenRouter. Ollama connects to a local server, while the OpenAI-compatible connector uses the capabilities of the configured API. Tests cover validation, discovery, generation and UI.</p><ol class="case-flow" aria-label="Technical flow"><li>Prompt and settings</li><li>Server adapter</li><li>Local or hosted provider</li><li>Compare and export</li></ol></section>
       <section id="limites"><h2>Validation and scope</h2><p>Live responses require a configured provider or local server. Holding the prompt constant does not control model revisions, sampling or every confounding factor. This is an integration lab with versioned tests.</p></section>
-    </div><aside class="case-summary"><h2>Technologies</h2><p>TypeScript · Next.js · React · Ollama</p><h2>Evidence</h2><p>Provider-specific catalogs, Ollama support and integration tests.</p></aside></div>
+    </div><aside class="case-summary"><h2>Technologies</h2><p>TypeScript · Next.js · React · Ollama</p><h2>Evidence</h2><p>Provider catalogs, manual model selection by ID, an Ollama connector, and integration tests.</p></aside></div>
   </article>
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>Professional contact</h2><p>Software development, backend, integrations and applied AI.</p></div>
-    <nav aria-label="Professional links"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">GitHub</a></nav>
+    <div><h2>Professional contact</h2><p>Let’s talk about your team’s work in backend development, AI integration, or software maintenance.</p></div>
+    <nav aria-label="Professional links"><a class="button primary" href="https://www.linkedin.com/in/juancarlos-barron/">Contact me on LinkedIn</a><a class="button secondary" href="https://github.com/JuanCarlosBarronLopez">Code on GitHub</a></nav>
   </div></footer>
 </body>
 </html>

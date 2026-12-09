@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from datetime import date
 from html import escape
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
@@ -31,7 +32,7 @@ OWNERS = {
 }
 EVIDENCE = {
     "project": ("En proyecto público", "In public project"),
-    "practice": ("Práctica y prototipos", "Hands-on practice"),
+    "practice": ("Experiencia aplicada", "Hands-on experience"),
     "course": ("Formación acreditada", "Coursework or credential"),
     "assisted": ("Desarrollo asistido", "AI-assisted development"),
     "foundation": ("Fundamentos", "Foundations"),
@@ -156,8 +157,8 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <main id="contenido">{body}
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>{label('Contacto profesional', 'Professional contact', lang)}</h2><p>{label('Desarrollo de software, backend, integraciones e IA aplicada.', 'Software development, backend, integrations and applied AI.', lang)}</p></div>
-    <nav aria-label="{label('Enlaces profesionales', 'Professional links', lang)}">{href(PERSON['contact']['linkedin'], 'LinkedIn', 'button primary')}{href(PERSON['contact']['github'], 'GitHub', 'button secondary')}</nav>
+    <div><h2>{label('Contacto profesional', 'Professional contact', lang)}</h2><p>{label('Conversemos sobre el trabajo de tu equipo en backend, integración de IA o mantenimiento de software.', 'Let’s talk about your team’s work in backend development, AI integration, or software maintenance.', lang)}</p></div>
+    <nav aria-label="{label('Enlaces profesionales', 'Professional links', lang)}">{href(PERSON['contact']['linkedin'], label('Escríbeme en LinkedIn', 'Contact me on LinkedIn', lang), 'button primary')}{href(PERSON['contact']['github'], label('Código en GitHub', 'Code on GitHub', lang), 'button secondary')}</nav>
   </div></footer>
 </body>
 </html>
@@ -181,15 +182,27 @@ def case_links(keys, lang):
     return ''.join(href(local_case(BY_ID[key]), project_name(BY_ID[key], lang)) for key in keys)
 
 
+def credential_proof(credential, prefix):
+    proof = credential['proof']
+    return proof if proof.startswith('https://') else prefix + proof
+
+
+def credential_date(value, lang):
+    issued = date.fromisoformat(value)
+    months = ('ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic')
+    return issued.strftime('%d %b %Y').lstrip('0') if lang else f'{issued.day} {months[issued.month - 1]} {issued.year}'
+
+
 def credential_markup(credential, lang):
     kind = text(CREDENTIAL_TYPES[credential['kind']], lang)
     issuer = escape(credential['issuer'])
     date = credential['date']
-    year = f'<time datetime="{date}">{date[:4]}</time>'
+    issued = f'<time datetime="{date}">{credential_date(date, lang)}</time>'
+    proof = href(credential_proof(credential, '../' * lang), label('Ver credencial', 'View credential', lang))
     source = href(credential['source'], label('Temario', 'Syllabus', lang)) if credential['source'] else ''
     return (f'<li id="cred-{credential["id"]}"><h3>{escape(credential["title"])}</h3>'
-            f'<p class="credential-meta">{kind} · {issuer + " · " if issuer else ""}{year}</p>'
-            f'<p>{text(credential["skills"], lang)}</p>{source}</li>')
+            f'<p class="credential-meta">{kind} · {issuer + " · " if issuer else ""}{issued}</p>'
+            f'<p>{text(credential["skills"], lang)}</p><div class="credential-links">{proof}{source}</div></li>')
 
 
 def competency_explorer(lang):
@@ -389,8 +402,9 @@ def readme(lang):
     specialties = "\n".join(f'- **{pick(item["title"], lang)}.** {pick(item["body"], lang)} '
                             f'{md_link(project_name(BY_ID[item["case"]], lang), case_notes(BY_ID[item["case"]]))}' for item in PERSON["capabilities"])
     def credential_line(item):
-        meta = ' · '.join(value for value in [item['issuer'], pick(CREDENTIAL_TYPES[item['kind']], lang), item['date'][:4]] if value)
-        return f'- **{item["title"]}.** {meta}.'
+        meta = ' · '.join(value for value in [item['issuer'], pick(CREDENTIAL_TYPES[item['kind']], lang), credential_date(item['date'], lang)] if value)
+        proof = md_link(label('Ver credencial', 'View credential', lang), credential_proof(item, 'docs/'))
+        return f'- **{item["title"]}.** {meta}. {proof}'
 
     training = '\n'.join(credential_line(item) for item in PERSON['credentials'] if item['featured'])
     supplementary_training = '\n'.join(credential_line(item) for item in PERSON['credentials'] if not item['featured'])
@@ -456,11 +470,11 @@ def markdown_cases(lang):
 
 def spanish_credentials():
     featured = [item for item in PERSON['credentials'] if item['featured']]
-    header = ['| Formación | Entidad | Tipo y año |', '| :--- | :--- | :--- |']
+    header = ['| Credencial | Entidad | Tipo y fecha |', '| :--- | :--- | :--- |']
     for item in featured:
         kind = pick(CREDENTIAL_TYPES[item['kind']], 0)
-        title = md_link(item['title'], item['source']) if item['source'] else item['title']
-        header.append(f'| {title} | {item["issuer"]} | {kind} · {item["date"][:4]} |')
+        title = md_link(item['title'], credential_proof(item, 'docs/'))
+        header.append(f'| {title} | {item["issuer"]} | {kind} · {credential_date(item["date"], 0)} |')
     return '\n'.join(header)
 
 
@@ -492,7 +506,8 @@ def main():
     options = parser.parse_args()
     spanish_readme = (ROOT / 'README.md').read_text(encoding='utf-8')
     spanish_readme = with_region(spanish_readme, 'CREDENCIALES', spanish_credentials())
-    additional = '\n'.join(f'- {item["title"]} · {item["date"][:4]}.' for item in PERSON['credentials'] if not item['featured'])
+    additional = '\n'.join(f'- {md_link(item["title"], credential_proof(item, "docs/"))} · {item["issuer"]} · {credential_date(item["date"], 0)}.'
+                           for item in PERSON['credentials'] if not item['featured'])
     spanish_readme = with_region(spanish_readme, 'FORMACIÓN COMPLEMENTARIA', additional)
     spanish_home = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
     spanish_home = with_region(spanish_home, 'EXPLORADOR', competency_explorer(0))

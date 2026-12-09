@@ -13,8 +13,8 @@
     "I build applications, APIs and automations, integrate AI models, and work in existing codebases to fix defects, ship features and leave changes others can verify."
   ],
   "profile": [
-    "Soy desarrollador de software y fundador de OMNARA S.A.S. Participo desde los requisitos y las decisiones de arquitectura hasta la implementación, las pruebas, el despliegue y el mantenimiento. Puedo empezar un producto o incorporarme a una aplicación en marcha y trabajar con las convenciones del equipo.",
-    "I’m a software developer and founder of OMNARA S.A.S. I work from requirements and architecture through implementation, testing, deployment and maintenance. I can start a product or join an existing application and work within a team’s conventions."
+    "Soy desarrollador de software y fundador de OMNARA S.A.S. Construyo y mantengo aplicaciones web, APIs e integraciones de IA. Me incorporo a bases de código existentes para entender el comportamiento actual, resolver fallos y entregar cambios que otras personas puedan verificar.",
+    "I am a software developer and founder of OMNARA S.A.S. I build and maintain web applications, APIs, and AI integrations. I work in existing codebases to understand behavior, resolve defects, and deliver changes others can verify."
   ],
   "contact": {
     "github": "https://github.com/JuanCarlosBarronLopez",
@@ -71,8 +71,8 @@
         "Quality and delivery"
       ],
       "body": [
-        "Compruebo regresiones, preparo despliegues reproducibles y dejo documentado cómo construir y verificar un cambio.",
-        "I check for regressions, prepare reproducible deployments and document how to build and verify a change."
+        "Convierto fallos críticos en comprobaciones reproducibles y uso los resultados para decidir si un cambio está listo para entregarse.",
+        "I turn critical failures into reproducible checks and use the results to decide whether a change is ready to ship."
       ],
       "case": "data-forge"
     },
@@ -137,8 +137,8 @@
         "Founder and developer · OMNARA S.A.S."
       ],
       "body": [
-        "Convierto necesidades de producto en requisitos, diseños y entregas comprobables. Trabajo en arquitectura, implementación, seguridad y mantenimiento. En Tolari organicé las herramientas y sus recorridos, preparé el despliegue y sostengo su evolución. Data Forge y SchoolTrack muestran mi trabajo con acceso a datos e integración de sistemas.",
-        "I turn product needs into requirements, designs, and verifiable releases. My work covers architecture, implementation, security, and maintenance. For Tolari I organized tools and workflows, prepared deployment, and continue improving the product. Data Forge and SchoolTrack show my work on data access and system integration."
+        "En Tolari organicé el catálogo por tareas, preparé el despliegue bilingüe y verifiqué recorridos del navegador. En Data Forge y SchoolTrack trabajé en administración de datos, permisos y recuperación de integraciones. Mi responsabilidad abarca diseño, implementación y entrega.",
+        "For Tolari, I organized the catalog around user tasks, set up bilingual deployment, and verified browser workflows. On Data Forge and SchoolTrack, I worked on data administration, permissions, and recovery paths. My responsibilities span design, implementation, and delivery."
       ],
       "cases": [
         "tolari",
@@ -152,19 +152,19 @@
         "Professional placement at OMNARA · Four months"
       ],
       "body": [
-        "Desarrollé de forma individual automatizaciones con Python y n8n y un prototipo interno que asignaba tareas a un modelo general o a un especialista según el trabajo y el coste. Definí el flujo, integré componentes y revisé sus resultados.",
-        "I independently built Python and n8n automations and an internal prototype that routed tasks to a general or specialist model based on the work and cost. I defined the workflow, integrated components, and reviewed the results."
+        "Implementé automatizaciones con Python y n8n y un flujo interno que dirigía tareas a un modelo general o especializado. Definí las entradas y condiciones de derivación, e integré y verifiqué el comportamiento de cada etapa.",
+        "I implemented Python and n8n automations and an internal workflow that routed tasks to a general or specialist model. I defined inputs and routing criteria, integrated the components, and verified each stage."
       ],
       "cases": []
     },
     {
       "title": [
-        "Desarrollo independiente y laboratorios de IA",
-        "Independent development and AI labs"
+        "Aplicaciones independientes y laboratorios reproducibles",
+        "Independent applications and reproducible labs"
       ],
       "body": [
-        "Construí herramientas para comparar configuraciones de IA e investigué búsqueda heurística, clasificación, agrupamiento y aprendizaje por refuerzo. Registro las condiciones de cada experimento y dejo visibles los resultados y sus límites.",
-        "I built tools for comparing AI configurations and experimented with heuristic search, classification, clustering, and reinforcement learning. I record experimental conditions and make the results and limitations visible."
+        "Desarrollé Chat Lab para comparar configuraciones de modelos con entradas comunes. También implementé búsqueda heurística, clasificación, agrupamiento y aprendizaje por refuerzo en entregas reproducibles con condiciones y resultados documentados.",
+        "I built Chat Lab to compare model configurations using shared inputs. I also implemented heuristic search, classification, clustering, and reinforcement learning in reproducible projects with documented conditions and results."
       ],
       "cases": [
         "chat-lab",
@@ -241,7 +241,8 @@
         "Scrum foundations and iterative delivery."
       ],
       "source": "https://www.scrumstudy.com/classes/sfc-course-overview",
-      "featured": true
+      "featured": true,
+      "proof": "certificados/scrum.pdf"
     },
     {
       "id": "ibm",
@@ -254,7 +255,8 @@
         "User research, synthesis, and prototyping."
       ],
       "source": "https://www.ibm.com/training/enterprise-design-thinking/courses",
-      "featured": true
+      "featured": true,
+      "proof": "certificados/ibm.pdf"
     },
     {
       "id": "python1",
@@ -267,7 +269,8 @@
         "Types, control flow, collections, and functions."
       ],
       "source": "https://www.netacad.com/courses/python-essentials-1",
-      "featured": true
+      "featured": true,
+      "proof": "certificados/python1.pdf"
     },
     {
       "id": "python2",
@@ -280,7 +283,8 @@
         "Modules, exceptions, files, and object-oriented programming."
       ],
       "source": "https://www.netacad.com/courses/python-essentials-2",
-      "featured": true
+      "featured": true,
+      "proof": "certificados/python2.pdf"
     },
     {
       "id": "linux",
@@ -293,7 +297,8 @@
         "Command-line and operating-system foundations."
       ],
       "source": "https://www.netacad.com/courses/linux-essentials",
-      "featured": true
+      "featured": true,
+      "proof": "certificados/linux.pdf"
     },
     {
       "id": "postman",
@@ -306,11 +311,12 @@
         "API fundamentals and introductory HTTP request practice."
       ],
       "source": "https://www.postman.com/learn/",
-      "featured": true
+      "featured": true,
+      "proof": "https://verify.skilljar.com/c/mz4d55vp7iap"
     },
     {
       "id": "aws",
-      "title": "AWS Cloud Practitioner Essentials",
+      "title": "AWS Cloud Practitioner Essentials (Español LATAM)",
       "issuer": "AWS Training and Certification",
       "date": "2026-11-30",
       "kind": "course",
@@ -319,7 +325,8 @@
         "Compute, networking, storage, shared responsibility, and pricing."
       ],
       "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/training/approved/pdfs/classroom-training/aws-cloud-practitioner-essentials.pdf",
-      "featured": true
+      "featured": true,
+      "proof": "certificados/aws.pdf"
     },
     {
       "id": "design",
@@ -332,12 +339,13 @@
         "Problem framing, prototyping, and testing solutions."
       ],
       "source": "https://www.coursera.org/learn/innovation-through-design/",
-      "featured": true
+      "featured": true,
+      "proof": "https://coursera.org/verify/OXGZVHDUO1OF"
     },
     {
       "id": "python-short",
       "title": "Python",
-      "issuer": "",
+      "issuer": "Santander Open Academy",
       "date": "2025-06-22",
       "kind": "course",
       "skills": [
@@ -345,12 +353,13 @@
         "Introductory programming practice."
       ],
       "source": "",
-      "featured": false
+      "featured": false,
+      "proof": "certificados/python-short.pdf"
     },
     {
       "id": "chatgpt",
       "title": "Fundamentos de ChatGPT",
-      "issuer": "",
+      "issuer": "Santander Open Academy",
       "date": "2025-06-22",
       "kind": "course",
       "skills": [
@@ -358,25 +367,27 @@
         "Introductory interaction with AI assistants."
       ],
       "source": "",
-      "featured": false
+      "featured": false,
+      "proof": "certificados/chatgpt.pdf"
     },
     {
       "id": "prompt",
       "title": "Prompting responsable: maximiza la IA en tu negocio",
-      "issuer": "",
+      "issuer": "Santander Open Academy",
       "date": "2025-06-22",
       "kind": "course",
       "skills": [
-        "Formulación de instrucciones y uso responsable.",
-        "Writing instructions and using AI responsibly."
+        "Diseño de instrucciones y uso responsable de IA. Contenido de Microsoft y Founderz.",
+        "Prompt design and responsible AI. Content by Microsoft and Founderz."
       ],
       "source": "",
-      "featured": false
+      "featured": false,
+      "proof": "certificados/prompt.pdf"
     },
     {
       "id": "copilot",
       "title": "Copilot: domina la IA en Microsoft 365",
-      "issuer": "",
+      "issuer": "Santander Open Academy",
       "date": "2025-06-22",
       "kind": "course",
       "skills": [
@@ -384,20 +395,22 @@
         "Using Copilot in productivity workflows."
       ],
       "source": "",
-      "featured": false
+      "featured": false,
+      "proof": "certificados/copilot.pdf"
     },
     {
       "id": "productivity",
       "title": "Google: Inteligencia Artificial y productividad",
-      "issuer": "",
+      "issuer": "Santander Open Academy",
       "date": "2025-06-22",
       "kind": "course",
       "skills": [
-        "Aplicaciones de IA a tareas de productividad.",
-        "AI applications for productivity tasks."
+        "Aplicación de IA a tareas cotidianas de productividad. Contenido de Google.",
+        "Applying AI to everyday work. Content by Google."
       ],
       "source": "",
-      "featured": false
+      "featured": false,
+      "proof": "certificados/productivity.pdf"
     }
   ]
 }
