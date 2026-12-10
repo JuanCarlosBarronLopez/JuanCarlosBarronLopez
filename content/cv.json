@@ -1,0 +1,71 @@
+{
+  "role": [
+    "Desarrollador de software · Ingeniería de IA aplicada",
+    "Software developer · Applied AI engineering"
+  ],
+  "summary": [
+    "Desarrollo aplicaciones web y APIs e integro modelos de inteligencia artificial en productos de software. He llevado proyectos propios del diseño al despliegue. Al mejorar una aplicación existente, reviso cómo funciona, pruebo el cambio y documento cómo comprobarlo.",
+    "I build web applications and APIs and integrate AI models into software products. I've taken my own projects from design to deployment. When I improve an existing application, I trace how it works, test my changes and document how to verify them."
+  ],
+  "software": {
+    "role": ["Desarrollador de Software Jr.", "Junior Software Developer"],
+    "summary": [
+      "Desarrollo y mantengo aplicaciones web y APIs con bases de datos. Para corregir un fallo, lo reproduzco, reviso el código en Git y compruebo la solución con pruebas. Uso Codex y OpenCode para explorar alternativas y preparar casos de prueba que después reviso antes de integrar el cambio.",
+      "I build and maintain web applications and APIs backed by databases. To fix a defect, I reproduce it, review the code in Git and verify the fix with tests. I use Codex and OpenCode to explore options and draft test cases, then review the changes before integrating them."
+    ],
+    "projects": ["schooltrack", "data-forge", "chat-lab"]
+  },
+  "education": [
+    "Ingeniería en Tecnologías de la Información e Innovación Digital",
+    "Information Technology and Digital Innovation Engineering"
+  ],
+  "education_focus": [
+    "En curso · Desarrollo de Software Multiplataforma",
+    "In progress · Multiplatform Software Development"
+  ],
+  "projects": [
+    {
+      "id": "chat-lab",
+      "focus": ["Integración de IA", "AI integration"],
+      "body": [
+        "Implementé adaptadores para conectar proveedores y modelos locales con Ollama. La aplicación envía el mismo mensaje a dos configuraciones y permite revisar las respuestas lado a lado.",
+        "Built adapters for hosted providers and local models through Ollama. The app can send the same prompt to two configurations and display their responses side by side."
+      ]
+    },
+    {
+      "id": "schooltrack",
+      "focus": ["Tiempo real y recuperación", "Real-time systems and recovery"],
+      "body": [
+        "Integré rutas por calles y seguimiento por unidad asignada. Si se corta el canal en vivo, el mapa puede recuperar por HTTP la última ubicación guardada.",
+        "Integrated street routing and live tracking for each assigned vehicle. If the live connection drops, the map can retrieve the last saved location over HTTP."
+      ]
+    },
+    {
+      "id": "data-forge",
+      "focus": ["Backend y bases de datos", "Backend and databases"],
+      "body": [
+        "Diseñé formularios a partir del esquema de MySQL y separé la consola de solo lectura del flujo de edición. Documenté las pruebas y los controles de acceso.",
+        "Designed forms from MySQL schemas and separated the read-only console from the editing flow. Documented the tests and access controls."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": ["Desarrollo y APIs", "Development and APIs"],
+      "values": "Python, TypeScript, JavaScript, PHP, Vue, React, Next.js, Node.js, Express."
+    },
+    {
+      "title": ["IA y automatización", "AI and automation"],
+      "values": ["APIs de modelos, Ollama, Python, n8n. Codex y OpenCode para explorar código y preparar pruebas.", "Model APIs, Ollama, Python, n8n. Codex and OpenCode to explore code and draft tests."]
+    },
+    {
+      "title": ["Datos y sistemas", "Data and systems"],
+      "values": ["SQL, MySQL, MongoDB, REST, Socket.IO, control de acceso y diseño de integraciones.", "SQL, MySQL, MongoDB, REST, Socket.IO, access control and integration design."]
+    },
+    {
+      "title": ["Pruebas y entrega", "Testing and delivery"],
+      "values": "Git, Docker Compose, GitHub Actions, Vitest, PHPUnit, Cloudflare Workers."
+    }
+  ],
+  "credentials": ["scrum", "ibm", "python2", "postman", "aws"]
+}

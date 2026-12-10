@@ -7,7 +7,8 @@
 | [Projects](#selected-projects) | [Evidence](#results-and-evidence) | [Capabilities](#engineering-capabilities) | [Education](#education-and-credentials) |
 | :--- | :--- | :--- | :--- |
 
-- **[Portfolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/)**
+- **[View my résumé online](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/cv/)**
+- [Portfolio](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/)
 - [Contact me on LinkedIn](https://www.linkedin.com/in/juancarlos-barron/)
 - [Español](README.md)
 

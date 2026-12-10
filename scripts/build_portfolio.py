@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/"
 REPOS = "https://github.com/JuanCarlosBarronLopez/"
 PERSON = json.loads((ROOT / "content/profile.json").read_text(encoding="utf-8"))
+CV = json.loads((ROOT / "content/cv.json").read_text(encoding="utf-8"))
+CV_ROUTE = "cv/"
 CONTENT = json.loads((ROOT / "content/projects.json").read_text(encoding="utf-8"))
 COMPETENCIES = json.loads((ROOT / "content/competencies.json").read_text(encoding="utf-8"))
 PROJECTS = CONTENT["projects"]
@@ -173,9 +175,14 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
     prefix = "../" * (depth + lang)
     home = "../" * depth + "index.html"
     switch = ("../" if lang else "en/") if not depth else ("../../cases/" if lang else "../en/cases/")
-    other = switch + (route.split("/")[-1] if route else "index.html")
-    nav = "".join(href(f"{home}#{key}", label(es, en, lang), "wide-nav" if key in ("enfoque", "experiencia") else "")
-                  for key, es, en in NAV)
+    is_cv = route == CV_ROUTE
+    other = (prefix + (CV_ROUTE if lang else "en/" + CV_ROUTE) if is_cv
+             else switch + (route.split("/")[-1] if route else "index.html"))
+    current = ' aria-current="page"' if is_cv else ""
+    nav = f'<a class="nav-cv" href="{"./" if is_cv else "../" * depth + CV_ROUTE}"{current}>CV</a>'
+    for key, es, en in NAV:
+        classes = {"stack": "nav-stack", "enfoque": "wide-nav", "experiencia": "wide-nav"}
+        nav += href(f"{home}#{key}", label(es, en, lang), classes.get(key, ""))
     language = label("en", "es", lang)
     lang_attr = label("es", "en", lang)
     primary = loc_url(route, lang)
@@ -185,6 +192,9 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
         f'  <link rel="stylesheet" href="{prefix}hero.css?v=3">\n'
         f'  <script src="{prefix}hero.js?v=4" type="module"></script>\n' if not route else ""
     )
+    if is_cv:
+        home_assets = (f'  <link rel="stylesheet" href="{prefix}cv.css?v=1">\n'
+                       f'  <script src="{prefix}cv.js?v=1" type="module"></script>\n')
     structured = json.dumps({
         "@context": "https://schema.org", "@type": "Person", "name": PERSON["name"],
         "jobTitle": label("Desarrollador de software", "Software Developer", lang),
@@ -202,7 +212,7 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <link rel="alternate" hreflang="es" href="{loc_url(route, 0)}">
   <link rel="alternate" hreflang="en" href="{loc_url(route, 1)}">
   <link rel="alternate" hreflang="x-default" href="{loc_url(route, 0)}">
-  <meta property="og:type" content="{'article' if route else 'website'}">
+  <meta property="og:type" content="{'article' if route and not is_cv else 'website'}">
   <meta property="og:title" content="{escape(title, quote=True)}">
   <meta property="og:description" content="{escape(description, quote=True)}">
   <meta property="og:url" content="{primary}">
@@ -212,6 +222,7 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <script type="application/ld+json">{structured}</script>
   <link rel="stylesheet" href="{prefix}evidence.css?v=4">
   <link rel="stylesheet" href="{prefix}skills.css?v=4">
+  <link rel="stylesheet" href="{prefix}navigation.css?v=1">
 {home_assets}  <script src="{prefix}evidence.js?v=2" defer></script>
   <script src="{prefix}skills.js?v=1" defer></script>
 </head>
@@ -605,6 +616,119 @@ def case_page(project, lang):
                     local_case(project), depth=1, social=project["image"])
 
 
+def cv_page(lang):
+    prefix = "../" * (lang + 1)
+    name = escape(PERSON["name"])
+    profile_title = label("Currículum", "Résumé", lang)
+    links = "".join(
+        href(PERSON["contact"][network], title)
+        for network, title in (("linkedin", "LinkedIn"), ("github", "GitHub"))
+    )
+    experiences = []
+    for experience in PERSON["experience"][:2]:
+        project_links = "".join(
+            href(local_case(BY_ID[key], "../"),
+                 label("Ver cómo publiqué Tolari", "See how I shipped Tolari", lang))
+            for key in experience["cases"]
+        )
+        experiences.append(f'''<article class="cv-experience">
+            <h3>{text(experience["title"], lang)}</h3>
+            <p>{text(experience["body"], lang)}</p>{project_links}
+          </article>''')
+
+    projects = []
+    for entry in CV["projects"]:
+        project = BY_ID[entry["id"]]
+        url = local_case(project, "../")
+        project_title = escape(project_name(project, lang))
+        link_id = f'cv-{project["id"]}'
+        width, height, _ = CAROUSEL_DETAILS[project["id"]]
+        software_rank = CV["software"]["projects"].index(project["id"])
+        projects.append(f'''<article class="cv-project" data-cv-rank="{software_rank}">
+            <div class="cv-project-copy">
+              <p class="cv-project-focus">{text(entry["focus"], lang)}</p>
+              <h3 id="{link_id}">{project_title}</h3>
+              <p>{text(entry["body"], lang)}</p>
+              <a class="cv-case-link" id="{link_id}-case" aria-labelledby="{link_id}-case {link_id}" href="{url}">{label("Ver caso técnico", "View case study", lang)}</a>
+            </div>
+            <a class="cv-project-image" href="{url}" tabindex="-1" aria-hidden="true">
+              <img src="{prefix}assets/{project["id"]}.webp" width="{width}" height="{height}" alt="" loading="lazy" decoding="async">
+            </a>
+          </article>''')
+
+    skills = "".join(f'<div><dt>{text(item["title"], lang)}</dt><dd>{text(item["values"], lang)}</dd></div>'
+                     for item in CV["skills"])
+    credentials = {item["id"]: item for item in PERSON["credentials"]}
+    training = []
+    for key in CV["credentials"]:
+        item = credentials[key]
+        issuer = escape(item["issuer"])
+        kind = text(CREDENTIAL_TYPES[item["kind"]], lang)
+        training.append(
+            f'<li>{href(credential_proof(item, prefix), item["title"])}<span>{issuer} · {kind}</span></li>'
+        )
+
+    body = f'''
+    <article class="shell cv-page" aria-labelledby="cv-name">
+      <header class="cv-masthead">
+        <div class="cv-introduction">
+          <p class="cv-document-label">{profile_title} <span aria-hidden="true">/</span> {label("Querétaro, México", "Querétaro, Mexico", lang)}</p>
+          <h1 id="cv-name">{name}</h1>
+          <p class="cv-role" data-cv-software-copy="{text(CV["software"]["role"], lang)}">{text(CV["role"], lang)}</p>
+          <p class="cv-summary" data-cv-software-copy="{text(CV["software"]["summary"], lang)}">{text(CV["summary"], lang)}</p>
+          <div class="cv-actions" role="group" aria-label="{label("Acciones del currículum", "Résumé actions", lang)}">
+            <button class="cv-print" type="button" data-print-cv hidden>{label("Imprimir o guardar PDF", "Print or save as PDF", lang)}</button>
+            {links}
+          </div>
+          <a class="cv-variant" href="?enfoque=software" data-cv-variant
+             data-cv-default="{label("Ver CV de IA aplicada", "View applied AI résumé", lang)}" hidden>{label("Ver CV para Desarrollo Jr.", "View Junior Developer résumé", lang)}</a>
+        </div>
+        <figure class="cv-portrait">
+          <img src="{prefix}assets/juan-carlos.webp" width="160" height="160" alt="{name}" fetchpriority="high">
+        </figure>
+      </header>
+      <div class="cv-layout">
+        <div class="cv-primary">
+          <section class="cv-section" aria-labelledby="cv-experience">
+            <h2 id="cv-experience">{label("Experiencia", "Experience", lang)}</h2>
+            {"".join(experiences)}
+          </section>
+          <section class="cv-section" aria-labelledby="cv-projects">
+            <h2 id="cv-projects">{label("Proyectos seleccionados", "Selected projects", lang)}</h2>
+            <div class="cv-projects">
+              {"".join(projects)}
+            </div>
+            {href("../index.html#proyectos", label("Ver todos los proyectos", "View all projects", lang), "cv-more")}
+          </section>
+        </div>
+        <aside class="cv-sidebar" aria-label="{label("Competencias, formación e idiomas", "Skills, education and languages", lang)}">
+          <section class="cv-section" aria-labelledby="cv-skills">
+            <h2 id="cv-skills">{label("Competencias", "Skills", lang)}</h2>
+            <dl class="cv-skills">{skills}</dl>
+          </section>
+          <section class="cv-section" aria-labelledby="cv-education">
+            <h2 id="cv-education">{label("Formación", "Education", lang)}</h2>
+            <h3>{text(CV["education"], lang)}</h3>
+            <p>Universidad Tecnológica de San Juan del Río</p>
+            <p class="cv-education-focus">{text(CV["education_focus"], lang)}</p>
+          </section>
+          <section class="cv-section" aria-labelledby="cv-credentials">
+            <h2 id="cv-credentials">{label("Credenciales", "Credentials", lang)}</h2>
+            <ul class="cv-credentials">{"".join(training)}</ul>
+            {href("../index.html#" + ("formacion" if lang else "certificaciones"),
+                  label("Ver todas las credenciales", "View all credentials", lang), "cv-more")}
+          </section>
+          <section class="cv-section" aria-labelledby="cv-languages">
+            <h2 id="cv-languages">{label("Idiomas", "Languages", lang)}</h2>
+            <p>{label("Español nativo e inglés B1.", "Native Spanish and B1 English.", lang)}</p>
+          </section>
+        </aside>
+      </div>
+    </article>'''
+    return document(body, lang, f'{PERSON["name"]} · {profile_title}', pick(CV["summary"], lang),
+                    CV_ROUTE, depth=1, social="assets/juan-carlos.webp")
+
+
 def md_link(name, url):
     return f'[{name}]({url})'
 
@@ -696,7 +820,8 @@ def readme(lang):
         NOTE,
         f'# {PERSON["name"]}\n\n**{pick(PERSON["role"], lang)}**\n\n'
         f'| {contents} |\n| :--- | :--- | :--- | :--- |\n\n'
-        f'- **{site}**\n- {contact}\n- {language}',
+        f'- **{md_link(label("Ver mi CV en la web", "View my résumé online", lang), loc_url(CV_ROUTE, lang))}**\n'
+        f'- {site}\n- {contact}\n- {language}',
         f'{title("Perfil profesional", "Professional profile")}\n\n{pick(PERSON["profile"], lang)}',
         f'## {project_heading}\n\n{cards}',
         f'### {label("Software y producto", "Software and product", lang)}\n\n{pick(sections["software"], lang)}',
@@ -813,6 +938,8 @@ def main():
         files[["portfolio/evidencia.md", "portfolio/evidence.en.md"][lang]] = markdown_cases(lang)
         files[["portfolio/STACK_PROFESIONAL_ES.md", "portfolio/STACK_PROFESIONAL_EN.md"][lang]] = professional_stack(lang)
         urls.append(loc_url("", lang))
+        files[site_dir + CV_ROUTE + "index.html"] = cv_page(lang)
+        urls.append(loc_url(CV_ROUTE, lang))
         for project in PROJECTS:
             path = local_case(project)
             files[site_dir + path] = case_page(project, lang)

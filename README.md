@@ -13,6 +13,8 @@
 
 [![Abrir portafolio](https://img.shields.io/badge/Portafolio-interactivo-59407E?style=flat-square)](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Carlos%20Barr%C3%B3n-2268A4?style=flat-square)](https://www.linkedin.com/in/juancarlos-barron/)
 
+**[Ver mi CV en la web →](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/cv/)**
+
 <table>
 <tr>
 <td width="50%"><strong><a href="#repositorios">Proyectos</a></strong><br>Aplicaciones, casos técnicos y cuadernos</td>
