@@ -6,9 +6,9 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="docs/assets/escritura-estatica-oscuro.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/escritura-estatica.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/escritura-estatica-claro.png">
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/especialidades-oscuro.gif">
-  <img src="docs/assets/especialidades.gif" width="560" height="48" alt="Desarrollo y mantengo aplicaciones web y APIs. Integro modelos de IA en aplicaciones. Cuido los permisos y pruebo los cambios.">
+  <img src="docs/assets/especialidades-claro.gif" width="560" height="48" alt="Desarrollo y mantengo aplicaciones web y APIs. Integro modelos de IA en aplicaciones. Cuido los permisos y pruebo los cambios.">
 </picture>
 
 [![Abrir portafolio](https://img.shields.io/badge/Portafolio-interactivo-59407E?style=flat-square)](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Carlos%20Barr%C3%B3n-2268A4?style=flat-square)](https://www.linkedin.com/in/juancarlos-barron/)
