@@ -16,7 +16,7 @@
   gap: clamp(1.3rem, 5vw, 4.4rem);
   padding: clamp(1.2rem, 4vw, 3rem);
   border-radius: 14px;
-  background: linear-gradient(123deg, #142034 5%, #252943 54%, #17454b 100%);
+  background: linear-gradient(123deg, #142034 5%, #163743 54%, #17454b 100%);
   color: #f5f9fe;
 }
 
@@ -104,7 +104,7 @@
   background: linear-gradient(135deg, #ffffff 35%, #eef2f6 100%);
   color: var(--stack-ink);
 }
-.stack-track--data { --track-tone: #514079; }
+.stack-track--data { --track-tone: #255373; }
 .stack-track--quality { --track-tone: #754020; }
 .stack-track h3 { color: var(--track-tone); font-size: clamp(1.25rem, 2.1vw, 1.65rem); }
 .stack-track p { margin-top: .45rem; }

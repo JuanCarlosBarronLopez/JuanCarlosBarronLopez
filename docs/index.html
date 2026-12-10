@@ -8,17 +8,21 @@
   <link rel="canonical" href="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/">
   <link rel="alternate" hreflang="es" href="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/">
   <link rel="alternate" hreflang="en" href="https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/">
-  <link rel="stylesheet" href="profile.css?v=11">
-  <link rel="stylesheet" href="stack.css?v=2">
-  <link rel="stylesheet" href="skills.css?v=3">
-  <script src="profile.js?v=8" defer></script>
+  <link rel="stylesheet" href="profile.css?v=12">
+  <link rel="stylesheet" href="stack.css?v=3">
+  <link rel="stylesheet" href="skills.css?v=4">
+  <link rel="stylesheet" href="hero.css?v=1">
+  <script src="profile.js?v=9" defer></script>
+  <script src="hero.js?v=1" type="module"></script>
   <script src="skills.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Ir al contenido</a>
   <header class="site-header">
     <div class="shell topbar">
-      <a class="identity" href="#inicio" aria-label="Inicio, Juan Carlos Barrón López"><span aria-hidden="true">JB</span><strong>Juan Carlos Barrón López</strong></a>
+<!-- BEGIN IDENTIDAD -->
+<a class="identity" href="#inicio" aria-label="Inicio, Juan Carlos Barrón López"><img class="identity-photo" src="assets/juan-carlos.webp" width="40" height="40" alt=""><strong>Juan Carlos Barrón López</strong></a>
+<!-- END IDENTIDAD -->
       <nav aria-label="Secciones del portafolio">
         <a href="#competencias">Proyectos</a><a href="#stack">Stack</a><a href="#enfoque" class="wide-nav">Competencias</a><a href="#experiencia" class="wide-nav">Trayectoria</a>
       </nav>
@@ -27,23 +31,113 @@
     </div>
   </header>
   <main id="contenido">
+<!-- BEGIN PORTADA -->
     <section class="shell hero" id="inicio" aria-labelledby="nombre">
       <div class="hero-copy">
-        <p class="role">Desarrollador de software · Integración de IA</p>
-        <h1 id="nombre">Juan Carlos<br>Barrón López<span class="dot">.</span></h1>
-        <div class="rotation" data-phrases='["Desarrollo y mantengo aplicaciones web y APIs.","Integro modelos de IA en aplicaciones.","Cuido los permisos y pruebo los cambios."]'>
-          <p id="rotor" aria-hidden="true">Desarrollo y mantengo aplicaciones web y APIs.</p>
-          <button type="button" class="motion-toggle" id="motion" aria-label="Pausar rotación" title="Pausar rotación" hidden><span aria-hidden="true">Ⅱ</span></button>
-        </div>
-        <p class="intro">Desarrollo aplicaciones web, APIs y automatizaciones. Integro modelos de IA como parte de esas aplicaciones y me encargo de llevarlas del diseño al despliegue, con atención a la seguridad y al mantenimiento.</p>
-        <div class="hero-actions"><a class="primary" href="#competencias">Ver proyectos</a><a class="secondary" href="#metodo">Cómo trabajo</a></div>
+        <p class="hero-role">Desarrollador de software · Integración de IA</p>
+        <h1 id="nombre">Juan Carlos<br>Barrón López</h1>
+        <p class="hero-intro">Desarrollo aplicaciones web, APIs y automatizaciones. Integro modelos de IA como parte de esas aplicaciones y me encargo de llevarlas del diseño al despliegue, con atención a la seguridad y al mantenimiento.</p>
+        <div class="rotation" aria-hidden="true"><p id="rotor" data-phrases="[&quot;Desarrollo y mantengo aplicaciones web y APIs.&quot;, &quot;Integro modelos de IA en aplicaciones.&quot;, &quot;Cuido los permisos y pruebo los cambios.&quot;]">Desarrollo y mantengo aplicaciones web y APIs.</p></div>
+        <div class="hero-actions"><a class="hero-primary" href="#competencias">Ver proyectos</a><a class="hero-secondary" href="#sobre-mi">Sobre mí</a></div>
       </div>
-      <a class="hero-project" href="cases/schooltrack.html" aria-label="Ver el caso técnico de SchoolTrack">
-        <div class="feature-top"><span class="project-mark"><span aria-hidden="true"></span> Caso técnico</span><span>OMNARA S.A.S.</span></div>
-        <img src="assets/cards/schooltrack.webp" width="720" height="456" alt="Planificador de SchoolTrack con el recorrido vial de San Juan del Río y sus giros" fetchpriority="high">
-        <div class="feature-bottom"><div><strong>SchoolTrack</strong><span>Rutas sobre calles y seguimiento por unidad</span></div><span class="direction" aria-hidden="true">↗</span></div>
-      </a>
+      <section class="hero-carousel" aria-labelledby="carousel-title" aria-roledescription="carrusel" data-hero-carousel>
+        <div class="carousel-header">
+          <h2 id="carousel-title">Casos técnicos</h2>
+          <span class="carousel-count" data-carousel-count aria-hidden="true" hidden>1 / 8</span>
+        </div>
+        <div class="carousel-slides" id="project-slides">
+          <article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="1 de 8">
+          <a class="carousel-case" href="cases/schooltrack.html" aria-labelledby="slide-schooltrack-title slide-schooltrack-action">
+            <img class="carousel-image carousel-image--schooltrack" src="assets/schooltrack.webp" width="960" height="917" alt="Mapa de SchoolTrack con ruta calculada por calles y sus indicaciones" fetchpriority="high" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">OMNARA S.A.S.</p>
+              <h3 id="slide-schooltrack-title">SchoolTrack</h3>
+              <p>Rutas por calles y seguimiento por unidad</p>
+              <span class="carousel-link" id="slide-schooltrack-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="2 de 8" hidden>
+          <a class="carousel-case" href="cases/data-forge.html" aria-labelledby="slide-data-forge-title slide-data-forge-action">
+            <img class="carousel-image carousel-image--data-forge" src="assets/data-forge.webp" width="960" height="675" alt="Consola SQL y catálogo de tablas en Data Forge" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">OMNARA S.A.S.</p>
+              <h3 id="slide-data-forge-title">Data Forge</h3>
+              <p>Formularios por esquema y consultas MySQL</p>
+              <span class="carousel-link" id="slide-data-forge-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="3 de 8" hidden>
+          <a class="carousel-case" href="cases/chat-lab.html" aria-labelledby="slide-chat-lab-title slide-chat-lab-action">
+            <img class="carousel-image carousel-image--chat-lab" src="assets/chat-lab.webp" width="840" height="940" alt="Dos configuraciones responden al mismo mensaje en Chat Lab" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">Portafolio personal</p>
+              <h3 id="slide-chat-lab-title">Chat Lab</h3>
+              <p>Distintos modelos, un mismo mensaje</p>
+              <span class="carousel-link" id="slide-chat-lab-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="4 de 8" hidden>
+          <a class="carousel-case" href="cases/tolari.html" aria-labelledby="slide-tolari-title slide-tolari-action">
+            <img class="carousel-image carousel-image--tolari" src="assets/tolari.webp" width="960" height="627" alt="Portada de Tolari con accesos a herramientas y flujos en español" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">OMNARA S.A.S.</p>
+              <h3 id="slide-tolari-title">Tolari</h3>
+              <p>Herramientas que se conectan por tarea</p>
+              <span class="carousel-link" id="slide-tolari-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="5 de 8" hidden>
+          <a class="carousel-case" href="cases/hill-climbing.html" aria-labelledby="slide-hill-climbing-title slide-hill-climbing-action">
+            <img class="carousel-image carousel-image--hill-climbing" src="assets/hill-climbing.webp" width="960" height="683" alt="Simulador con un laberinto y el panel de decisiones de Hill Climbing" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">Laboratorio académico</p>
+              <h3 id="slide-hill-climbing-title">Hill Climbing</h3>
+              <p>Simulación y comparación de búsquedas</p>
+              <span class="carousel-link" id="slide-hill-climbing-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="6 de 8" hidden>
+          <a class="carousel-case" href="cases/digitos.html" aria-labelledby="slide-digitos-title slide-digitos-action">
+            <img class="carousel-image carousel-image--digitos" src="assets/digitos.webp" width="960" height="451" alt="Gráfica de errores de tres clasificadores de dígitos" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">Laboratorio académico</p>
+              <h3 id="slide-digitos-title">Reconocimiento de dígitos</h3>
+              <p>Errores y aciertos de tres clasificadores</p>
+              <span class="carousel-link" id="slide-digitos-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="7 de 8" hidden>
+          <a class="carousel-case" href="cases/robot.html" aria-labelledby="slide-robot-title slide-robot-action">
+            <img class="carousel-image carousel-image--robot" src="assets/robot.webp" width="960" height="518" alt="Dos mapas de almacén con rutas de 8 y 14 movimientos" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">Laboratorio académico</p>
+              <h3 id="slide-robot-title">Robot de almacén</h3>
+              <p>Rutas aprendidas en dos mapas de prueba</p>
+              <span class="carousel-link" id="slide-robot-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article><article class="carousel-slide" data-project-slide role="group" aria-roledescription="diapositiva" aria-label="8 de 8" hidden>
+          <a class="carousel-case" href="cases/segmentacion.html" aria-labelledby="slide-segmentacion-title slide-segmentacion-action">
+            <img class="carousel-image carousel-image--segmentacion" src="assets/segmentacion.webp" width="960" height="532" alt="Dispersión de ingreso y gasto con cinco centroides" loading="lazy" decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">Laboratorio académico</p>
+              <h3 id="slide-segmentacion-title">Segmentación de clientes</h3>
+              <p>Agrupación de clientes por ingreso y gasto</p>
+              <span class="carousel-link" id="slide-segmentacion-action">Ver caso técnico<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        </div>
+        <div class="carousel-controls" data-carousel-controls hidden>
+          <button type="button" class="carousel-button" data-carousel-motion data-pause="Pausar rotación" data-play="Iniciar rotación" aria-label="Pausar rotación" title="Pausar rotación" aria-controls="project-slides"><span aria-hidden="true">Ⅱ</span></button>
+          <button type="button" class="carousel-button" data-carousel-step="-1" aria-label="Proyecto anterior" aria-controls="project-slides"><span aria-hidden="true">←</span></button>
+          <select class="carousel-select" data-carousel-select aria-label="Elegir proyecto" aria-controls="project-slides"><option value="0">SchoolTrack</option><option value="1">Data Forge</option><option value="2">Chat Lab</option><option value="3">Tolari</option><option value="4">Hill Climbing</option><option value="5">Reconocimiento de dígitos</option><option value="6">Robot de almacén</option><option value="7">Segmentación de clientes</option></select>
+          <button type="button" class="carousel-button" data-carousel-step="1" aria-label="Siguiente proyecto" aria-controls="project-slides"><span aria-hidden="true">→</span></button>
+        </div>
+        <p class="carousel-status" role="status" data-carousel-status></p>
+      </section>
     </section>
+<!-- END PORTADA -->
 
     <section class="portfolio" id="competencias" aria-labelledby="work-title">
       <div class="shell section-alias" id="proyectos">
@@ -131,6 +225,22 @@
         </div>
       </div>
     </section>
+
+<!-- BEGIN SOBRE MI -->
+    <section class="about-band" id="sobre-mi" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <h2 id="about-title">Sobre mí</h2>
+        <div class="about-copy">
+          <p>Soy desarrollador de software especializado en integrar inteligencia artificial. Construyo aplicaciones web, APIs y automatizaciones, desde las primeras decisiones de diseño hasta el despliegue. Cuando mejoro una aplicación que ya está en uso, parto del problema que hay que resolver y reviso qué funciones dependen de la parte que voy a cambiar.</p>
+<p>Al incorporar un modelo, diseño la integración para que encaje con la arquitectura de la aplicación y respete sus reglas de acceso a los datos. Documento cómo se conecta y cómo comprobar su comportamiento. Si más adelante cambia el proveedor o se amplía la función, quien mantenga el código puede ver dónde intervenir y qué volver a probar.</p>
+          <div class="about-links">
+            <a href="#metodo">Cómo trabajo</a>
+            <a href="#experiencia">Mi trayectoria</a>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- END SOBRE MI -->
 
     <div class="focus-band">
     <section class="shell technical" id="enfoque" aria-labelledby="focus-title">

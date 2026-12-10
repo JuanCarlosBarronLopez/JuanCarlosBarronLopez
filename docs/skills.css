@@ -50,8 +50,8 @@
   --credential-surface: #eff1f9;
 }
 .credential-list li[data-kind="certification"], .credentials li[data-kind="certification"] {
-  --credential-tone: #604473;
-  --credential-surface: #f3eff6;
+  --credential-tone: #775126;
+  --credential-surface: #f5efe5;
 }
 .credential-list .credential-kind, .credentials .credential-kind {
   color: var(--credential-tone);

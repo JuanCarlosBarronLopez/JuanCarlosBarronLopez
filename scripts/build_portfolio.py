@@ -23,6 +23,16 @@ NAV = [
     ("experiencia", "Trayectoria", "Experience"), ("contacto", "Contacto", "Contact"),
 ]
 HIGHLIGHT_IDS = ("schooltrack", "data-forge", "chat-lab", "tolari")
+CAROUSEL_DETAILS = {
+    "schooltrack": (960, 917, ("Rutas por calles y seguimiento por unidad", "Street routing and live vehicle tracking")),
+    "data-forge": (960, 675, ("Formularios por esquema y consultas MySQL", "Schema-driven forms and MySQL queries")),
+    "chat-lab": (840, 940, ("Distintos modelos, un mismo mensaje", "Different models, the same prompt")),
+    "tolari": (960, 627, ("Herramientas que se conectan por tarea", "Browser tools organized around tasks")),
+    "hill-climbing": (960, 683, ("Simulación y comparación de búsquedas", "Search simulation and benchmarks")),
+    "digitos": (960, 451, ("Errores y aciertos de tres clasificadores", "Where three classifiers get digits right and wrong")),
+    "robot": (960, 518, ("Rutas aprendidas en dos mapas de prueba", "Learned paths in two test maps")),
+    "segmentacion": (960, 532, ("Agrupación de clientes por ingreso y gasto", "Grouping customers by income and spending")),
+}
 FILTERS = {
     "all": ("Todos", "All"), "ai": ("IA aplicada", "Applied AI"),
     "software": ("Producto", "Product"), "systems": ("Sistemas", "Systems"),
@@ -151,6 +161,14 @@ def project_links(project, lang):
     return links
 
 
+def identity_link(home, prefix, lang):
+    name = escape(PERSON["name"])
+    title = label("Inicio", "Home", lang)
+    return (f'<a class="identity" href="{home}" aria-label="{title}, {name}">'
+            f'<img class="identity-photo" src="{prefix}assets/juan-carlos.webp" width="40" height="40" alt="">'
+            f'<strong>{name}</strong></a>')
+
+
 def document(body, lang, title, description, route="", depth=0, social="assets/cards/chat-lab.webp"):
     prefix = "../" * (depth + lang)
     home = "../" * depth + "index.html"
@@ -162,7 +180,11 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
     lang_attr = label("es", "en", lang)
     primary = loc_url(route, lang)
     social_url = BASE + social
-    stack_style = f'  <link rel="stylesheet" href="{prefix}stack.css?v=2">\n' if not route else ""
+    home_assets = (
+        f'  <link rel="stylesheet" href="{prefix}stack.css?v=3">\n'
+        f'  <link rel="stylesheet" href="{prefix}hero.css?v=1">\n'
+        f'  <script src="{prefix}hero.js?v=1" type="module"></script>\n' if not route else ""
+    )
     structured = json.dumps({
         "@context": "https://schema.org", "@type": "Person", "name": PERSON["name"],
         "jobTitle": label("Desarrollador de software", "Software Developer", lang),
@@ -188,16 +210,16 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <meta property="og:locale" content="{label('es_MX', 'en_US', lang)}">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{structured}</script>
-  <link rel="stylesheet" href="{prefix}evidence.css?v=3">
-  <link rel="stylesheet" href="{prefix}skills.css?v=3">
-{stack_style}  <script src="{prefix}evidence.js?v=2" defer></script>
+  <link rel="stylesheet" href="{prefix}evidence.css?v=4">
+  <link rel="stylesheet" href="{prefix}skills.css?v=4">
+{home_assets}  <script src="{prefix}evidence.js?v=2" defer></script>
   <script src="{prefix}skills.js?v=1" defer></script>
 </head>
 <body>
 {NOTE}
   <a class="skip" href="#contenido">{label('Ir al contenido', 'Skip to content', lang)}</a>
   <header class="site-header"><div class="shell topbar">
-    <a class="identity" href="{home}" aria-label="{label('Inicio', 'Home', lang)}, {PERSON['name']}"><span aria-hidden="true">JB</span><strong>{PERSON['name']}</strong></a>
+    {identity_link(home, prefix, lang)}
     <nav aria-label="{label('Navegación principal', 'Main navigation', lang)}">{nav}</nav>
     <a class="language" hreflang="{language}" lang="{language}" href="{other}">{label('English', 'Español', lang)}</a>
   </div></header>
@@ -397,9 +419,87 @@ def stack_showcase(lang):
       <div class="stack-tracks">{cards}</div>'''
 
 
+def hero_section(lang):
+    prefix = "../" * lang
+    projects = [BY_ID[key] for key in HIGHLIGHT_IDS] + [p for p in PROJECTS if p["id"] not in HIGHLIGHT_IDS]
+    carousel_title = label("Casos técnicos", "Case studies", lang)
+    connector = label("de", "of", lang)
+    slides, options = [], []
+    for index, project in enumerate(projects):
+        key = project["id"]
+        width, height, caption = CAROUSEL_DETAILS[key]
+        name = escape(project_name(project, lang))
+        state = "" if index == 0 else " hidden"
+        loading = 'fetchpriority="high"' if index == 0 else 'loading="lazy"'
+        owner = text(OWNERS.get(project["owner"], project["owner"]), lang)
+        reason = label("Ver caso técnico", "Read case study", lang)
+        slides.append(f'''<article class="carousel-slide" data-project-slide role="group" aria-roledescription="{label("diapositiva", "slide", lang)}" aria-label="{index + 1} {connector} {len(projects)}"{state}>
+          <a class="carousel-case" href="{local_case(project)}" aria-labelledby="slide-{key}-title slide-{key}-action">
+            <img class="carousel-image carousel-image--{key}" src="{prefix}assets/{key}.webp" width="{width}" height="{height}" alt="{text(project["alt"], lang)}" {loading} decoding="async">
+            <div class="carousel-caption">
+              <p class="carousel-owner">{owner}</p>
+              <h3 id="slide-{key}-title">{name}</h3>
+              <p>{text(caption, lang)}</p>
+              <span class="carousel-link" id="slide-{key}-action">{reason}<span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>''')
+        options.append(f'<option value="{index}">{name}</option>')
+    phrases = (
+        ("Desarrollo y mantengo aplicaciones web y APIs.", "I build and maintain web apps and APIs."),
+        ("Integro modelos de IA en aplicaciones.", "I integrate AI models into applications."),
+        ("Cuido los permisos y pruebo los cambios.", "I check permissions and test changes."),
+    )
+    data = escape(json.dumps([pick(pair, lang) for pair in phrases], ensure_ascii=False), quote=True)
+    pause = label("Pausar rotación", "Pause rotation", lang)
+    play = label("Iniciar rotación", "Start rotation", lang)
+    return f'''
+    <section class="shell hero" id="inicio" aria-labelledby="nombre">
+      <div class="hero-copy">
+        <p class="hero-role">{text(PERSON["role"], lang)}</p>
+        <h1 id="nombre">Juan Carlos<br>Barrón López</h1>
+        <p class="hero-intro">{text(PERSON["intro"], lang)}</p>
+        <div class="rotation" aria-hidden="true"><p id="rotor" data-phrases="{data}">{text(phrases[0], lang)}</p></div>
+        <div class="hero-actions"><a class="hero-primary" href="#competencias">{label("Ver proyectos", "View projects", lang)}</a><a class="hero-secondary" href="#sobre-mi">{label("Sobre mí", "About me", lang)}</a></div>
+      </div>
+      <section class="hero-carousel" aria-labelledby="carousel-title" aria-roledescription="{label("carrusel", "carousel", lang)}" data-hero-carousel>
+        <div class="carousel-header">
+          <h2 id="carousel-title">{carousel_title}</h2>
+          <span class="carousel-count" data-carousel-count aria-hidden="true" hidden>1 / {len(projects)}</span>
+        </div>
+        <div class="carousel-slides" id="project-slides">
+          {"".join(slides)}
+        </div>
+        <div class="carousel-controls" data-carousel-controls hidden>
+          <button type="button" class="carousel-button" data-carousel-motion data-pause="{pause}" data-play="{play}" aria-label="{pause}" title="{pause}" aria-controls="project-slides"><span aria-hidden="true">Ⅱ</span></button>
+          <button type="button" class="carousel-button" data-carousel-step="-1" aria-label="{label("Proyecto anterior", "Previous project", lang)}" aria-controls="project-slides"><span aria-hidden="true">←</span></button>
+          <select class="carousel-select" data-carousel-select aria-label="{label("Elegir proyecto", "Choose a project", lang)}" aria-controls="project-slides">{"".join(options)}</select>
+          <button type="button" class="carousel-button" data-carousel-step="1" aria-label="{label("Siguiente proyecto", "Next project", lang)}" aria-controls="project-slides"><span aria-hidden="true">→</span></button>
+        </div>
+        <p class="carousel-status" role="status" data-carousel-status></p>
+      </section>
+    </section>'''
+
+
+def about_section(lang):
+    paragraphs = "\n".join(f"<p>{escape(value)}</p>" for value in pick(PERSON["profile"], lang).split("\n\n"))
+    return f'''
+    <section class="about-band" id="sobre-mi" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <h2 id="about-title">{label("Sobre mí", "About me", lang)}</h2>
+        <div class="about-copy">
+          {paragraphs}
+          <div class="about-links">
+            {href("#metodo", label("Cómo trabajo", "How I work", lang))}
+            {href("#experiencia", label("Mi trayectoria", "My experience", lang))}
+          </div>
+        </div>
+      </div>
+    </section>'''
+
+
 def home_page(lang):
     prefix = "../" * lang
-    first = BY_ID["schooltrack"]
     metrics = "".join(
         f'<article class="metric"><p>{escape(project_name(BY_ID[m["project"]], lang))}</p>'
         f'<strong>{escape(m["value"])}</strong><h3>{text(m["unit"], lang)}</h3>'
@@ -420,16 +520,7 @@ def home_page(lang):
     filters = "".join(f'<button type="button" data-filter="{key}" aria-pressed="{str(key == "all").lower()}">{text(name, lang)}</button>' for key, name in FILTERS.items())
     supplemental = "".join(home_card(project, prefix, lang)
                            for project in PROJECTS if project["id"] not in HIGHLIGHT_IDS)
-    body = f'''
-  <section class="shell hero" aria-labelledby="nombre" id="inicio">
-    <div class="hero-copy"><p class="hero-role">{text(PERSON['role'], lang)}</p><h1 id="nombre">Juan Carlos<br>Barrón López</h1>
-      <p class="intro">{text(PERSON['intro'], lang)}</p>
-      <div class="actions">{href('#proyectos', label('Ver proyectos', 'View projects', lang), 'button primary')}{href('#metodo', label('Cómo trabajo', 'How I work', lang), 'button secondary')}</div>
-    </div>
-    <figure class="hero-case"><a href="{local_case(first)}">{image(first, prefix, lang, priority=True)}</a>
-      <figcaption><div><strong>SchoolTrack</strong><p>{label('Rutas y seguimiento en tiempo real', 'Routing and live vehicle tracking', lang)}</p></div>{href(local_case(first), label('Caso técnico', 'Case study', lang))}</figcaption>
-    </figure>
-  </section>
+    body = f'''{hero_section(lang)}
   <section class="projects-band" id="proyectos"><div id="competencias" class="shell section-space">
     <header class="section-heading"><h2>{label('Proyectos destacados', 'Selected projects', lang)}</h2><p>{label('Abre los casos para revisar el código y las pruebas, o prueba Tolari desde el navegador.', 'Open the case studies to see the code and tests, or try Tolari in your browser.', lang)}</p></header>
     <div class="filters" id="project-filters" role="group" aria-label="{label('Filtrar proyectos', 'Filter projects', lang)}" hidden>{filters}</div>
@@ -439,6 +530,7 @@ def home_page(lang):
       <div class="project-grid">{supplemental}</div>
     </details>
   </div></section>
+{about_section(lang)}
   <section class="evidence-band" id="resultados"><div class="shell section-space">
     <header class="section-heading"><h2>{label('Resultados y evidencia', 'Results and evidence', lang)}</h2><p>{label('Cada resultado enlaza al conjunto, la versión o la prueba que permite comprobarlo.', 'Each result links to the dataset, revision or run that supports it.', lang)}</p></header>
     <div class="metric-grid">{metrics}</div>
@@ -705,6 +797,9 @@ def main():
     spanish_readme = with_region(spanish_readme, 'STACK COMPLETO', stack_inventory(0, markdown=True))
     spanish_readme = with_region(spanish_readme, 'ENFOQUE TECNICO', capability_table(0))
     spanish_home = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
+    spanish_home = with_region(spanish_home, 'IDENTIDAD', identity_link('#inicio', '', 0))
+    spanish_home = with_region(spanish_home, 'PORTADA', hero_section(0))
+    spanish_home = with_region(spanish_home, 'SOBRE MI', about_section(0))
     spanish_home = with_region(spanish_home, 'STACK DESTACADO', stack_showcase(0))
     spanish_home = with_region(spanish_home, 'STACK COMPLETO', stack_inventory(0))
     spanish_home = with_region(spanish_home, 'EXPLORADOR', competency_explorer(0))
