@@ -182,8 +182,8 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
     social_url = BASE + social
     home_assets = (
         f'  <link rel="stylesheet" href="{prefix}stack.css?v=3">\n'
-        f'  <link rel="stylesheet" href="{prefix}hero.css?v=1">\n'
-        f'  <script src="{prefix}hero.js?v=2" type="module"></script>\n' if not route else ""
+        f'  <link rel="stylesheet" href="{prefix}hero.css?v=2">\n'
+        f'  <script src="{prefix}hero.js?v=3" type="module"></script>\n' if not route else ""
     )
     structured = json.dumps({
         "@context": "https://schema.org", "@type": "Person", "name": PERSON["name"],

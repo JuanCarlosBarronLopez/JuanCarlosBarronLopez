@@ -8,7 +8,7 @@ const status = carousel.querySelector('[data-carousel-status]');
 const phrase = document.querySelector('#rotor');
 const phrases = JSON.parse(phrase.dataset.phrases);
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
-const interval = 2500;
+const interval = 3000;
 let index = 0;
 let playing = !motionPreference.matches;
 let hovered = false;
@@ -32,6 +32,7 @@ function writePhrase(animate) {
 }
 
 function showSlide(next, manual = false) {
+  carousel.dataset.direction = next < index ? 'previous' : 'next';
   slides[index].hidden = true;
   index = (next + slides.length) % slides.length;
   slides[index].hidden = false;
