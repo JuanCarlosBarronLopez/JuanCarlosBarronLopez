@@ -5,6 +5,7 @@ import json
 from datetime import date
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,6 +53,50 @@ CAPABILITY_GROUPS = ("software", "ai", "architecture", "security", "infrastructu
 RELATED_CREDENTIALS = {
     "software": ("python1", "python2"), "architecture": ("postman",),
     "infrastructure": ("linux", "aws"), "product": ("scrum", "ibm", "design"),
+}
+STACK_ICONS = {
+    "software": (("python,ts,js,cs,cpp,dart,php", "Python, TypeScript, JavaScript, C#, C++, Dart, PHP"),
+                 ("html,css,react,nextjs,vue,pinia,nodejs,express,vite,tailwind,fastapi,django",
+                  "HTML, CSS, React, Next.js, Vue, Pinia, Node.js, Express, Vite, Tailwind CSS, FastAPI, Django")),
+    "architecture": (("postman", "Postman"),),
+    "security": (("git,jest,vitest", "Git, Jest, Vitest"),),
+    "data": (("mysql,mongodb,postgres,sqlite,redis", "MySQL, MongoDB, PostgreSQL, SQLite, Redis"),),
+    "algorithms": (("python,sklearn", "Python, scikit-learn"),),
+    "infrastructure": (("docker,linux,githubactions,cloudflare,aws,azure,gcp,kubernetes,firebase,supabase",
+                        "Docker, Linux, GitHub Actions, Cloudflare, AWS, Azure, Google Cloud, Kubernetes, Firebase, Supabase"),),
+}
+STACK_BADGES = {
+    "ai": (("OpenAI", "openai"), ("Gemini", "googlegemini"), ("Anthropic", "anthropic"),
+           ("OpenRouter", "openrouter"), ("Ollama", "ollama"), ("MCP", ""), ("n8n", "n8n"),
+           ("Codex", ""), ("OpenCode", "opencode"), ("GitHub Copilot", "githubcopilot"),
+           ("Cursor", "cursor"), ("Antigravity", "")),
+    "architecture": (("REST", ""), ("Socket.IO", "socketdotio"), ("WebSockets", ""), ("SSE", ""),
+                     ("Leaflet", "leaflet"), ("OpenStreetMap", "openstreetmap"), ("OSRM", ""), ("GeoJSON", "")),
+    "security": (("Playwright", "playwright"), ("PHPUnit", ""), ("PHPStan", ""), ("Supertest", ""),
+                 ("Testing Library", "testinglibrary"), ("pytest", "pytest"), ("JWT", "jsonwebtokens")),
+    "data": (("Neo4j", "neo4j"), ("Cypher", ""), ("Cytoscape.js", "cytoscape"), ("SQLAlchemy", "sqlalchemy"),
+             ("Alembic", ""), ("Mongoose", "mongoose"), ("Power BI", "powerbi")),
+    "algorithms": (("NumPy", "numpy"), ("pandas", "pandas"), ("Matplotlib", ""), ("Colab", "googlecolab"),
+                   ("A*", ""), ("K-Means", ""), ("Q-learning", "")),
+    "infrastructure": (("Oracle Cloud", "oracle"), ("Cloudflare Pages", "cloudflarepages"),
+                       ("R2", "cloudflare"), ("Workers", "cloudflareworkers"), ("Docker Compose", "docker")),
+    "product": (("n8n", "n8n"), ("FFmpeg", "ffmpeg"), ("Remotion", "remotion"),
+                ("Scrum", ""), ("Kanban", ""), ("Enterprise Design Thinking", "ibm")),
+}
+STACK_SCOPE = {
+    "software": ("C# y C++ en práctica de programación, Dart en práctica multiplataforma. FastAPI y Django en prototipos internos.",
+                 "C# and C++ programming practice, Dart for multiplatform work, and internal prototypes using FastAPI and Django."),
+    "ai": ("Proveedores y Ollama en Chat Lab. Asistentes, MCP y n8n en desarrollo y automatización.",
+           "Providers and Ollama in Chat Lab. Coding assistants, MCP and n8n in development and automation."),
+    "data": ("MySQL y MongoDB en repositorios públicos. PostgreSQL y las herramientas de grafos forman parte de proyectos internos.",
+             "MySQL and MongoDB in public repositories. PostgreSQL and graph tools in internal projects."),
+    "infrastructure": ("Cloudflare Workers en Tolari y GitHub Actions en los repositorios. Kubernetes como fundamento.",
+                       "Cloudflare Workers for Tolari and GitHub Actions in repositories. Kubernetes fundamentals."),
+}
+STACK_EXTRAS = {
+    "software": ("FastAPI", "Django"),
+    "ai": ("Anthropic",),
+    "architecture": ("Postman", "Mermaid", "UML"),
 }
 
 
@@ -118,7 +163,7 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
     lang_attr = label("es", "en", lang)
     primary = loc_url(route, lang)
     social_url = BASE + social
-    stack_style = f'  <link rel="stylesheet" href="{prefix}stack.css?v=1">\n' if not route else ""
+    stack_style = f'  <link rel="stylesheet" href="{prefix}stack.css?v=2">\n' if not route else ""
     structured = json.dumps({
         "@context": "https://schema.org", "@type": "Person", "name": PERSON["name"],
         "jobTitle": label("Desarrollador de software", "Software Developer", lang),
@@ -145,7 +190,7 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{structured}</script>
   <link rel="stylesheet" href="{prefix}evidence.css?v=3">
-  <link rel="stylesheet" href="{prefix}skills.css?v=2">
+  <link rel="stylesheet" href="{prefix}skills.css?v=3">
 {stack_style}  <script src="{prefix}evidence.js?v=2" defer></script>
   <script src="{prefix}skills.js?v=1" defer></script>
 </head>
@@ -181,6 +226,17 @@ def home_card(project, prefix, lang):
     </article>'''
 
 
+def project_action(url, key, lang):
+    variants = {
+        "case": (("caso", "Leer el caso técnico"), ("case", "Read the case study")),
+        "code": (("repositorio", "Ver repositorio"), ("code", "View repository")),
+        "try": (("tolari", "Probar Tolari"), ("try", "Try Tolari")),
+    }
+    asset, name = variants[key][lang]
+    return (f'<a href="{escape(url, quote=True)}"><img src="docs/assets/actions/{asset}.webp" '
+            f'height="32" alt="{escape(name, quote=True)}"></a>')
+
+
 def case_links(keys, lang):
     return ''.join(href(local_case(BY_ID[key]), project_name(BY_ID[key], lang)) for key in keys)
 
@@ -201,11 +257,58 @@ def credential_markup(credential, lang):
     issuer = escape(credential['issuer'])
     date = credential['date']
     issued = f'<time datetime="{date}">{credential_date(date, lang)}</time>'
-    proof = href(credential_proof(credential, '../' * lang), label('Ver credencial', 'View credential', lang))
+    proof = href(credential_proof(credential, '../' * lang), label('Ver credencial', 'View credential', lang), 'credential-proof')
     source = href(credential['source'], label('Temario', 'Syllabus', lang)) if credential['source'] else ''
-    return (f'<li id="cred-{credential["id"]}"><h3>{escape(credential["title"])}</h3>'
-            f'<p class="credential-meta">{kind} · {issuer + " · " if issuer else ""}{issued}</p>'
+    return (f'<li id="cred-{credential["id"]}" data-kind="{credential["kind"]}">'
+            f'<p class="credential-kind"><span aria-hidden="true">✓</span> {kind}</p><h3>{escape(credential["title"])}</h3>'
+            f'<p class="credential-meta">{issuer + " · " if issuer else ""}{issued}</p>'
             f'<p>{text(credential["skills"], lang)}</p><div class="credential-links">{proof}{source}</div></li>')
+
+
+def stack_tools(group):
+    supplemental = STACK_EXTRAS.get(group["id"], ())
+    tools = [*group["featured_tools"], *supplemental]
+    tools.extend(tool for item in group["items"] for tool in item["tech"])
+    return ", ".join(dict.fromkeys(tool for tool in tools if tool != "AWS Cloud Practitioner Essentials"))
+
+
+def stack_icons(group_id):
+    icons = []
+    for identifiers, names in STACK_ICONS.get(group_id, ()):
+        count = len(identifiers.split(","))
+        columns = min(count, 7)
+        rows = (count + columns - 1) // columns
+        url = f"https://skillicons.dev/icons?i={identifiers}&theme=dark&perline={columns}"
+        icons.append(f'<img src="{escape(url, quote=True)}" width="{columns * 36}" height="{rows * 36}" alt="{escape(names, quote=True)}" loading="lazy">')
+    for name, slug in STACK_BADGES.get(group_id, ()):
+        encoded = quote(name.replace("-", "--"), safe="")
+        logo = f"&logo={slug}&logoColor=white" if slug else ""
+        url = f"https://img.shields.io/badge/{encoded}-28475d?style=flat-square{logo}"
+        icons.append(f'<img src="{escape(url, quote=True)}" height="23" alt="{escape(name, quote=True)}" loading="lazy">')
+    return " ".join(icons)
+
+
+def stack_inventory(lang, markdown=False):
+    if markdown:
+        header = label("Área", "Area", lang)
+        tools_label = label("Íconos y tecnologías", "Icons and technologies", lang)
+        rows = []
+        for group in COMPETENCIES:
+            note = STACK_SCOPE.get(group["id"])
+            scope = f"<br><sub>{text(note, lang)}</sub>" if note else ""
+            rows.append(f'<tr><th align="left">{text(group["title"], lang)}</th>'
+                        f'<td>{stack_icons(group["id"])}<br>{escape(stack_tools(group))}{scope}</td></tr>')
+        return f'<table>\n<tr><th>{header}</th><th>{tools_label}</th></tr>\n' + "\n".join(rows) + "\n</table>"
+    cards = []
+    for group in COMPETENCIES:
+        note = STACK_SCOPE.get(group["id"])
+        scope = f'<p class="stack-scope">{text(note, lang)}</p>' if note else ""
+        cards.append(f'<article><h4>{text(group["title"], lang)}</h4>'
+                     f'<div class="stack-icons">{stack_icons(group["id"])}</div>'
+                     f'<p>{escape(stack_tools(group))}</p>{scope}</article>')
+    heading = label("Tecnologías por área", "Technologies by area", lang)
+    return (f'<section class="stack-inventory" aria-labelledby="stack-inventory-title">'
+            f'<h3 id="stack-inventory-title">{heading}</h3><div class="stack-inventory-grid">{"".join(cards)}</div></section>')
 
 
 def competency_explorer(lang):
@@ -360,6 +463,7 @@ def home_page(lang):
         {href('#explorador', label('Buscar una tecnología', 'Look up a technology', lang))}</div>
     </header>
 {stack_showcase(lang)}
+{stack_inventory(lang)}
     <details class="stack-catalog" id="explorador">
       <summary>{label('Buscar en el catálogo completo', 'Search the full skills catalog', lang)}</summary>
       <div>{competency_explorer(lang)}</div>
@@ -449,30 +553,25 @@ def readme(lang):
     rows = []
     for project in featured:
         name = project_name(project, lang)
-        case = href(case_notes(project), label("Leer el caso técnico", "Read the case study", lang))
-        url, link_name = project_links(project, lang)[0]
-        front = href(url, link_name)
-        primary, secondary = (front, case) if project["id"] == "tolari" else (case, front)
+        case = project_action(case_notes(project), "case", lang)
+        url = project_links(project, lang)[0][0]
+        launched = project["id"] == "tolari"
+        front = project_action(url, "try" if launched else "code", lang)
+        primary, secondary = (front, case) if launched else (case, front)
         visual = f'<img src="docs/{project["image"]}" width="100%" alt="{text(project["alt"], lang)}">'
         rows.append(f'<td width="50%" valign="top"><a href="{case_notes(project)}">{visual}</a>'
                     f'<h3>{escape(name)}</h3><p><strong>{text(OWNERS.get(project["owner"], project["owner"]), lang)}</strong> · {text(project["status"], lang)}</p>'
                     f'<p>{text(project.get("card_summary", project["intro"]), lang)}</p>'
-                    f'<p><strong>{primary}</strong><br><sub>{secondary}</sub></p></td>')
+                    f'<p>{primary} {secondary}</p></td>')
     cards = "<table>\n<tr>\n" + "\n</tr>\n<tr>\n".join("\n".join(rows[i:i + 2]) for i in range(0, len(rows), 2)) + "\n</tr>\n</table>"
     metrics = "\n".join(f'- **{project_name(BY_ID[m["project"]], lang)} · {m["value"]} {pick(m["unit"], lang)}.** '
                         f'{pick(m["method"], lang)} {md_link(label("Fuente", "Source", lang), pick(m["source"], lang))}' for m in CONTENT["metrics"])
     specialties = "\n".join(f'- **{pick(item["title"], lang)}.** {pick(item["body"], lang)} '
                             f'{md_link(project_name(BY_ID[item["case"]], lang), case_notes(BY_ID[item["case"]]))}' for item in PERSON["capabilities"])
-    def credential_line(item):
-        meta = ' · '.join(value for value in [item['issuer'], pick(CREDENTIAL_TYPES[item['kind']], lang), credential_date(item['date'], lang)] if value)
-        proof = md_link(label('Ver credencial', 'View credential', lang), credential_proof(item, 'docs/'))
-        return f'- **{item["title"]}.** {meta}. {proof}'
-
-    training = '\n'.join(credential_line(item) for item in PERSON['credentials'] if item['featured'])
-    supplementary_training = '\n'.join(credential_line(item) for item in PERSON['credentials'] if not item['featured'])
+    training = credential_cards(lang, featured=True)
+    supplementary_training = credential_cards(lang, featured=False)
     training += f'\n\n<details>\n\n<summary>{label("Formación complementaria", "Additional coursework", lang)}</summary>\n\n{supplementary_training}\n\n</details>'
-    stack = '\n'.join(f'- **{pick(group["title"], lang)}.** {pick(group["summary"], lang)} '
-                      f'{", ".join(group["featured_tools"])}.' for group in COMPETENCIES)
+    stack = stack_inventory(lang, markdown=True)
     catalog = md_link(label('Ver tecnologías y evidencias por área', 'Browse technologies and evidence by area', lang),
                       'portfolio/STACK_PROFESIONAL_EN.md' if lang else 'portfolio/STACK_PROFESIONAL_ES.md')
     explorer = md_link(label('Abrir explorador en GitHub Pages', 'Open the explorer on GitHub Pages', lang), loc_url('', lang) + '#stack')
@@ -531,14 +630,24 @@ def markdown_cases(lang):
     return "\n\n".join(lines) + "\n"
 
 
-def spanish_credentials():
-    featured = [item for item in PERSON['credentials'] if item['featured']]
-    header = ['| Credencial | Entidad | Tipo y fecha |', '| :--- | :--- | :--- |']
-    for item in featured:
-        kind = pick(CREDENTIAL_TYPES[item['kind']], 0)
-        title = md_link(item['title'], credential_proof(item, 'docs/'))
-        header.append(f'| {title} | {item["issuer"]} | {kind} · {credential_date(item["date"], 0)} |')
-    return '\n'.join(header)
+def credential_cards(lang, featured):
+    cards = []
+    for item in PERSON["credentials"]:
+        if item["featured"] != featured:
+            continue
+        kind = pick(CREDENTIAL_TYPES[item["kind"]], lang)
+        title = escape(item["title"], quote=True)
+        meta = escape(f'{kind} · {item["issuer"]} · {credential_date(item["date"], lang)}', quote=True)
+        proof = escape(credential_proof(item, "docs/"), quote=True)
+        image = f'docs/assets/credenciales/{item["id"]}.webp'
+        if (ROOT / image).is_file():
+            content = f'<img src="{image}" width="100%" alt="{title} · {meta}">'
+            caption = kind
+        else:
+            content, caption = title, meta
+        cards.append(f'<td width="50%" valign="top"><a href="{proof}">{content}</a><br><sub>{caption}</sub></td>')
+    rows = ["<tr>\n" + "\n".join(cards[i:i + 2]) + "\n</tr>" for i in range(0, len(cards), 2)]
+    return "<table>\n" + "\n".join(rows) + "\n</table>"
 
 
 def spanish_credential_panels():
@@ -568,12 +677,12 @@ def main():
     parser.add_argument("--check", action="store_true", help="Report stale output without writing files")
     options = parser.parse_args()
     spanish_readme = (ROOT / 'README.md').read_text(encoding='utf-8')
-    spanish_readme = with_region(spanish_readme, 'CREDENCIALES', spanish_credentials())
-    additional = '\n'.join(f'- {md_link(item["title"], credential_proof(item, "docs/"))} · {item["issuer"]} · {credential_date(item["date"], 0)}.'
-                           for item in PERSON['credentials'] if not item['featured'])
-    spanish_readme = with_region(spanish_readme, 'FORMACIÓN COMPLEMENTARIA', additional)
+    spanish_readme = with_region(spanish_readme, 'CREDENCIALES', credential_cards(0, featured=True))
+    spanish_readme = with_region(spanish_readme, 'FORMACIÓN COMPLEMENTARIA', credential_cards(0, featured=False))
+    spanish_readme = with_region(spanish_readme, 'STACK COMPLETO', stack_inventory(0, markdown=True))
     spanish_home = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
     spanish_home = with_region(spanish_home, 'STACK DESTACADO', stack_showcase(0))
+    spanish_home = with_region(spanish_home, 'STACK COMPLETO', stack_inventory(0))
     spanish_home = with_region(spanish_home, 'EXPLORADOR', competency_explorer(0))
     spanish_home = with_region(spanish_home, 'CREDENCIALES', spanish_credential_panels())
     files = {'README.md': spanish_readme, 'docs/index.html': spanish_home}

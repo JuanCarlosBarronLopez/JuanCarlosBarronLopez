@@ -48,7 +48,7 @@ En las tarjetas puedes abrir el código de las aplicaciones, leer qué decidí e
 <p><strong>OMNARA S.A.S.</strong> · Transporte escolar</p>
 <p>SchoolTrack permite planear rutas escolares por calles y consultar la ubicación de la unidad asignada. Integré el cálculo de recorridos y el seguimiento en vivo, con una consulta que recupera la última posición si se corta la conexión.</p>
 <p><sub>JavaScript · Vue · Express · MongoDB · Socket.IO</sub></p>
-<p><strong><a href="portfolio/evidencia.md#schooltrack">Leer el caso técnico</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Ver repositorio</a></sub></p>
+<p><a href="portfolio/evidencia.md#schooltrack"><img src="docs/assets/actions/caso.webp" height="32" alt="Leer el caso técnico"></a> <a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack"><img src="docs/assets/actions/repositorio.webp" height="32" alt="Ver repositorio"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="portfolio/evidencia.md#data-forge"><img src="docs/assets/cards/data-forge.webp" width="100%" alt="Consola SQL y catálogo de tablas de Data Forge"></a>
@@ -56,7 +56,7 @@ En las tarjetas puedes abrir el código de las aplicaciones, leer qué decidí e
 <p><strong>OMNARA S.A.S.</strong> · Administración de datos</p>
 <p>Data Forge permite administrar tablas MySQL con estructuras distintas desde una misma interfaz. Diseñé formularios que se generan a partir de cada esquema y separé las consultas de solo lectura del flujo de edición.</p>
 <p><sub>PHP · PDO · MySQL · PHPUnit · Docker Compose</sub></p>
-<p><strong><a href="portfolio/evidencia.md#data-forge">Leer el caso técnico</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Ver repositorio</a></sub></p>
+<p><a href="portfolio/evidencia.md#data-forge"><img src="docs/assets/actions/caso.webp" height="32" alt="Leer el caso técnico"></a> <a href="https://github.com/JuanCarlosBarronLopez/DataForge"><img src="docs/assets/actions/repositorio.webp" height="32" alt="Ver repositorio"></a></p>
 </td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@ En las tarjetas puedes abrir el código de las aplicaciones, leer qué decidí e
 <p><strong>Proyecto independiente</strong> · Integración de modelos</p>
 <p>Chat Lab permite comparar cómo responden dos configuraciones al mismo mensaje. Implementé los adaptadores para consultar catálogos y cambiar de proveedor desde la misma interfaz, con soporte para modelos locales mediante Ollama.</p>
 <p><sub>TypeScript · Next.js · APIs de modelos · Ollama · Vitest</sub></p>
-<p><strong><a href="portfolio/evidencia.md#chat-lab">Leer el caso técnico</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Ver repositorio</a></sub></p>
+<p><a href="portfolio/evidencia.md#chat-lab"><img src="docs/assets/actions/caso.webp" height="32" alt="Leer el caso técnico"></a> <a href="https://github.com/JuanCarlosBarronLopez/ChatBot"><img src="docs/assets/actions/repositorio.webp" height="32" alt="Ver repositorio"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://tolari.dev/es/"><img src="docs/assets/cards/tolari.webp" width="100%" alt="Portada en español de Tolari con su buscador y herramientas por tarea"></a>
@@ -74,7 +74,7 @@ En las tarjetas puedes abrir el código de las aplicaciones, leer qué decidí e
 <p><strong>OMNARA S.A.S.</strong> · Producto publicado</p>
 <p>Para enviar varias fotos en un solo PDF, Tolari guía la conversión, la unión y la compresión en el navegador. Diseñé el catálogo alrededor de tareas como esta y publiqué el sitio en español e inglés.</p>
 <p><sub>JavaScript · Web APIs · Cloudflare Workers</sub></p>
-<p><strong><a href="https://tolari.dev/es/">Probar Tolari</a></strong><br><sub><a href="portfolio/evidencia.md#tolari">Leer el caso técnico</a></sub></p>
+<p><a href="https://tolari.dev/es/"><img src="docs/assets/actions/tolari.webp" height="32" alt="Probar Tolari"></a> <a href="portfolio/evidencia.md#tolari"><img src="docs/assets/actions/caso.webp" height="32" alt="Leer el caso técnico"></a></p>
 </td>
 </tr>
 </table>
@@ -140,30 +140,21 @@ En SchoolTrack, cada familia debe recibir únicamente la ubicación de la unidad
 
 ## Stack
 
-La tabla reúne las tecnologías que puedes encontrar en el código público. Por ejemplo, uso JavaScript y TypeScript en aplicaciones web, PHP en Data Forge y Python para recorrer grafos y repetir experimentos. Debajo está mi práctica con otros lenguajes, automatización, grafos e infraestructura.
+Tecnologías, herramientas y métodos por área. El catálogo enlazado amplía el contexto de cada experiencia.
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,python,php,vue,react,nextjs,express&amp;theme=dark" width="376" height="44" alt="JavaScript, TypeScript, Python, PHP, Vue, React, Next.js y Express">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,githubactions,vitest&amp;theme=dark" width="282" height="44" alt="MySQL, MongoDB, Docker, Git, GitHub Actions y Vitest">
-</div>
-
-| Área | Tecnologías que puedes ver en código público |
-| :--- | :--- |
-| Aplicaciones web y APIs | JavaScript, TypeScript, PHP, React, Next.js, Vue, Node.js, Express y PDO |
-| Datos y tiempo real | MySQL, MongoDB, Redis opcional, Socket.IO, SSE, Leaflet, OSRM y GeoJSON |
-| Integración de modelos | APIs de OpenAI, Gemini, Anthropic y OpenRouter, con integración local mediante Ollama |
-| Algoritmos y análisis | Python, NumPy, pandas, scikit-learn, Matplotlib y Colab. Búsqueda local, A*, búsqueda en anchura, clasificación, agrupamiento y aprendizaje por refuerzo |
-| Pruebas y entrega | Git y Docker Compose. Los repositorios incluyen pruebas con Jest, Supertest, Vitest, Testing Library y PHPUnit, análisis con PHPStan y ejecuciones en GitHub Actions. Tolari está publicado en Cloudflare Workers. |
-
-<details>
-<summary><strong>Práctica adicional, proyectos internos y formación</strong></summary>
-
-- **Lenguajes y prototipos.** C# y C++ en práctica de programación. Familiaridad con Dart. FastAPI y Django en prototipos internos.
-- **Datos y grafos.** Modelado de relaciones y consultas con Neo4j y Cypher. Visualización con Cytoscape.js y práctica con PostgreSQL, SQLAlchemy, Alembic, SQLite y Power BI.
-- **Automatización y herramientas.** Python y n8n para flujos internos. Agentes, MCP, Postman y Playwright. Linux, DNS y TLS para preparar y revisar servicios.
-- **Infraestructura y métodos.** Práctica con Cloudflare Pages y R2, AWS, Oracle Cloud, Azure y Google Cloud. Fundamentos de Kubernetes, Supabase y Firebase. Formación en Scrum y experiencia organizando entregas con Kanban.
-
-</details>
+<!-- BEGIN STACK COMPLETO -->
+<table>
+<tr><th>Área</th><th>Íconos y tecnologías</th></tr>
+<tr><th align="left">Desarrollo y mantenimiento</th><td><img src="https://skillicons.dev/icons?i=python,ts,js,cs,cpp,dart,php&amp;theme=dark&amp;perline=7" width="252" height="36" alt="Python, TypeScript, JavaScript, C#, C++, Dart, PHP" loading="lazy"> <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,pinia,nodejs,express,vite,tailwind,fastapi,django&amp;theme=dark&amp;perline=7" width="252" height="72" alt="HTML, CSS, React, Next.js, Vue, Pinia, Node.js, Express, Vite, Tailwind CSS, FastAPI, Django" loading="lazy"><br>Python, TypeScript, C#, C++, React, Vue, FastAPI, Django, JavaScript, Next.js, Pinia, Vite, Node.js, Express, PHP, HTML, CSS, Tailwind CSS, Vue Router, Git, Vitest, Playwright, Dart<br><sub>C# y C++ en práctica de programación, Dart en práctica multiplataforma. FastAPI y Django en prototipos internos.</sub></td></tr>
+<tr><th align="left">Ingeniería de IA aplicada</th><td><img src="https://img.shields.io/badge/OpenAI-28475d?style=flat-square&amp;logo=openai&amp;logoColor=white" height="23" alt="OpenAI" loading="lazy"> <img src="https://img.shields.io/badge/Gemini-28475d?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" height="23" alt="Gemini" loading="lazy"> <img src="https://img.shields.io/badge/Anthropic-28475d?style=flat-square&amp;logo=anthropic&amp;logoColor=white" height="23" alt="Anthropic" loading="lazy"> <img src="https://img.shields.io/badge/OpenRouter-28475d?style=flat-square&amp;logo=openrouter&amp;logoColor=white" height="23" alt="OpenRouter" loading="lazy"> <img src="https://img.shields.io/badge/Ollama-28475d?style=flat-square&amp;logo=ollama&amp;logoColor=white" height="23" alt="Ollama" loading="lazy"> <img src="https://img.shields.io/badge/MCP-28475d?style=flat-square" height="23" alt="MCP" loading="lazy"> <img src="https://img.shields.io/badge/n8n-28475d?style=flat-square&amp;logo=n8n&amp;logoColor=white" height="23" alt="n8n" loading="lazy"> <img src="https://img.shields.io/badge/Codex-28475d?style=flat-square" height="23" alt="Codex" loading="lazy"> <img src="https://img.shields.io/badge/OpenCode-28475d?style=flat-square&amp;logo=opencode&amp;logoColor=white" height="23" alt="OpenCode" loading="lazy"> <img src="https://img.shields.io/badge/GitHub%20Copilot-28475d?style=flat-square&amp;logo=githubcopilot&amp;logoColor=white" height="23" alt="GitHub Copilot" loading="lazy"> <img src="https://img.shields.io/badge/Cursor-28475d?style=flat-square&amp;logo=cursor&amp;logoColor=white" height="23" alt="Cursor" loading="lazy"> <img src="https://img.shields.io/badge/Antigravity-28475d?style=flat-square" height="23" alt="Antigravity" loading="lazy"><br>Ollama, MCP, Codex, OpenCode, n8n, Anthropic, TypeScript, OpenRouter, Google Gemini, REST, OpenAI, HTTP, Next.js, Skills, Python, LLM APIs, GitHub Copilot, Cursor, Antigravity, Git, Vitest<br><sub>Proveedores y Ollama en Chat Lab. Asistentes, MCP y n8n en desarrollo y automatización.</sub></td></tr>
+<tr><th align="left">Arquitectura e integración</th><td><img src="https://skillicons.dev/icons?i=postman&amp;theme=dark&amp;perline=1" width="36" height="36" alt="Postman" loading="lazy"> <img src="https://img.shields.io/badge/REST-28475d?style=flat-square" height="23" alt="REST" loading="lazy"> <img src="https://img.shields.io/badge/Socket.IO-28475d?style=flat-square&amp;logo=socketdotio&amp;logoColor=white" height="23" alt="Socket.IO" loading="lazy"> <img src="https://img.shields.io/badge/WebSockets-28475d?style=flat-square" height="23" alt="WebSockets" loading="lazy"> <img src="https://img.shields.io/badge/SSE-28475d?style=flat-square" height="23" alt="SSE" loading="lazy"> <img src="https://img.shields.io/badge/Leaflet-28475d?style=flat-square&amp;logo=leaflet&amp;logoColor=white" height="23" alt="Leaflet" loading="lazy"> <img src="https://img.shields.io/badge/OpenStreetMap-28475d?style=flat-square&amp;logo=openstreetmap&amp;logoColor=white" height="23" alt="OpenStreetMap" loading="lazy"> <img src="https://img.shields.io/badge/OSRM-28475d?style=flat-square" height="23" alt="OSRM" loading="lazy"> <img src="https://img.shields.io/badge/GeoJSON-28475d?style=flat-square" height="23" alt="GeoJSON" loading="lazy"><br>REST, Socket.IO, SSE, OSRM, Postman, Mermaid, UML, TypeScript, Node.js, PHP, PDO, Express, WebSockets, GeoJSON, OpenStreetMap, Leaflet, HTTP, JSON, Joi, Supertest, Git, Markdown, Historias de usuario, Webhooks, n8n</td></tr>
+<tr><th align="left">Seguridad, calidad y verificación</th><td><img src="https://skillicons.dev/icons?i=git,jest,vitest&amp;theme=dark&amp;perline=3" width="108" height="36" alt="Git, Jest, Vitest" loading="lazy"> <img src="https://img.shields.io/badge/Playwright-28475d?style=flat-square&amp;logo=playwright&amp;logoColor=white" height="23" alt="Playwright" loading="lazy"> <img src="https://img.shields.io/badge/PHPUnit-28475d?style=flat-square" height="23" alt="PHPUnit" loading="lazy"> <img src="https://img.shields.io/badge/PHPStan-28475d?style=flat-square" height="23" alt="PHPStan" loading="lazy"> <img src="https://img.shields.io/badge/Supertest-28475d?style=flat-square" height="23" alt="Supertest" loading="lazy"> <img src="https://img.shields.io/badge/Testing%20Library-28475d?style=flat-square&amp;logo=testinglibrary&amp;logoColor=white" height="23" alt="Testing Library" loading="lazy"> <img src="https://img.shields.io/badge/pytest-28475d?style=flat-square&amp;logo=pytest&amp;logoColor=white" height="23" alt="pytest" loading="lazy"> <img src="https://img.shields.io/badge/JWT-28475d?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" height="23" alt="JWT" loading="lazy"><br>CSRF, JWT, PHPUnit, Vitest, Playwright, Express, Socket.IO, MongoDB, PHP, Mongoose, PDO, MySQL, Argon2id, bcrypt, Redis, HTTP, Jest, pytest, PHPStan, Supertest, Testing Library, MCP, Git</td></tr>
+<tr><th align="left">Datos, métricas y grafos</th><td><img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,redis&amp;theme=dark&amp;perline=5" width="180" height="36" alt="MySQL, MongoDB, PostgreSQL, SQLite, Redis" loading="lazy"> <img src="https://img.shields.io/badge/Neo4j-28475d?style=flat-square&amp;logo=neo4j&amp;logoColor=white" height="23" alt="Neo4j" loading="lazy"> <img src="https://img.shields.io/badge/Cypher-28475d?style=flat-square" height="23" alt="Cypher" loading="lazy"> <img src="https://img.shields.io/badge/Cytoscape.js-28475d?style=flat-square&amp;logo=cytoscape&amp;logoColor=white" height="23" alt="Cytoscape.js" loading="lazy"> <img src="https://img.shields.io/badge/SQLAlchemy-28475d?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" height="23" alt="SQLAlchemy" loading="lazy"> <img src="https://img.shields.io/badge/Alembic-28475d?style=flat-square" height="23" alt="Alembic" loading="lazy"> <img src="https://img.shields.io/badge/Mongoose-28475d?style=flat-square&amp;logo=mongoose&amp;logoColor=white" height="23" alt="Mongoose" loading="lazy"> <img src="https://img.shields.io/badge/Power%20BI-28475d?style=flat-square&amp;logo=powerbi&amp;logoColor=white" height="23" alt="Power BI" loading="lazy"><br>MySQL, MongoDB, Neo4j, Cypher, Power BI, PDO, SQL, Mongoose, Cytoscape.js, Django, FastAPI, PostgreSQL, SQLite, SQLAlchemy, Alembic, pandas, NumPy, scikit-learn, Matplotlib, Colab<br><sub>MySQL y MongoDB en repositorios públicos. PostgreSQL y las herramientas de grafos forman parte de proyectos internos.</sub></td></tr>
+<tr><th align="left">Algoritmos y aprendizaje automático</th><td><img src="https://skillicons.dev/icons?i=python,sklearn&amp;theme=dark&amp;perline=2" width="72" height="36" alt="Python, scikit-learn" loading="lazy"> <img src="https://img.shields.io/badge/NumPy-28475d?style=flat-square&amp;logo=numpy&amp;logoColor=white" height="23" alt="NumPy" loading="lazy"> <img src="https://img.shields.io/badge/pandas-28475d?style=flat-square&amp;logo=pandas&amp;logoColor=white" height="23" alt="pandas" loading="lazy"> <img src="https://img.shields.io/badge/Matplotlib-28475d?style=flat-square" height="23" alt="Matplotlib" loading="lazy"> <img src="https://img.shields.io/badge/Colab-28475d?style=flat-square&amp;logo=googlecolab&amp;logoColor=white" height="23" alt="Colab" loading="lazy"> <img src="https://img.shields.io/badge/A%2A-28475d?style=flat-square" height="23" alt="A*" loading="lazy"> <img src="https://img.shields.io/badge/K--Means-28475d?style=flat-square" height="23" alt="K-Means" loading="lazy"> <img src="https://img.shields.io/badge/Q--learning-28475d?style=flat-square" height="23" alt="Q-learning" loading="lazy"><br>A*, BFS, scikit-learn, Q-learning, Python, Hill Climbing, Manhattan, heapq, Diccionarios, SVM, MLP, pandas, K-Means, NumPy</td></tr>
+<tr><th align="left">Infraestructura, cloud y entrega</th><td><img src="https://skillicons.dev/icons?i=docker,linux,githubactions,cloudflare,aws,azure,gcp,kubernetes,firebase,supabase&amp;theme=dark&amp;perline=7" width="252" height="72" alt="Docker, Linux, GitHub Actions, Cloudflare, AWS, Azure, Google Cloud, Kubernetes, Firebase, Supabase" loading="lazy"> <img src="https://img.shields.io/badge/Oracle%20Cloud-28475d?style=flat-square&amp;logo=oracle&amp;logoColor=white" height="23" alt="Oracle Cloud" loading="lazy"> <img src="https://img.shields.io/badge/Cloudflare%20Pages-28475d?style=flat-square&amp;logo=cloudflarepages&amp;logoColor=white" height="23" alt="Cloudflare Pages" loading="lazy"> <img src="https://img.shields.io/badge/R2-28475d?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" height="23" alt="R2" loading="lazy"> <img src="https://img.shields.io/badge/Workers-28475d?style=flat-square&amp;logo=cloudflareworkers&amp;logoColor=white" height="23" alt="Workers" loading="lazy"> <img src="https://img.shields.io/badge/Docker%20Compose-28475d?style=flat-square&amp;logo=docker&amp;logoColor=white" height="23" alt="Docker Compose" loading="lazy"><br>Docker Compose, GitHub Actions, Linux, Cloudflare Workers, Docker, Git, HTTPS, Cloudflare Pages, Cloudflare DNS, Cloudflare R2, TLS, Oracle Cloud Infrastructure, AWS, Microsoft Azure, Google Cloud, SSH, DNS, Kubernetes, Firebase, Supabase<br><sub>Cloudflare Workers en Tolari y GitHub Actions en los repositorios. Kubernetes como fundamento.</sub></td></tr>
+<tr><th align="left">Automatización, producto y colaboración</th><td><img src="https://img.shields.io/badge/n8n-28475d?style=flat-square&amp;logo=n8n&amp;logoColor=white" height="23" alt="n8n" loading="lazy"> <img src="https://img.shields.io/badge/FFmpeg-28475d?style=flat-square&amp;logo=ffmpeg&amp;logoColor=white" height="23" alt="FFmpeg" loading="lazy"> <img src="https://img.shields.io/badge/Remotion-28475d?style=flat-square&amp;logo=remotion&amp;logoColor=white" height="23" alt="Remotion" loading="lazy"> <img src="https://img.shields.io/badge/Scrum-28475d?style=flat-square" height="23" alt="Scrum" loading="lazy"> <img src="https://img.shields.io/badge/Kanban-28475d?style=flat-square" height="23" alt="Kanban" loading="lazy"> <img src="https://img.shields.io/badge/Enterprise%20Design%20Thinking-28475d?style=flat-square&amp;logo=ibm&amp;logoColor=white" height="23" alt="Enterprise Design Thinking" loading="lazy"><br>n8n, Web APIs, Scrum, Enterprise Design Thinking, Python, APIs, HTML, JavaScript, SEO técnico, FFmpeg, Remotion, TTS, Git, Kanban, Markdown</td></tr>
+</table>
+<!-- END STACK COMPLETO -->
 
 | Para consultar | Para buscar |
 | :--- | :--- |
@@ -195,22 +186,32 @@ Uso Codex y OpenCode para explorar alternativas o preparar pruebas. Antes de inc
 
 Estudio **Ingeniería en Tecnologías de la Información e Innovación Digital** en la Universidad Tecnológica de San Juan del Río, en el área de Desarrollo de Software Multiplataforma. [Oferta educativa de la UTSJR](https://www.utsjr.edu.mx/ofertaEducativa.php)
 
-**Idiomas** · Español nativo e inglés intermedio (B1, autoevaluado).
+**Idiomas** · Español nativo e inglés B1.
 
 <details open>
 <summary><strong>Credenciales y cursos principales</strong></summary>
 
+Selecciona una tarjeta para abrir su constancia.
+
 <!-- BEGIN CREDENCIALES -->
-| Credencial | Entidad | Tipo y fecha |
-| :--- | :--- | :--- |
-| [Scrum Fundamentals Certified (SFC)](docs/certificados/scrum.pdf) | SCRUMstudy | Certificación · 3 nov 2026 |
-| [Enterprise Design Thinking Practitioner](docs/certificados/ibm.pdf) | IBM SkillsBuild | Insignia · 16 feb 2026 |
-| [Fundamentos de Python 1](docs/certificados/python1.pdf) | Cisco Networking Academy | Curso · 26 may 2025 |
-| [Python Essentials 2](docs/certificados/python2.pdf) | Cisco Networking Academy | Curso · 3 jul 2025 |
-| [Fundamentos de Linux](docs/certificados/linux.pdf) | Cisco Networking Academy | Curso · 14 abr 2025 |
-| [API Beginner Learning Path](https://verify.skilljar.com/c/mz4d55vp7iap) | Postman Academy | Curso · 16 feb 2026 |
-| [AWS Cloud Practitioner Essentials (Español LATAM)](docs/certificados/aws.pdf) | AWS Training and Certification | Curso · 30 nov 2026 |
-| [Innovation Through Design: Think, Make, Break, Repeat](https://coursera.org/verify/OXGZVHDUO1OF) | The University of Sydney / Coursera | Curso · 2 jun 2025 |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/scrum.pdf"><img src="docs/assets/credenciales/scrum.webp" width="100%" alt="Scrum Fundamentals Certified (SFC) · Certificación · SCRUMstudy · 3 nov 2026"></a><br><sub>Certificación</sub></td>
+<td width="50%" valign="top"><a href="docs/certificados/ibm.pdf"><img src="docs/assets/credenciales/ibm.webp" width="100%" alt="Enterprise Design Thinking Practitioner · Insignia · IBM SkillsBuild · 16 feb 2026"></a><br><sub>Insignia</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/python1.pdf"><img src="docs/assets/credenciales/python1.webp" width="100%" alt="Fundamentos de Python 1 · Curso · Cisco Networking Academy · 26 may 2025"></a><br><sub>Curso</sub></td>
+<td width="50%" valign="top"><a href="docs/certificados/python2.pdf"><img src="docs/assets/credenciales/python2.webp" width="100%" alt="Python Essentials 2 · Curso · Cisco Networking Academy · 3 jul 2025"></a><br><sub>Curso</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/linux.pdf"><img src="docs/assets/credenciales/linux.webp" width="100%" alt="Fundamentos de Linux · Curso · Cisco Networking Academy · 14 abr 2025"></a><br><sub>Curso</sub></td>
+<td width="50%" valign="top"><a href="https://verify.skilljar.com/c/mz4d55vp7iap"><img src="docs/assets/credenciales/postman.webp" width="100%" alt="API Beginner Learning Path · Curso · Postman Academy · 16 feb 2026"></a><br><sub>Curso</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/aws.pdf"><img src="docs/assets/credenciales/aws.webp" width="100%" alt="AWS Cloud Practitioner Essentials (Español LATAM) · Curso · AWS Training and Certification · 30 nov 2026"></a><br><sub>Curso</sub></td>
+<td width="50%" valign="top"><a href="https://coursera.org/verify/OXGZVHDUO1OF"><img src="docs/assets/credenciales/design.webp" width="100%" alt="Innovation Through Design: Think, Make, Break, Repeat · Curso · The University of Sydney / Coursera · 2 jun 2025"></a><br><sub>Curso</sub></td>
+</tr>
+</table>
 <!-- END CREDENCIALES -->
 
 </details>
@@ -219,11 +220,19 @@ Estudio **Ingeniería en Tecnologías de la Información e Innovación Digital**
 <summary><strong>Formación complementaria en IA y productividad</strong></summary>
 
 <!-- BEGIN FORMACIÓN COMPLEMENTARIA -->
-- [Python](docs/certificados/python-short.pdf) · Santander Open Academy · 22 jun 2025.
-- [Fundamentos de ChatGPT](docs/certificados/chatgpt.pdf) · Santander Open Academy · 22 jun 2025.
-- [Prompting responsable: maximiza la IA en tu negocio](docs/certificados/prompt.pdf) · Santander Open Academy · 22 jun 2025.
-- [Copilot: domina la IA en Microsoft 365](docs/certificados/copilot.pdf) · Santander Open Academy · 22 jun 2025.
-- [Google: Inteligencia Artificial y productividad](docs/certificados/productivity.pdf) · Santander Open Academy · 22 jun 2025.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/python-short.pdf"><img src="docs/assets/credenciales/python-short.webp" width="100%" alt="Python · Curso · Santander Open Academy · 22 jun 2025"></a><br><sub>Curso</sub></td>
+<td width="50%" valign="top"><a href="docs/certificados/chatgpt.pdf"><img src="docs/assets/credenciales/chatgpt.webp" width="100%" alt="Fundamentos de ChatGPT · Curso · Santander Open Academy · 22 jun 2025"></a><br><sub>Curso</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/prompt.pdf"><img src="docs/assets/credenciales/prompt.webp" width="100%" alt="Prompting responsable: maximiza la IA en tu negocio · Curso · Santander Open Academy · 22 jun 2025"></a><br><sub>Curso</sub></td>
+<td width="50%" valign="top"><a href="docs/certificados/copilot.pdf"><img src="docs/assets/credenciales/copilot.webp" width="100%" alt="Copilot: domina la IA en Microsoft 365 · Curso · Santander Open Academy · 22 jun 2025"></a><br><sub>Curso</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/certificados/productivity.pdf"><img src="docs/assets/credenciales/productivity.webp" width="100%" alt="Google: Inteligencia Artificial y productividad · Curso · Santander Open Academy · 22 jun 2025"></a><br><sub>Curso</sub></td>
+</tr>
+</table>
 <!-- END FORMACIÓN COMPLEMENTARIA -->
 
 </details>

@@ -29,6 +29,50 @@
 .skill-links a, .skill-training a { min-height: 40px; display: inline-flex; align-items: center; font-size: .86rem; font-weight: 670; }
 .skill-training { border-top: 1px solid var(--line); padding: .3rem 1rem; font-size: .88rem; }
 
+.credential-list, .credentials {
+  display: grid;
+  gap: .7rem;
+  list-style: none;
+  margin: .65rem 0 0;
+  padding: 0;
+}
+.credential-list li[id], .credentials li[id] {
+  --credential-tone: #185969;
+  --credential-surface: #f0f4f7;
+  margin: 0;
+  padding: .9rem 1rem;
+  border: 1px solid #b7c4d1;
+  border-radius: 8px;
+  background: linear-gradient(132deg, #fff 22%, var(--credential-surface));
+}
+.credential-list li[data-kind="badge"], .credentials li[data-kind="badge"] {
+  --credential-tone: #384785;
+  --credential-surface: #eff1f9;
+}
+.credential-list li[data-kind="certification"], .credentials li[data-kind="certification"] {
+  --credential-tone: #604473;
+  --credential-surface: #f3eff6;
+}
+.credential-list .credential-kind, .credentials .credential-kind {
+  color: var(--credential-tone);
+  font-weight: 750;
+  font-size: .78rem;
+  margin: 0 0 .35rem;
+}
+.credential-kind span { margin-right: .22rem; }
+.credentials .credential-kind span { display: inline; color: inherit; }
+.credential-list .credential-meta, .credentials .credential-meta { color: #394f65; }
+.credential-links .credential-proof {
+  color: #fff;
+  background: var(--credential-tone);
+  border-radius: 5px;
+  min-height: 44px;
+  padding: .35rem .7rem;
+  font-weight: 730;
+}
+.credential-links .credential-proof:hover { background: #26374a; }
+.credential-links { margin-top: .55rem; }
+
 @media (max-width: 55rem) {
   .skill-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .skill-controls label:first-child { grid-column: 1 / -1; }
