@@ -9,12 +9,14 @@ const phrase = document.querySelector('#rotor');
 const phrases = JSON.parse(phrase.dataset.phrases);
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
 const interval = 3000;
+const slideTiming = { duration: 700, easing: 'cubic-bezier(.45, 0, .25, 1)', fill: 'both' };
 let index = 0;
 let playing = !motionPreference.matches;
 let hovered = false;
 let visible = true;
 let rotationTimer;
 let typingTimer;
+let activeTransition;
 
 function writePhrase(animate) {
   clearTimeout(typingTimer);
@@ -31,11 +33,45 @@ function writePhrase(animate) {
   type();
 }
 
+function finishSlideTransition() {
+  if (!activeTransition) return;
+  const { outgoing, animations } = activeTransition;
+  activeTransition = undefined;
+  outgoing.hidden = true;
+  outgoing.inert = false;
+  outgoing.removeAttribute('aria-hidden');
+  for (const animation of animations) animation.cancel();
+}
+
 function showSlide(next, manual = false) {
-  carousel.dataset.direction = next < index ? 'previous' : 'next';
-  slides[index].hidden = true;
-  index = (next + slides.length) % slides.length;
-  slides[index].hidden = false;
+  const target = (next % slides.length + slides.length) % slides.length;
+  if (target === index) return;
+  finishSlideTransition();
+  const outgoing = slides[index];
+  const incoming = slides[target];
+  const goingBack = next < index;
+  index = target;
+  incoming.hidden = false;
+
+  if (motionPreference.matches || typeof incoming.animate !== 'function') {
+    outgoing.hidden = true;
+  } else {
+    const left = 'translateX(calc(-100% - 10px))';
+    const right = 'translateX(calc(100% + 10px))';
+    const center = 'translateX(0)';
+    outgoing.inert = true;
+    outgoing.setAttribute('aria-hidden', 'true');
+    const animations = [
+      outgoing.animate({ transform: [center, goingBack ? right : left] }, slideTiming),
+      incoming.animate({ transform: [goingBack ? left : right, center] }, slideTiming),
+    ];
+    const transition = { outgoing, animations };
+    activeTransition = transition;
+    Promise.allSettled(animations.map(animation => animation.finished)).then(() => {
+      if (activeTransition === transition) finishSlideTransition();
+    });
+  }
+
   count.textContent = `${index + 1} / ${slides.length}`;
   selection.value = String(index);
   if (manual) status.textContent = selection.selectedOptions[0].textContent;
@@ -91,7 +127,10 @@ carousel.addEventListener('pointerleave', event => {
   }
 });
 document.addEventListener('visibilitychange', schedule);
-motionPreference.addEventListener('change', ({ matches }) => setPlaying(playing && !matches));
+motionPreference.addEventListener('change', ({ matches }) => {
+  if (matches) finishSlideTransition();
+  setPlaying(playing && !matches);
+});
 
 if ('IntersectionObserver' in window) {
   visible = false;
