@@ -30,7 +30,13 @@ When I add a model, I design the integration to fit the application's architectu
 </tr>
 </table>
 
-### Simulator and notebooks
+### Software and product
+
+When I design an application, I start with what someone needs to do. That tells me what the interface should show and what rules the server has to enforce. I use the same approach to build an application from scratch or improve a feature in an existing system.
+
+### Algorithms and data
+
+When I compare algorithms, I keep the starting conditions the same and check where the results differ. For routing problems, I verify paths with an independent search. For classification and clustering, I document how I prepared the data and why I chose the comparison metric.
 
 - [Hill Climbing](portfolio/evidence.en.md#hill-climbing)
 - [Handwritten digit recognition](portfolio/evidence.en.md#handwritten-digit-recognition)
@@ -39,14 +45,22 @@ When I add a model, I design the integration to fit the application's architectu
 
 ## Engineering capabilities
 
-- **Development and maintenance.** I build interfaces and services. In existing applications, I reproduce defects and verify that the fix addresses the original problem. [Data Forge](portfolio/evidence.en.md#data-forge)
-- **AI integration in applications.** I connect local and hosted models to an application. In Chat Lab, adapters let users switch providers from the same interface. [Chat Lab](portfolio/evidence.en.md#chat-lab)
-- **Architecture and integration.** I define component, API and data boundaries and design recovery paths for connection or dependency failures. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
-- **Applied security.** I define on the server what an account can read or change. In SchoolTrack, I checked these permissions against the assigned vehicle. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
-- **Quality and delivery.** I check that a change solves the original problem and that the workflows around it still work. [Data Forge](portfolio/evidence.en.md#data-forge)
-- **Data and graphs.** My public experiments compare paths through graphs and analyze model errors. I've also modeled relationships with Neo4j and Cypher in internal projects. [Hill Climbing](portfolio/evidence.en.md#hill-climbing)
+| Area | How I approach it | Evidence |
+| :--- | :--- | :--- |
+| Development and maintenance | When I change an application people already use, I locate the problem and check which other features depend on that part of the code. | [Recovering live tracking in SchoolTrack](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) |
+| AI integration | I define what the application needs to request and keep provider-specific details in each adapter. That lets me add a model while keeping the same interface. | [Chat Lab adapters](portfolio/evidence.en.md#chat-lab) |
+| Architecture | I separate responsibilities when that makes part of a system easier to maintain or extend. Read queries and edits, for example, can follow different rules while using the same database. | [Queries and editing in Data Forge](portfolio/evidence.en.md#data-forge) |
+| Security | I define what each account can read or change and check that rule on the server. I test both access that should be allowed and access that should be denied. | [Tracking permissions in SchoolTrack](portfolio/evidence.en.md#schooltrack) |
+| Data and graphs | I choose how to represent data based on the question I need to answer. When the problem depends on relationships or paths, I use graphs to represent the connections and compare routes. | [Pathfinding in the simulator](portfolio/evidence.en.md#hill-climbing) |
+| Testing and delivery | I test the behavior that prompted the change first, then check related features. I record the steps and the version so someone else can repeat the test. | [Tests and static analysis in Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991) |
+
+## Testing and security
+
+When an application shows data to different people, I define what each account can access on the server. Then I test those permissions and what happens if a service is interrupted. In SchoolTrack, that meant testing who could subscribe to live tracking and whether the last saved position could be retrieved over HTTP.
 
 ## AI-assisted development and AI engineering
+
+Before integrating a model, I define the task it should perform and how I’ll tell whether its answer is useful. That helps me weigh local and hosted options by capability, cost, and how they fit into the application. When I run an experiment, I keep the comparison conditions fixed so I can understand what caused the differences I see.
 
 - **AI-assisted development**. I define the problem first. I use assistants such as Codex and OpenCode to explore code or prepare tests, and review their suggestions in Git before integrating them.
 - **Agents and tools**. I configure tools and MCP connections around a task’s context and permissions. Graph-backed memory and subagent coordination are part of my local practice. I have also used Antigravity, Cursor and GitHub Copilot.
@@ -55,8 +69,8 @@ When I add a model, I design the integration to fit the application's architectu
 
 ## Experience and OMNARA
 
-- **Founder and developer · OMNARA S.A.S.**. I founded OMNARA S.A.S. to build web products. For Tolari, I organized the catalog around the tasks people need to complete. I designed workflows that guide users from one tool to the next and published the site in Spanish and English.
-- **University placement at OMNARA · Four months**. During my four-month university placement at OMNARA, I built internal automations using Python and n8n. I designed a prototype that selected a lower-cost general-purpose model or a specialist model depending on the task. I implemented the routing rules and checked how the stages ran.
+- **Founder and developer · OMNARA S.A.S.**. At OMNARA S.A.S., I define the problem a product needs to solve and take it through to a version people can use. For Tolari, I organized the catalog around user tasks, designed workflows that connect its tools, and published the site in Spanish and English.
+- **University placement at OMNARA · Four months**. During my four-month university placement at OMNARA, I focused on automating internal processes. I used Python and n8n to build a prototype that chose between a lower-cost general-purpose model and a specialist model, depending on the task. I defined the selection rules and checked how each stage ran.
 - **Independent development**. In my independent projects, I integrate models into applications and design experiments to compare algorithms. I document the data, settings, and steps in the notebooks so someone else can reproduce the tests.
 
 ## Technical stack

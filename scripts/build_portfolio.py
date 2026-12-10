@@ -49,7 +49,6 @@ TIERS = {
     "specialty": ("Especialización", "Specialty"),
     "complement": ("Práctica complementaria", "Complementary practice"),
 }
-CAPABILITY_GROUPS = ("software", "ai", "architecture", "security", "infrastructure", "data")
 RELATED_CREDENTIALS = {
     "software": ("python1", "python2"), "architecture": ("postman",),
     "infrastructure": ("linux", "aws"), "product": ("scrum", "ibm", "design"),
@@ -357,18 +356,18 @@ def stack_showcase(lang):
 
     tracks = [
         ("software", ("Aplicaciones web y APIs", "Web applications and APIs"),
-         ("Desde la interfaz hasta el servicio que responde. En SchoolTrack combino rutas, API y seguimiento en vivo.",
-          "From the interface to the service behind it. In SchoolTrack, I connect routing, an API and live tracking."),
+         ("Diseño la API pensando en lo que la interfaz necesita pedir y en cómo se recupera si un servicio se interrumpe. En SchoolTrack, esa separación permite que el mapa consulte la última ubicación por HTTP si se corta el seguimiento en vivo.",
+          "I design the API around what the interface needs to request and how it recovers from an interruption. In SchoolTrack, that separation lets the map retrieve the last saved location over HTTP if live tracking drops."),
          ("JavaScript", "Vue", "Node.js", "Express", "Socket.IO"), "schooltrack",
          ("Ver la arquitectura de SchoolTrack", "See the SchoolTrack architecture")),
         ("data", ("Datos y grafos", "Data and graphs"),
-         ("Modelo datos de aplicación y comparo recorridos sobre grafos. En Hill Climbing, A* permite comprobar la ruta mínima.",
-          "I model application data and compare paths through graphs. In Hill Climbing, A* verifies the shortest path."),
+         ("Antes de elegir una estructura de datos, reviso cómo se va a consultar. Si el problema consiste en encontrar un recorrido, represento las conexiones como un grafo y compruebo el resultado con una búsqueda de referencia.",
+          "Before choosing a data structure, I consider how the data will be queried. For a routing problem, I represent the connections as a graph and check the result against a reference search."),
          ("Python", "MySQL", "MongoDB", "A*", "scikit-learn"), "hill-climbing",
          ("Ver la comparación de rutas", "See the path comparison")),
         ("quality", ("Seguridad y calidad", "Security and quality"),
-         ("Defino qué puede cambiar cada parte del sistema. Data Forge separa las consultas de la edición y ejecuta pruebas de autenticación y del catálogo en CI.",
-          "I define what each part of a system can change. Data Forge separates queries from edits and runs authentication and catalog tests in CI."),
+         ("Reviso por separado qué puede leer y qué puede modificar cada parte de la aplicación. Data Forge muestra esa decisión en la consola SQL, que usa una conexión de solo lectura independiente del flujo de edición.",
+          "I check what each part of the application can read and what it can edit. In Data Forge, the SQL console makes that distinction concrete by using a read-only connection separate from the edit workflow."),
          ("PHP", "PDO", "Docker Compose", "PHPUnit", "GitHub Actions"), "data-forge",
          ("Ver los controles y las pruebas", "See the controls and tests")),
     ]
@@ -388,8 +387,8 @@ def stack_showcase(lang):
         <div class="stack-lead-copy">
           <p class="stack-category">{label("Ingeniería de IA aplicada", "Applied AI engineering", lang)}</p>
           <h3>{label("Del modelo a la aplicación", "From model to application", lang)}</h3>
-          <p>{label("En Chat Lab puedes cambiar de proveedor sin cambiar de interfaz. Los adaptadores consultan cada catálogo y traducen las solicitudes al formato de la API, de modo que puedas comparar las respuestas al mismo mensaje.",
-                    "In Chat Lab, you can switch providers without switching interfaces. Adapters fetch each model catalog and translate requests into the provider’s format, so you can compare responses to the same prompt.", lang)}</p>
+          <p>{label("Cuando integro un proveedor, separo su formato de la lógica de la aplicación. Eso me permite incorporar otros modelos con el mismo flujo de trabajo. En Chat Lab, esos adaptadores son los que conectan los catálogos y preparan las solicitudes de cada proveedor.",
+                    "When I integrate a provider, I keep its API format separate from the application logic. That lets me add more models to the same workflow. In Chat Lab, those adapters fetch model catalogs and format requests for each provider.", lang)}</p>
           {tags(("TypeScript", "Next.js", "React", "Ollama", "Vitest"))}
           {href(local_case(BY_ID["chat-lab"]), label("Ver cómo integré los modelos", "See how I integrated the models", lang), "stack-lead-link")}
         </div>
@@ -409,9 +408,8 @@ def home_page(lang):
     )
     capabilities = "".join(
         f'<div><h3>{text(item["title"], lang)}</h3><p>{text(item["body"], lang)}</p>'
-        f'<a href="#area-{group}" aria-label="{label("Ver prácticas de", "View skills for", lang)} {text(item["title"], lang)}">'
-        f'{label("Ver prácticas", "View skills", lang)}</a></div>'
-        for item, group in zip(PERSON["capabilities"], CAPABILITY_GROUPS, strict=True)
+        f'{href(local_case(BY_ID[item["case"]]), pick(item["example"], lang))}</div>'
+        for item in PERSON["capabilities"]
     )
     ai = "".join(f'<article><h3>{text(item["title"], lang)}</h3><p>{text(item["body"], lang)}</p></article>' for item in PERSON["ai"])
     method = "".join(f'<li><strong>{text(item["title"], lang)}</strong><p>{text(item["body"], lang)}</p></li>' for item in PERSON["method"])
@@ -450,7 +448,7 @@ def home_page(lang):
     <div class="capability-list">{capabilities}</div>
   </section>
   <section class="ai-band" id="ia"><div class="shell section-space">
-    <header class="section-heading"><h2>{label('Cómo utilizo la IA', 'How I work with AI', lang)}</h2><p>{label('Integro modelos en aplicaciones y uso asistentes para explorar código y preparar pruebas. Los cuadernos muestran cómo comparo algoritmos en condiciones que se pueden repetir.', 'I integrate models into applications and use coding assistants to explore code and prepare tests. The notebooks show how I compare algorithms under repeatable conditions.', lang)}</p></header>
+    <header class="section-heading"><h2>{label('Cómo utilizo la IA', 'How I work with AI', lang)}</h2><p>{text(PERSON["editorial_sections"]["ai"], lang)}</p></header>
     <div class="ai-grid">{ai}</div>
   </div></section>
   <section class="shell section-space" id="experiencia">
@@ -523,6 +521,22 @@ def md_fragment(heading):
     return '#' + heading.lower().replace(' ', '-')
 
 
+def case_notes(project, lang):
+    path = 'portfolio/evidence.en.md' if lang else 'portfolio/evidencia.md'
+    return path + md_fragment(project_name(project, lang))
+
+
+def capability_table(lang):
+    header = label("| Competencia | Cómo lo abordo | Evidencia |",
+                   "| Area | How I approach it | Evidence |", lang)
+    rows = [header, "| :--- | :--- | :--- |"]
+    for item in PERSON["capabilities"]:
+        evidence = item.get("proof") or case_notes(BY_ID[item["case"]], lang)
+        link = md_link(pick(item["example"], lang), evidence)
+        rows.append(f'| {pick(item["title"], lang)} | {pick(item["body"], lang)} | {link} |')
+    return "\n".join(rows)
+
+
 def professional_stack(lang):
     profile = '../README.en.md' if lang else '../README.md'
     lines = [NOTE, f'# {label("Stack profesional", "Professional stack", lang)} · {PERSON["name"]}',
@@ -545,29 +559,24 @@ def readme(lang):
     def entries(items):
         return "\n".join(f'- **{pick(item["title"], lang)}**. {pick(item["body"], lang)}' for item in items)
 
-    def case_notes(project):
-        path = 'portfolio/evidence.en.md' if lang else 'portfolio/evidencia.md'
-        return path + md_fragment(project_name(project, lang))
-
     featured = [BY_ID[key] for key in HIGHLIGHT_IDS]
     rows = []
     for project in featured:
         name = project_name(project, lang)
-        case = project_action(case_notes(project), "case", lang)
+        notes = case_notes(project, lang)
+        case = project_action(notes, "case", lang)
         url = project_links(project, lang)[0][0]
         launched = project["id"] == "tolari"
         front = project_action(url, "try" if launched else "code", lang)
         primary, secondary = (front, case) if launched else (case, front)
         visual = f'<img src="docs/{project["image"]}" width="100%" alt="{text(project["alt"], lang)}">'
-        rows.append(f'<td width="50%" valign="top"><a href="{case_notes(project)}">{visual}</a>'
+        rows.append(f'<td width="50%" valign="top"><a href="{notes}">{visual}</a>'
                     f'<h3>{escape(name)}</h3><p><strong>{text(OWNERS.get(project["owner"], project["owner"]), lang)}</strong> · {text(project["status"], lang)}</p>'
                     f'<p>{text(project.get("card_summary", project["intro"]), lang)}</p>'
                     f'<p>{primary} {secondary}</p></td>')
     cards = "<table>\n<tr>\n" + "\n</tr>\n<tr>\n".join("\n".join(rows[i:i + 2]) for i in range(0, len(rows), 2)) + "\n</tr>\n</table>"
     metrics = "\n".join(f'- **{project_name(BY_ID[m["project"]], lang)} · {m["value"]} {pick(m["unit"], lang)}.** '
                         f'{pick(m["method"], lang)} {md_link(label("Fuente", "Source", lang), pick(m["source"], lang))}' for m in CONTENT["metrics"])
-    specialties = "\n".join(f'- **{pick(item["title"], lang)}.** {pick(item["body"], lang)} '
-                            f'{md_link(project_name(BY_ID[item["case"]], lang), case_notes(BY_ID[item["case"]]))}' for item in PERSON["capabilities"])
     training = credential_cards(lang, featured=True)
     supplementary_training = credential_cards(lang, featured=False)
     training += f'\n\n<details>\n\n<summary>{label("Formación complementaria", "Additional coursework", lang)}</summary>\n\n{supplementary_training}\n\n</details>'
@@ -578,8 +587,9 @@ def readme(lang):
     site = md_link(label("Portafolio", "Portfolio", lang), loc_url("", lang))
     language = md_link(label("English", "Español", lang), "README.en.md" if not lang else "README.md")
     contact = md_link(label("Escríbeme en LinkedIn", "Contact me on LinkedIn", lang), PERSON["contact"]["linkedin"])
-    supplementary = '\n'.join('- ' + md_link(project_name(p, lang), case_notes(p))
+    supplementary = '\n'.join('- ' + md_link(project_name(p, lang), case_notes(p, lang))
                               for p in PROJECTS if p["id"] not in HIGHLIGHT_IDS)
+    sections = PERSON["editorial_sections"]
     project_heading = label("Proyectos destacados", "Selected projects", lang)
     results_heading = label("Resultados y evidencias", "Results and evidence", lang)
     capacity_heading = label("Capacidades profesionales", "Engineering capabilities", lang)
@@ -596,9 +606,13 @@ def readme(lang):
         f'| {contents} |\n| :--- | :--- | :--- | :--- |\n\n'
         f'- **{site}**\n- {contact}\n- {language}',
         f'{title("Perfil profesional", "Professional profile")}\n\n{pick(PERSON["profile"], lang)}',
-        f'## {project_heading}\n\n{cards}\n\n### {label("Simulador y cuadernos", "Simulator and notebooks", lang)}\n\n{supplementary}',
-        f'## {capacity_heading}\n\n{specialties}',
-        f'{title("Desarrollo asistido e ingeniería de IA", "AI-assisted development and AI engineering")}\n\n{entries(PERSON["ai"])}',
+        f'## {project_heading}\n\n{cards}',
+        f'### {label("Software y producto", "Software and product", lang)}\n\n{pick(sections["software"], lang)}',
+        f'### {label("Algoritmos y datos", "Algorithms and data", lang)}\n\n{pick(sections["algorithms"], lang)}\n\n{supplementary}',
+        f'## {capacity_heading}\n\n{capability_table(lang)}',
+        f'{title("Calidad y seguridad", "Testing and security")}\n\n{pick(sections["quality"], lang)}',
+        f'{title("Desarrollo asistido e ingeniería de IA", "AI-assisted development and AI engineering")}\n\n'
+        f'{pick(sections["ai"], lang)}\n\n{entries(PERSON["ai"])}',
         f'{title("Experiencia y OMNARA", "Experience and OMNARA")}\n\n{entries(PERSON["experience"])}',
         f'{title("Stack técnico", "Technical stack")}\n\n{stack}\n\n- {catalog}\n- {explorer}',
         f'{title("Cómo trabajo", "How I work")}\n\n{pick(PERSON["workflow"], lang)}',
@@ -689,6 +703,7 @@ def main():
     spanish_readme = with_region(spanish_readme, 'CREDENCIALES', credential_cards(0, featured=True))
     spanish_readme = with_region(spanish_readme, 'FORMACIÓN COMPLEMENTARIA', credential_cards(0, featured=False))
     spanish_readme = with_region(spanish_readme, 'STACK COMPLETO', stack_inventory(0, markdown=True))
+    spanish_readme = with_region(spanish_readme, 'ENFOQUE TECNICO', capability_table(0))
     spanish_home = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
     spanish_home = with_region(spanish_home, 'STACK DESTACADO', stack_showcase(0))
     spanish_home = with_region(spanish_home, 'STACK COMPLETO', stack_inventory(0))

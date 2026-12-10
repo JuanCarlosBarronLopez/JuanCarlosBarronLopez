@@ -81,7 +81,7 @@ En las tarjetas puedes abrir el código de las aplicaciones, leer qué decidí e
 
 ### Software y producto
 
-Una interfaz puede ayudar a entender qué se puede hacer con el sistema. En SchoolTrack, el mapa muestra la unidad asociada a la cuenta. En Data Forge, el formulario refleja la estructura de cada tabla. En Tolari, la navegación guía al usuario hacia el siguiente paso de una tarea.
+Cuando diseño una aplicación, empiezo por entender qué necesita hacer quien la va a usar. A partir de ahí decido qué información debe mostrar la interfaz y qué reglas tiene que aplicar el servidor. Con esa base puedo construir una aplicación desde cero o mejorar una función dentro de un sistema que ya está en uso.
 
 | Si quieres revisar | Empieza por |
 | :--- | :--- |
@@ -91,13 +91,15 @@ Una interfaz puede ayudar a entender qué se puede hacer con el sistema. En Scho
 
 ### IA aplicada
 
-En **Chat Lab** trabajé en cómo incorporar modelos a una aplicación y comparar sus respuestas con el mismo mensaje. En los cuadernos, la pregunta es otra. Preparo un experimento para ver cómo cambian las predicciones cuando ajusto los datos o las reglas de aprendizaje.
+Antes de integrar un modelo, defino qué tarea va a resolver y cómo sabré si su respuesta sirve. Con eso puedo valorar opciones locales o remotas según la capacidad que necesita la tarea, el costo y la forma de conectarlas con la aplicación. Cuando preparo un experimento, fijo las condiciones de comparación para entender de dónde vienen las diferencias que observo.
 
 - **[Integración de modelos en Chat Lab](portfolio/evidencia.md#chat-lab)**. Adaptadores, catálogos y ejecución local con Ollama.
 - **[Clasificación de imágenes](portfolio/evidencia.md#reconocimiento-de-dígitos)**. Comparación de tres modelos y análisis de los errores.
 - **[Aprendizaje por refuerzo](portfolio/evidencia.md#robot-de-almacén)**. Rutas en dos cuadrículas, comprobadas con búsqueda en anchura.
 
 ### Algoritmos y datos
+
+Cuando comparo algoritmos, mantengo las mismas condiciones de partida y reviso en qué casos cambia el resultado. En problemas de rutas, compruebo los recorridos con una búsqueda independiente. En clasificación y agrupamiento, documento cómo preparé los datos y por qué elegí la medida que uso para comparar.
 
 <details>
 <summary><strong>Simulador, cuadernos y resultados reproducibles</strong></summary>
@@ -119,20 +121,22 @@ En **Chat Lab** trabajé en cómo incorporar modelos a una aplicación y compara
 
 El diseño empieza por lo que la aplicación necesita resolver. A partir de ahí elijo qué responsabilidades conviene separar y cuánta complejidad se justifica. En cada caso puedes ver cómo llevé una de esas decisiones al código.
 
-| Competencia | Decisión que puedes revisar |
-| :--- | :--- |
-| Desarrollo y mantenimiento | [Cómo añadí una consulta de respaldo para el seguimiento de SchoolTrack](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) |
-| Integración de IA en aplicaciones | [Cómo Chat Lab conecta distintos proveedores y modelos locales con adaptadores](portfolio/evidencia.md#chat-lab) |
-| Arquitectura e integración | [Cómo separé la edición de registros y la consola de consultas en Data Forge](portfolio/evidencia.md#data-forge) |
-| Seguridad | [Cómo SchoolTrack limita el seguimiento a la unidad asignada](#calidad-y-seguridad) |
-| Datos, algoritmos y grafos | [Cómo comparo el recorrido de distintos algoritmos sobre el mismo mapa](portfolio/evidencia.md#hill-climbing) |
-| Calidad y entrega | [Pruebas de aplicación y análisis estático en Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991) |
+<!-- BEGIN ENFOQUE TECNICO -->
+| Competencia | Cómo lo abordo | Evidencia |
+| :--- | :--- | :--- |
+| Desarrollo y mantenimiento | Cuando modifico una aplicación en uso, localizo dónde ocurre el problema y reviso qué otras funciones dependen de esa parte del código. | [Recuperación del seguimiento en SchoolTrack](https://github.com/JuanCarlosBarronLopez/SchoolTrack/commit/d08133ae6fe48ed1a090afc5b701963b382d2169) |
+| Integración de IA | Defino qué necesita pedir la aplicación y dejo en cada adaptador las diferencias entre proveedores. Así puedo incorporar un modelo sin cambiar toda la interfaz. | [Adaptadores de Chat Lab](portfolio/evidencia.md#chat-lab) |
+| Arquitectura | Separo responsabilidades cuando eso facilita mantener o ampliar una parte del sistema. Por ejemplo, una consulta de lectura y una edición pueden seguir reglas distintas aunque usen la misma base de datos. | [Consola y edición en Data Forge](portfolio/evidencia.md#data-forge) |
+| Seguridad | Defino qué puede consultar o cambiar cada cuenta y compruebo esa regla en el servidor. De las pruebas me interesa tanto el acceso permitido como el que debe rechazarse. | [Permisos de seguimiento en SchoolTrack](portfolio/evidencia.md#schooltrack) |
+| Datos y grafos | Elijo cómo representar los datos según la pregunta que necesito responder. Cuando el problema depende de relaciones o rutas, uso grafos para representar las conexiones y comparar recorridos. | [Búsqueda y rutas en el simulador](portfolio/evidencia.md#hill-climbing) |
+| Calidad y entrega | Compruebo primero el comportamiento que motivó el cambio y después las funciones relacionadas. Dejo los pasos y la versión para que otra persona pueda repetir la prueba. | [Pruebas y análisis de Data Forge](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991) |
+<!-- END ENFOQUE TECNICO -->
 
 **[Abrir el mapa interactivo de competencias](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/#enfoque)**
 
 ## Calidad y seguridad
 
-En SchoolTrack, cada familia debe recibir únicamente la ubicación de la unidad que tiene asignada. Limité la suscripción en vivo y añadí una consulta por HTTP para que el mapa pueda recuperar la última posición guardada si se pierde la conexión. Las pruebas del servidor verifican por separado quién puede suscribirse y si la posición guardada se puede consultar.
+Cuando una aplicación muestra datos a distintas personas, defino en el servidor qué puede consultar cada cuenta. Después pruebo el acceso y qué ocurre si se interrumpe el servicio. En SchoolTrack, eso significó comprobar por separado quién podía suscribirse al seguimiento en vivo y si la última posición guardada se podía recuperar por HTTP.
 
 | Cambio | Comprobación |
 | :--- | :--- |
@@ -164,13 +168,13 @@ Tecnologías, herramientas y métodos por área. El catálogo enlazado amplía e
 
 ### OMNARA S.A.S. · Fundador y desarrollador
 
-Fundé OMNARA S.A.S. para desarrollar productos web. En Tolari organicé el catálogo por lo que la gente necesita hacer. Diseñé recorridos que conectan varias herramientas en una misma tarea y publiqué el sitio en español e inglés.
+En OMNARA S.A.S. me encargo de definir qué necesita resolver un producto y de llevarlo hasta una versión que las personas puedan usar. En Tolari, ese trabajo incluyó organizar el catálogo por tareas, diseñar los pasos que conectan sus herramientas y publicar el sitio en español e inglés.
 
 [Ver mi aportación en Tolari](portfolio/evidencia.md#tolari)
 
 ### Estadía universitaria · Cuatro meses en OMNARA
 
-Durante mi estadía universitaria de cuatro meses en OMNARA desarrollé automatizaciones internas con Python y n8n. Para ajustar la capacidad del modelo a cada tarea, diseñé un prototipo que elegía entre un modelo general de menor costo y uno especializado. Implementé las reglas de selección y comprobé cómo se ejecutaban las distintas etapas.
+Durante mi estadía universitaria de cuatro meses en OMNARA me enfoqué en automatizar procesos internos. Con Python y n8n preparé un prototipo que elegía entre un modelo general de menor costo y uno especializado, según lo que tenía que resolver cada tarea. Definí las reglas de selección y comprobé cómo se ejecutaban las etapas.
 
 ### Desarrollo independiente
 
