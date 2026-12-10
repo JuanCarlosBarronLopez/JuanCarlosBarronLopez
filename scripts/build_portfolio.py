@@ -160,7 +160,7 @@ def document(body, lang, title, description, route="", depth=0, social="assets/c
   <main id="contenido">{body}
   </main>
   <footer class="site-footer" id="contacto"><div class="shell footer-inner">
-    <div><h2>{label('Contacto profesional', 'Professional contact', lang)}</h2><p>{label('Me interesa conversar con equipos que desarrollan aplicaciones web, mantienen servicios o integran IA en sus productos.', 'I’d like to hear from teams building web applications, maintaining services or integrating AI into their products.', lang)}</p></div>
+    <div><h2>{label('Contacto profesional', 'Professional contact', lang)}</h2><p>{text(PERSON["contact_message"], lang)}</p></div>
     <nav aria-label="{label('Enlaces profesionales', 'Professional links', lang)}">{href(PERSON['contact']['linkedin'], label('Escríbeme en LinkedIn', 'Contact me on LinkedIn', lang), 'button primary')}{href(PERSON['contact']['github'], label('Código en GitHub', 'Code on GitHub', lang), 'button secondary')}</nav>
   </div></footer>
 </body>
@@ -175,7 +175,7 @@ def home_card(project, prefix, lang):
     <article class="project" id="{project['id']}" data-domain="{project['domain']}">
       <a class="card-image" href="{url}" aria-label="{escape(label('Caso de ', 'Case study for ', lang) + name)}">{image(project, prefix, lang)}</a>
       <div class="project-body"><p class="project-meta">{text(project['status'], lang)} · {text(OWNERS.get(project['owner'], project['owner']), lang)}</p>
-      <h3>{href(url, name)}</h3><p>{text(project['intro'], lang)}</p>
+      <h3>{href(url, name)}</h3><p>{text(project.get('card_summary', project['intro']), lang)}</p>
       <p class="project-proof">{text(project['proof'], lang)}</p>
       <div class="project-links">{href(url, label('Leer el caso', 'Read case study', lang))}{href(*project_links(project, lang)[0])}</div></div>
     </article>'''
@@ -330,7 +330,7 @@ def home_page(lang):
     </figure>
   </section>
   <section class="projects-band" id="proyectos"><div id="competencias" class="shell section-space">
-    <header class="section-heading"><h2>{label('Proyectos destacados', 'Selected projects', lang)}</h2><p>{label('Productos, aplicaciones y experimentos con código, pruebas o una demo que puedes usar.', 'Products, applications and experiments with code, test evidence or a demo you can try.', lang)}</p></header>
+    <header class="section-heading"><h2>{label('Proyectos destacados', 'Selected projects', lang)}</h2><p>{label('Abre los casos para revisar el código y las pruebas, o prueba Tolari desde el navegador.', 'Open the case studies to see the code and tests, or try Tolari in your browser.', lang)}</p></header>
     <div class="filters" id="project-filters" role="group" aria-label="{label('Filtrar proyectos', 'Filter projects', lang)}" hidden>{filters}</div>
     <p class="visually-hidden" id="filter-status" role="status"></p>
     <div class="project-grid" id="featured-projects">{''.join(home_card(BY_ID[key], prefix, lang) for key in HIGHLIGHT_IDS)}</div>
@@ -343,11 +343,11 @@ def home_page(lang):
     <div class="metric-grid">{metrics}</div>
   </div></section>
   <section class="shell section-space" id="capacidades">
-    <header class="section-heading" id="enfoque"><h2>{label('Capacidades profesionales', 'Engineering capabilities', lang)}</h2><p>{text(PERSON['profile'], lang)}</p></header>
+    <header class="section-heading" id="enfoque"><h2>{label('Enfoque técnico', 'Engineering capabilities', lang)}</h2><p>{label('Cada área lleva a una decisión que puedes revisar en un proyecto.', 'Each area points to a decision you can trace through a project.', lang)}</p></header>
     <div class="capability-list">{capabilities}</div>
   </section>
   <section class="ai-band" id="ia"><div class="shell section-space">
-    <header class="section-heading"><h2>{label('Cómo utilizo la IA', 'How I work with AI', lang)}</h2><p>{label('Programación asistida, agentes, integración de modelos y experimentos algorítmicos requieren formas distintas de comprobar el resultado.', 'Assisted coding, agents, model integration and algorithm experiments call for different forms of validation.', lang)}</p></header>
+    <header class="section-heading"><h2>{label('Cómo utilizo la IA', 'How I work with AI', lang)}</h2><p>{label('Integro modelos en aplicaciones y uso asistentes para explorar código y preparar pruebas. Los cuadernos muestran cómo comparo algoritmos en condiciones que se pueden repetir.', 'I integrate models into applications and use coding assistants to explore code and prepare tests. The notebooks show how I compare algorithms under repeatable conditions.', lang)}</p></header>
     <div class="ai-grid">{ai}</div>
   </div></section>
   <section class="shell section-space" id="experiencia">
@@ -356,7 +356,7 @@ def home_page(lang):
   </section>
   <section class="stack-band" id="stack"><div class="shell section-space">
     <header class="section-heading"><h2>{label('Stack técnico', 'Technical stack', lang)}</h2>
-      <div class="stack-intro"><p>{label('Herramientas y decisiones que puedes seguir en el código. Empieza por la parte del sistema que quieras revisar.', 'Tools and decisions you can trace through the code. Start with the part of the system you want to review.', lang)}</p>
+      <div class="stack-intro"><p>{label('Encuentra cada tecnología en un caso técnico o abre el catálogo para buscar por nombre y tipo de evidencia.', 'See how a tool fits into a project, or search the catalog by name and type of evidence.', lang)}</p>
         {href('#explorador', label('Buscar una tecnología', 'Look up a technology', lang))}</div>
     </header>
 {stack_showcase(lang)}
@@ -366,7 +366,7 @@ def home_page(lang):
     </details>
   </div></section>
   <section class="shell section-space" id="metodo">
-    <header class="section-heading"><h2>{label('Cómo trabajo', 'How I work', lang)}</h2><p>{label('Uso Codex y OpenCode para localizar el código implicado y preparar casos de prueba. Reviso los cambios en Git y vuelvo a ejecutar el caso que quería corregir.', 'I use Codex and OpenCode to find the relevant code and think through test cases. Before integrating a suggestion, I review the Git diff and rerun the scenario I set out to fix.', lang)}</p></header>
+    <header class="section-heading"><h2>{label('Cómo trabajo', 'How I work', lang)}</h2><p>{label('Antes de escribir código, defino qué debe poder hacer el usuario. Si hay un fallo, empiezo por reproducirlo. Uso Codex y OpenCode para explorar alternativas y compruebo cada propuesta en Git y con pruebas antes de incorporarla.', 'Before writing code, I define what the user needs to be able to do. If something is broken, I reproduce it first. I use Codex and OpenCode to explore options, then review the diff in Git and test the change before merging it.', lang)}</p></header>
     <ol class="method-steps">{method}</ol>
   </section>
   <section class="tool-band" id="formacion"><div class="shell section-space education-grid">
@@ -456,7 +456,8 @@ def readme(lang):
         visual = f'<img src="docs/{project["image"]}" width="100%" alt="{text(project["alt"], lang)}">'
         rows.append(f'<td width="50%" valign="top"><a href="{case_notes(project)}">{visual}</a>'
                     f'<h3>{escape(name)}</h3><p><strong>{text(OWNERS.get(project["owner"], project["owner"]), lang)}</strong> · {text(project["status"], lang)}</p>'
-                    f'<p>{text(project["intro"], lang)}</p><p><strong>{primary}</strong><br><sub>{secondary}</sub></p></td>')
+                    f'<p>{text(project.get("card_summary", project["intro"]), lang)}</p>'
+                    f'<p><strong>{primary}</strong><br><sub>{secondary}</sub></p></td>')
     cards = "<table>\n<tr>\n" + "\n</tr>\n<tr>\n".join("\n".join(rows[i:i + 2]) for i in range(0, len(rows), 2)) + "\n</tr>\n</table>"
     metrics = "\n".join(f'- **{project_name(BY_ID[m["project"]], lang)} · {m["value"]} {pick(m["unit"], lang)}.** '
                         f'{pick(m["method"], lang)} {md_link(label("Fuente", "Source", lang), pick(m["source"], lang))}' for m in CONTENT["metrics"])
@@ -497,14 +498,14 @@ def readme(lang):
         f'- **{site}**\n- {contact}\n- {language}',
         f'{title("Perfil profesional", "Professional profile")}\n\n{pick(PERSON["profile"], lang)}',
         f'## {project_heading}\n\n{cards}\n\n### {label("Simulador y cuadernos", "Simulator and notebooks", lang)}\n\n{supplementary}',
-        f'## {results_heading}\n\n{metrics}',
         f'## {capacity_heading}\n\n{specialties}',
         f'{title("Desarrollo asistido e ingeniería de IA", "AI-assisted development and AI engineering")}\n\n{entries(PERSON["ai"])}',
         f'{title("Experiencia y OMNARA", "Experience and OMNARA")}\n\n{entries(PERSON["experience"])}',
         f'{title("Stack técnico", "Technical stack")}\n\n{stack}\n\n- {catalog}\n- {explorer}',
-        f'{title("Metodología de ingeniería", "Engineering workflow")}\n\n' + '\n'.join(f'{i}. **{pick(item["title"], lang)}.** {pick(item["body"], lang)}' for i, item in enumerate(PERSON["method"], start=1)),
+        f'{title("Cómo trabajo", "How I work")}\n\n{pick(PERSON["workflow"], lang)}',
         f'## {training_heading}\n\n{pick(PERSON["education"], lang)}\n\n{training}',
-        f'{title("Contacto", "Contact")}\n\n{label("Me interesa contribuir a equipos que desarrollan aplicaciones, mantienen servicios o integran IA en sus productos.", "I’d like to contribute to teams building applications, maintaining services or integrating AI into their products.", lang)}\n\n**{contact}**',
+        f'## {results_heading}\n\n{metrics}',
+        f'{title("Contacto", "Contact")}\n\n{pick(PERSON["contact_message"], lang)}\n\n**{contact}**',
     ]
     return "\n\n".join(pieces) + "\n"
 

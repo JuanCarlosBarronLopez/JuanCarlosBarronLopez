@@ -2,7 +2,7 @@
 
 # Juan Carlos Barrón López
 
-**Software development and applied AI engineering**
+**Software developer · AI integration**
 
 | [Projects](#selected-projects) | [Evidence](#results-and-evidence) | [Capabilities](#engineering-capabilities) | [Education](#education-and-credentials) |
 | :--- | :--- | :--- | :--- |
@@ -13,18 +13,20 @@
 
 ## Professional profile
 
-I work in software development and applied AI engineering. I build web applications and APIs and integrate models when they help with a specific task. That includes deciding what data can move between components, who can access it, and how the application should recover when a service fails. I apply the same approach to maintenance: reproduce the issue, trace the request and leave a test or repeatable steps for the next person to review.
+I'm a software developer specializing in AI integration. I build web applications, APIs, and automations, from early design decisions through deployment. When I change an application that's already in use, I start by understanding what needs to improve for its users and what needs to keep working.
+
+When I add a model, I design the integration to fit the application's architecture and respect its rules for data access. I document how the pieces connect and how to test their behavior so a future provider change or feature has a clear starting point.
 
 ## Selected projects
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="portfolio/evidence.en.md#schooltrack"><img src="docs/assets/cards/schooltrack.webp" width="100%" alt="SchoolTrack map showing a street route and its directions"></a><h3>SchoolTrack</h3><p><strong>OMNARA S.A.S.</strong> · Application and demo</p><p>Plans routes along real streets and lets families track their assigned vehicle in real time.</p><p><strong><a href="portfolio/evidence.en.md#schooltrack">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Repository</a></sub></p></td>
-<td width="50%" valign="top"><a href="portfolio/evidence.en.md#data-forge"><img src="docs/assets/cards/data-forge.webp" width="100%" alt="Data Forge SQL editor and table catalog"></a><h3>Data Forge</h3><p><strong>OMNARA S.A.S.</strong> · Reproducible application</p><p>Manage MySQL schemas, edit records and export data from a web console.</p><p><strong><a href="portfolio/evidence.en.md#data-forge">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Repository</a></sub></p></td>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#schooltrack"><img src="docs/assets/cards/schooltrack.webp" width="100%" alt="SchoolTrack map showing a street route and its directions"></a><h3>SchoolTrack</h3><p><strong>OMNARA S.A.S.</strong> · Application and demo</p><p>SchoolTrack plans routes along streets and lets each family track its assigned vehicle. I integrated routing and live tracking, with a fallback that retrieves the last saved position if the connection drops.</p><p><strong><a href="portfolio/evidence.en.md#schooltrack">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/SchoolTrack">Repository</a></sub></p></td>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#data-forge"><img src="docs/assets/cards/data-forge.webp" width="100%" alt="Data Forge SQL editor and table catalog"></a><h3>Data Forge</h3><p><strong>OMNARA S.A.S.</strong> · Reproducible application</p><p>Data Forge manages MySQL tables with different schemas in one interface. I designed forms that are generated from the schema and separated read-only queries from the editing workflow.</p><p><strong><a href="portfolio/evidence.en.md#data-forge">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/DataForge">Repository</a></sub></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="portfolio/evidence.en.md#chat-lab"><img src="docs/assets/cards/chat-lab.webp" width="100%" alt="Two configurations responding to the same prompt in Chat Lab"></a><h3>Chat Lab</h3><p><strong>Personal portfolio</strong> · Reproducible application</p><p>Compare two AI configurations using the same input and keep their responses for review.</p><p><strong><a href="portfolio/evidence.en.md#chat-lab">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repository</a></sub></p></td>
-<td width="50%" valign="top"><a href="portfolio/evidence.en.md#tolari"><img src="docs/assets/cards/tolari.webp" width="100%" alt="Tolari home page showing tools and guided workflows in Spanish"></a><h3>Tolari</h3><p><strong>OMNARA S.A.S.</strong> · Live product</p><p>A bilingual browser product with guided workflows for PDFs, images, text, and everyday calculations.</p><p><strong><a href="https://tolari.dev/">English directory</a></strong><br><sub><a href="portfolio/evidence.en.md#tolari">Read the case study</a></sub></p></td>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#chat-lab"><img src="docs/assets/cards/chat-lab.webp" width="100%" alt="Two configurations responding to the same prompt in Chat Lab"></a><h3>Chat Lab</h3><p><strong>Personal portfolio</strong> · Reproducible application</p><p>Chat Lab compares how two configurations respond to the same prompt. I built the adapters for listing models and switching providers in one interface, including support for local models through Ollama.</p><p><strong><a href="portfolio/evidence.en.md#chat-lab">Read the case study</a></strong><br><sub><a href="https://github.com/JuanCarlosBarronLopez/ChatBot">Repository</a></sub></p></td>
+<td width="50%" valign="top"><a href="portfolio/evidence.en.md#tolari"><img src="docs/assets/cards/tolari.webp" width="100%" alt="Tolari home page showing tools and guided workflows in Spanish"></a><h3>Tolari</h3><p><strong>OMNARA S.A.S.</strong> · Live product</p><p>Tolari guides users through converting, merging, and compressing several photos into one PDF in the browser. I designed its catalog around tasks like this and published the site in Spanish and English.</p><p><strong><a href="https://tolari.dev/">English directory</a></strong><br><sub><a href="portfolio/evidence.en.md#tolari">Read the case study</a></sub></p></td>
 </tr>
 </table>
 
@@ -35,35 +37,27 @@ I work in software development and applied AI engineering. I build web applicati
 - [Warehouse robot](portfolio/evidence.en.md#warehouse-robot)
 - [Customer segmentation](portfolio/evidence.en.md#customer-segmentation)
 
-## Results and evidence
-
-- **Tolari · 378 browser tools.** Public catalog on 8 Dec 2026 · 14 platforms, Spanish and English, and 3 featured workflows. [Source](https://tolari.dev/)
-- **Hill Climbing · 24 / 50 → 50 / 50 starts that reached the goal.** Map B · Manhattan distance, four directions; steepest ascent versus revisit penalty. [Source](https://github.com/JuanCarlosBarronLopez/Hill-climbing/blob/ddc684a69bbca119d40ab1165279802507a22741/results/tabla_metricas.md)
-- **Handwritten digit recognition · 357 / 360 correct test predictions.** 8 × 8 images · original-data SVM and augmented-data MLP on the documented split. [Source](https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos/blob/aa128c2cd24a0b76f37e7cd8ab26f97e18f38453/reconocimiento_digitos.ipynb)
-- **Data Forge · CI tests and analysis passed.** GitHub Actions on 6629fd9 · Tests, repository hygiene and static analysis. [Source](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991)
-- **SchoolTrack · CI tests and build passed.** GitHub Actions on a249034 · Automated tests and frontend build. [Source](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209)
-
 ## Engineering capabilities
 
 - **Development and maintenance.** I build interfaces and services. In existing applications, I reproduce defects and verify that the fix addresses the original problem. [Data Forge](portfolio/evidence.en.md#data-forge)
-- **AI engineering.** I integrate local and hosted models, design agent workflows and set up comparisons with shared inputs. [Chat Lab](portfolio/evidence.en.md#chat-lab)
+- **AI integration in applications.** I connect local and hosted models to an application. In Chat Lab, adapters let users switch providers from the same interface. [Chat Lab](portfolio/evidence.en.md#chat-lab)
 - **Architecture and integration.** I define component, API and data boundaries and design recovery paths for connection or dependency failures. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
-- **Applied security.** I define which resources each role can read or change, enforce permissions on the server and test cross-account access. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
-- **Quality and delivery.** I turn critical failures into reproducible checks and use the results to decide whether a change is ready to ship. [Data Forge](portfolio/evidence.en.md#data-forge)
-- **Data and graphs.** I prepare datasets, work with SQL and model relationships with Neo4j and Cypher. For experiments, I record conditions and errors. [Hill Climbing](portfolio/evidence.en.md#hill-climbing)
+- **Applied security.** I define on the server what an account can read or change. In SchoolTrack, I checked these permissions against the assigned vehicle. [SchoolTrack](portfolio/evidence.en.md#schooltrack)
+- **Quality and delivery.** I check that a change solves the original problem and that the workflows around it still work. [Data Forge](portfolio/evidence.en.md#data-forge)
+- **Data and graphs.** My public experiments compare paths through graphs and analyze model errors. I've also modeled relationships with Neo4j and Cypher in internal projects. [Hill Climbing](portfolio/evidence.en.md#hill-climbing)
 
 ## AI-assisted development and AI engineering
 
-- **AI-assisted development**. I use Codex and OpenCode to find the relevant code and explore test cases. Before integrating a suggestion, I review the changes in Git and rerun the scenario I set out to fix.
+- **AI-assisted development**. I define the problem first. I use assistants such as Codex and OpenCode to explore code or prepare tests, and review their suggestions in Git before integrating them.
 - **Agents and tools**. I configure tools and MCP connections around a task’s context and permissions. Graph-backed memory and subagent coordination are part of my local practice. I have also used Antigravity, Cursor and GitHub Copilot.
-- **Integration and orchestration**. I integrate hosted and local models through adapters. In an internal prototype I separated general and specialist tasks to compare capabilities and cost. Engineering changes go through code review, acceptance criteria and tests.
+- **Integration and orchestration**. I connect local and hosted models through adapters. In an internal prototype, I used the task and its cost to decide which type of model to call.
 - **Algorithms and evaluation**. I implement heuristic search and experiments in supervised, unsupervised and reinforcement learning. I separate experimental conditions from interpretation and document errors.
 
 ## Experience and OMNARA
 
-- **Founder and developer · OMNARA S.A.S.**. I founded OMNARA S.A.S. to develop web products. For Tolari, I organized the catalog around the tasks people need to complete, designed the guided workflows and published the site in both Spanish and English.
-- **Professional placement at OMNARA · Four months**. I implemented Python and n8n automations and an internal workflow that routed tasks to a general or specialist model. I defined inputs and routing criteria, integrated the components, and verified each stage.
-- **Independent applications and reproducible labs**. I built Chat Lab to compare model configurations using shared inputs. I also implemented heuristic search, classification, clustering, and reinforcement learning in reproducible projects with documented conditions and results.
+- **Founder and developer · OMNARA S.A.S.**. I founded OMNARA S.A.S. to build web products. For Tolari, I organized the catalog around the tasks people need to complete. I designed workflows that guide users from one tool to the next and published the site in Spanish and English.
+- **University placement at OMNARA · Four months**. During my four-month university placement at OMNARA, I built internal automations using Python and n8n. I designed a prototype that selected a lower-cost general-purpose model or a specialist model depending on the task. I implemented the routing rules and checked how the stages ran.
+- **Independent development**. In my independent projects, I integrate models into applications and design experiments to compare algorithms. I document the data, settings, and steps in the notebooks so someone else can reproduce the tests.
 
 ## Technical stack
 
@@ -79,17 +73,15 @@ I work in software development and applied AI engineering. I build web applicati
 - [Browse technologies and evidence by area](portfolio/STACK_PROFESIONAL_EN.md)
 - [Open the explorer on GitHub Pages](https://juancarlosbarronlopez.github.io/JuanCarlosBarronLopez/en/#stack)
 
-## Engineering workflow
+## How I work
 
-1. **Understand.** Define the problem, requirements, constraints and acceptance criteria. Assess feasibility and risk.
-2. **Design.** Choose technologies and define component and data boundaries. Plan deliverables in Scrum or Kanban iterations as appropriate.
-3. **Implement and integrate.** Work in small, traceable changes. Use agents for scoped tasks and review the decisions behind each change.
-4. **Verify.** Reproduce the scenario, review dependencies, test access and regressions, and document evidence.
-5. **Ship and maintain.** Prepare deployment and reproducibility. Review behavior, respond to failures and iterate on what the system shows.
+For a new feature, I start by defining what the user should be able to do. For a defect, I reproduce it and trace the request to the source of the problem. In an existing repository, I get familiar with its conventions and tests before changing the code.
+
+I use Codex and OpenCode to explore options or draft test cases. Before integrating a suggestion, I review the Git diff and test the workflows the change might affect. I document what changed and how someone else can verify it.
 
 ## Education and credentials
 
-Information Technology and Digital Innovation Engineering, in progress at Universidad Tecnológica de San Juan del Río, with prior technical coursework in multiplatform software development. Expected graduation April 2028. Native Spanish and self-reported B1 English.
+I'm studying Information Technology and Digital Innovation Engineering at Universidad Tecnológica de San Juan del Río, with a focus on multiplatform software development. Native Spanish and self-assessed B1 English.
 
 - **Scrum Fundamentals Certified (SFC).** SCRUMstudy · Certification · 3 Nov 2026. [View credential](docs/certificados/scrum.pdf)
 - **Enterprise Design Thinking Practitioner.** IBM SkillsBuild · Badge · 16 Feb 2026. [View credential](docs/certificados/ibm.pdf)
@@ -112,8 +104,16 @@ Information Technology and Digital Innovation Engineering, in progress at Univer
 
 </details>
 
+## Results and evidence
+
+- **Tolari · 378 browser tools.** Public catalog on 8 Dec 2026 · 14 platforms, Spanish and English, and 3 featured workflows. [Source](https://tolari.dev/)
+- **Hill Climbing · 24 / 50 → 50 / 50 starts that reached the goal.** Map B · Manhattan distance, four directions; steepest ascent versus revisit penalty. [Source](https://github.com/JuanCarlosBarronLopez/Hill-climbing/blob/ddc684a69bbca119d40ab1165279802507a22741/results/tabla_metricas.md)
+- **Handwritten digit recognition · 357 / 360 correct test predictions.** 8 × 8 images · original-data SVM and augmented-data MLP on the documented split. [Source](https://github.com/JuanCarlosBarronLopez/reconocimiento-digitos/blob/aa128c2cd24a0b76f37e7cd8ab26f97e18f38453/reconocimiento_digitos.ipynb)
+- **Data Forge · CI tests and analysis passed.** GitHub Actions on 6629fd9 · Tests, repository hygiene and static analysis. [Source](https://github.com/JuanCarlosBarronLopez/DataForge/actions/runs/48181405991)
+- **SchoolTrack · CI tests and build passed.** GitHub Actions on a249034 · Automated tests and frontend build. [Source](https://github.com/JuanCarlosBarronLopez/SchoolTrack/actions/runs/48191439209)
+
 ## Contact
 
-I’d like to contribute to teams building applications, maintaining services or integrating AI into their products.
+I'd like to join a team building applications, maintaining software people already use, or bringing AI into its products.
 
 **[Contact me on LinkedIn](https://www.linkedin.com/in/juancarlos-barron/)**

@@ -1,20 +1,20 @@
 {
   "name": "Juan Carlos Barrón López",
   "role": [
-    "Desarrollo de software e ingeniería de IA aplicada",
-    "Software development and applied AI engineering"
+    "Desarrollador de software · Integración de IA",
+    "Software developer · AI integration"
   ],
   "description": [
     "Juan Carlos Barrón López. Desarrollo de software e ingeniería de IA aplicada con bases en arquitectura, seguridad y pruebas.",
     "Juan Carlos Barrón López. Software development and applied AI engineering grounded in architecture, security, and testing."
   ],
   "intro": [
-    "Construyo aplicaciones web y APIs, desde la interfaz hasta los datos. Cuando integro modelos de IA, me ocupo también de los permisos, de qué ocurre si falla el proveedor y de cómo comprobar que el resto de la aplicación sigue funcionando.",
-    "I build web applications and APIs, from the interface to the data. When I integrate AI models, I also work out what access they need, how the app should respond if a provider fails, and how to test that the rest of the app still works."
+    "Desarrollo aplicaciones web, APIs y automatizaciones. Integro modelos de IA como parte de esas aplicaciones y me encargo de llevarlas del diseño al despliegue, con atención a la seguridad y al mantenimiento.",
+    "I build web applications, APIs, and automations, and integrate AI models into the software people use. I work from design through deployment and help keep applications secure and maintainable as they change."
   ],
   "profile": [
-    "Trabajo en desarrollo de software e ingeniería de IA aplicada. Construyo aplicaciones web y APIs, e integro modelos cuando ayudan a resolver una tarea concreta. Al hacerlo, defino qué datos necesita cada parte, quién puede acceder a ellos y cómo debe continuar el flujo si un servicio falla.",
-    "I work in software development and applied AI engineering. I build web applications and APIs and integrate models when they help with a specific task. That includes deciding what data can move between components, who can access it, and how the application should recover when a service fails. I apply the same approach to maintenance: reproduce the issue, trace the request and leave a test or repeatable steps for the next person to review."
+    "Soy desarrollador de software especializado en integrar inteligencia artificial. Construyo aplicaciones web, APIs y automatizaciones, desde las primeras decisiones de diseño hasta el despliegue. Cuando mejoro una aplicación que ya está en uso, parto del problema que hay que resolver y reviso qué funciones dependen de la parte que voy a cambiar.\n\nAl incorporar un modelo, diseño la integración para que encaje con la arquitectura de la aplicación y respete sus reglas de acceso a los datos. Documento cómo se conecta y cómo comprobar su comportamiento. Si más adelante cambia el proveedor o se amplía la función, quien mantenga el código puede ver dónde intervenir y qué volver a probar.",
+    "I'm a software developer specializing in AI integration. I build web applications, APIs, and automations, from early design decisions through deployment. When I change an application that's already in use, I start by understanding what needs to improve for its users and what needs to keep working.\n\nWhen I add a model, I design the integration to fit the application's architecture and respect its rules for data access. I document how the pieces connect and how to test their behavior so a future provider change or feature has a clear starting point."
   ],
   "contact": {
     "github": "https://github.com/JuanCarlosBarronLopez",
@@ -34,12 +34,12 @@
     },
     {
       "title": [
-        "Ingeniería de IA",
-        "AI engineering"
+        "Integración de IA en aplicaciones",
+        "AI integration in applications"
       ],
       "body": [
-        "Integro modelos locales y remotos, diseño flujos con agentes y preparo comparaciones con entradas comunes.",
-        "I integrate local and hosted models, design agent workflows and set up comparisons with shared inputs."
+        "Conecto modelos locales y remotos a una misma aplicación. En Chat Lab, los adaptadores permiten cambiar de proveedor desde la misma interfaz.",
+        "I connect local and hosted models to an application. In Chat Lab, adapters let users switch providers from the same interface."
       ],
       "case": "chat-lab"
     },
@@ -60,8 +60,8 @@
         "Applied security"
       ],
       "body": [
-        "Defino qué recursos puede consultar o cambiar cada rol. Verifico permisos en el servidor y cubro accesos cruzados con pruebas.",
-        "I define which resources each role can read or change, enforce permissions on the server and test cross-account access."
+        "Defino en el servidor qué puede consultar o modificar una cuenta. En SchoolTrack, lo comprobé en el seguimiento de la unidad asignada.",
+        "I define on the server what an account can read or change. In SchoolTrack, I checked these permissions against the assigned vehicle."
       ],
       "case": "schooltrack"
     },
@@ -71,8 +71,8 @@
         "Quality and delivery"
       ],
       "body": [
-        "Convierto fallos críticos en comprobaciones reproducibles y uso los resultados para decidir si un cambio está listo para entregarse.",
-        "I turn critical failures into reproducible checks and use the results to decide whether a change is ready to ship."
+        "Compruebo que un cambio resuelva el problema que lo motivó y que las funciones relacionadas sigan funcionando.",
+        "I check that a change solves the original problem and that the workflows around it still work."
       ],
       "case": "data-forge"
     },
@@ -82,8 +82,8 @@
         "Data and graphs"
       ],
       "body": [
-        "Preparo conjuntos de datos, trabajo con SQL y modelo relaciones con Neo4j y Cypher. En experimentos, registro condiciones y errores.",
-        "I prepare datasets, work with SQL and model relationships with Neo4j and Cypher. For experiments, I record conditions and errors."
+        "Comparo recorridos en grafos y analizo los errores de los modelos en los cuadernos públicos. También he modelado relaciones con Neo4j y Cypher en proyectos internos.",
+        "My public experiments compare paths through graphs and analyze model errors. I've also modeled relationships with Neo4j and Cypher in internal projects."
       ],
       "case": "hill-climbing"
     }
@@ -95,8 +95,8 @@
         "AI-assisted development"
       ],
       "body": [
-        "Uso Codex y OpenCode para localizar el código implicado y explorar casos de prueba. Antes de integrar una propuesta, reviso los cambios en Git y vuelvo a ejecutar el caso que quería corregir.",
-        "I use Codex and OpenCode to find the relevant code and explore test cases. Before integrating a suggestion, I review the changes in Git and rerun the scenario I set out to fix."
+        "Delimito primero el problema. Uso asistentes como Codex y OpenCode para explorar el código o preparar pruebas, y reviso sus propuestas en Git antes de incorporarlas.",
+        "I define the problem first. I use assistants such as Codex and OpenCode to explore code or prepare tests, and review their suggestions in Git before integrating them."
       ]
     },
     {
@@ -115,8 +115,8 @@
         "Integration and orchestration"
       ],
       "body": [
-        "Integro proveedores y modelos locales con adaptadores. En un prototipo interno separé tareas generales y especializadas para comparar capacidades y coste. En los flujos de ingeniería, el resultado pasa por revisión de código, criterios de aceptación y pruebas.",
-        "I integrate hosted and local models through adapters. In an internal prototype I separated general and specialist tasks to compare capabilities and cost. Engineering changes go through code review, acceptance criteria and tests."
+        "Conecto modelos locales y remotos mediante adaptadores. En un prototipo interno, evalué qué tipo de modelo convenía usar según la tarea y su costo.",
+        "I connect local and hosted models through adapters. In an internal prototype, I used the task and its cost to decide which type of model to call."
       ]
     },
     {
@@ -137,8 +137,8 @@
         "Founder and developer · OMNARA S.A.S."
       ],
       "body": [
-        "Fundé OMNARA S.A.S. para desarrollar productos web. Con Tolari llevé al navegador un catálogo organizado por tareas, diseñé sus recorridos y publiqué el sitio en español e inglés.",
-        "I founded OMNARA S.A.S. to develop web products. For Tolari, I organized the catalog around the tasks people need to complete, designed the guided workflows and published the site in both Spanish and English."
+        "Fundé OMNARA S.A.S. para desarrollar productos web. En Tolari organicé el catálogo por lo que la gente necesita hacer. Diseñé recorridos que conectan varias herramientas en una misma tarea y publiqué el sitio en español e inglés.",
+        "I founded OMNARA S.A.S. to build web products. For Tolari, I organized the catalog around the tasks people need to complete. I designed workflows that guide users from one tool to the next and published the site in Spanish and English."
       ],
       "cases": [
         "tolari"
@@ -146,23 +146,23 @@
     },
     {
       "title": [
-        "Estadía profesional en OMNARA · Cuatro meses",
-        "Professional placement at OMNARA · Four months"
+        "Estadía universitaria en OMNARA · Cuatro meses",
+        "University placement at OMNARA · Four months"
       ],
       "body": [
-        "Implementé automatizaciones con Python y n8n y un flujo interno que dirigía tareas a un modelo general o especializado. Definí las entradas y condiciones de derivación, e integré y verifiqué el comportamiento de cada etapa.",
-        "I implemented Python and n8n automations and an internal workflow that routed tasks to a general or specialist model. I defined inputs and routing criteria, integrated the components, and verified each stage."
+        "Durante mi estadía universitaria de cuatro meses en OMNARA desarrollé automatizaciones internas con Python y n8n. Para ajustar la capacidad del modelo a cada tarea, diseñé un prototipo que elegía entre un modelo general de menor costo y uno especializado. Implementé las reglas de selección y comprobé cómo se ejecutaban las distintas etapas.",
+        "During my four-month university placement at OMNARA, I built internal automations using Python and n8n. I designed a prototype that selected a lower-cost general-purpose model or a specialist model depending on the task. I implemented the routing rules and checked how the stages ran."
       ],
       "cases": []
     },
     {
       "title": [
-        "Aplicaciones independientes y laboratorios reproducibles",
-        "Independent applications and reproducible labs"
+        "Desarrollo independiente",
+        "Independent development"
       ],
       "body": [
-        "Desarrollé Chat Lab para comparar configuraciones de modelos con entradas comunes. También implementé búsqueda heurística, clasificación, agrupamiento y aprendizaje por refuerzo en entregas reproducibles con condiciones y resultados documentados.",
-        "I built Chat Lab to compare model configurations using shared inputs. I also implemented heuristic search, classification, clustering, and reinforcement learning in reproducible projects with documented conditions and results."
+        "En mis proyectos independientes integro modelos en aplicaciones y preparo experimentos para comparar algoritmos. En los cuadernos documento los datos, los parámetros y los pasos de ejecución para que otra persona pueda repetir las pruebas.",
+        "In my independent projects, I integrate models into applications and design experiments to compare algorithms. I document the data, settings, and steps in the notebooks so someone else can reproduce the tests."
       ],
       "cases": [
         "chat-lab",
@@ -224,8 +224,8 @@
     }
   ],
   "education": [
-    "Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Tecnológica de San Juan del Río. Trayecto de TSU en Desarrollo de Software Multiplataforma. Graduación prevista en abril de 2028. Español nativo e inglés intermedio (B1 declarado).",
-    "Information Technology and Digital Innovation Engineering, in progress at Universidad Tecnológica de San Juan del Río, with prior technical coursework in multiplatform software development. Expected graduation April 2028. Native Spanish and self-reported B1 English."
+    "Estudio Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Tecnológica de San Juan del Río, en el área de Desarrollo de Software Multiplataforma. Español nativo e inglés intermedio (B1, autoevaluado).",
+    "I'm studying Information Technology and Digital Innovation Engineering at Universidad Tecnológica de San Juan del Río, with a focus on multiplatform software development. Native Spanish and self-assessed B1 English."
   ],
   "credentials": [
     {
@@ -410,5 +410,13 @@
       "featured": false,
       "proof": "certificados/productivity.pdf"
     }
+  ],
+  "contact_message": [
+    "Me interesa sumarme a un equipo que construya aplicaciones, mantenga servicios en uso o esté incorporando IA a sus productos.",
+    "I'd like to join a team building applications, maintaining software people already use, or bringing AI into its products."
+  ],
+  "workflow": [
+    "Para una función nueva, empiezo por definir qué debe poder hacer quien la usa. Si estoy corrigiendo un fallo, primero lo reproduzco y sigo la petición hasta encontrar el origen. Cuando entro a un repositorio existente, reviso sus convenciones y sus pruebas antes de cambiar el código.\n\nUso Codex y OpenCode para explorar alternativas o preparar pruebas. Antes de incorporar una propuesta, reviso el cambio en Git y compruebo los flujos que puede afectar. Dejo por escrito qué cambió y cómo puede verificarlo otra persona.",
+    "For a new feature, I start by defining what the user should be able to do. For a defect, I reproduce it and trace the request to the source of the problem. In an existing repository, I get familiar with its conventions and tests before changing the code.\n\nI use Codex and OpenCode to explore options or draft test cases. Before integrating a suggestion, I review the Git diff and test the workflows the change might affect. I document what changed and how someone else can verify it."
   ]
 }
