@@ -631,7 +631,8 @@ def markdown_cases(lang):
 
 
 def credential_cards(lang, featured):
-    cards = []
+    featured_credentials = []
+    courses = []
     for item in PERSON["credentials"]:
         if item["featured"] != featured:
             continue
@@ -641,13 +642,21 @@ def credential_cards(lang, featured):
         proof = escape(credential_proof(item, "docs/"), quote=True)
         image = f'docs/assets/credenciales/{item["id"]}.webp'
         if (ROOT / image).is_file():
-            content = f'<img src="{image}" width="100%" alt="{title} · {meta}">'
-            caption = kind
+            content = f'<img src="{image}" width="360" alt="{title} · {meta}">'
         else:
-            content, caption = title, meta
-        cards.append(f'<td width="50%" valign="top"><a href="{proof}">{content}</a><br><sub>{caption}</sub></td>')
-    rows = ["<tr>\n" + "\n".join(cards[i:i + 2]) + "\n</tr>" for i in range(0, len(cards), 2)]
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+            content = f"{title} · {meta}"
+        cards = courses if item["kind"] == "course" else featured_credentials
+        cards.append(f'<a href="{proof}">{content}</a>')
+
+    def gallery(cards):
+        rows = ['<p align="center">\n' + "\n".join(cards[i:i + 2]) + "\n</p>" for i in range(0, len(cards), 2)]
+        return "\n\n".join(rows)
+
+    if not featured_credentials:
+        return gallery(courses)
+    kinds = label("Certificación e insignia", "Certification and badge", lang)
+    coursework = label("Cursos principales", "Selected coursework", lang)
+    return f'**{kinds}**\n\n{gallery(featured_credentials)}\n\n**{coursework}**\n\n{gallery(courses)}'
 
 
 def spanish_credential_panels():

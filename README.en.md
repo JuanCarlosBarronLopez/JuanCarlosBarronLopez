@@ -86,42 +86,47 @@ I use Codex and OpenCode to explore options or draft test cases. Before integrat
 
 I'm studying Information Technology and Digital Innovation Engineering at Universidad Tecnológica de San Juan del Río, with a focus on multiplatform software development. Native Spanish and B1 English.
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/scrum.pdf"><img src="docs/assets/credenciales/scrum.webp" width="100%" alt="Scrum Fundamentals Certified (SFC) · Certification · SCRUMstudy · 3 Nov 2026"></a><br><sub>Certification</sub></td>
-<td width="50%" valign="top"><a href="docs/certificados/ibm.pdf"><img src="docs/assets/credenciales/ibm.webp" width="100%" alt="Enterprise Design Thinking Practitioner · Badge · IBM SkillsBuild · 16 Feb 2026"></a><br><sub>Badge</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/python1.pdf"><img src="docs/assets/credenciales/python1.webp" width="100%" alt="Fundamentos de Python 1 · Course · Cisco Networking Academy · 26 May 2025"></a><br><sub>Course</sub></td>
-<td width="50%" valign="top"><a href="docs/certificados/python2.pdf"><img src="docs/assets/credenciales/python2.webp" width="100%" alt="Python Essentials 2 · Course · Cisco Networking Academy · 3 Jul 2025"></a><br><sub>Course</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/linux.pdf"><img src="docs/assets/credenciales/linux.webp" width="100%" alt="Fundamentos de Linux · Course · Cisco Networking Academy · 14 Apr 2025"></a><br><sub>Course</sub></td>
-<td width="50%" valign="top"><a href="https://verify.skilljar.com/c/mz4d55vp7iap"><img src="docs/assets/credenciales/postman.webp" width="100%" alt="API Beginner Learning Path · Course · Postman Academy · 16 Feb 2026"></a><br><sub>Course</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/aws.pdf"><img src="docs/assets/credenciales/aws.webp" width="100%" alt="AWS Cloud Practitioner Essentials (Español LATAM) · Course · AWS Training and Certification · 30 Nov 2026"></a><br><sub>Course</sub></td>
-<td width="50%" valign="top"><a href="https://coursera.org/verify/OXGZVHDUO1OF"><img src="docs/assets/credenciales/design.webp" width="100%" alt="Innovation Through Design: Think, Make, Break, Repeat · Course · The University of Sydney / Coursera · 2 Jun 2025"></a><br><sub>Course</sub></td>
-</tr>
-</table>
+**Certification and badge**
+
+<p align="center">
+<a href="docs/certificados/scrum.pdf"><img src="docs/assets/credenciales/scrum.webp" width="360" alt="Scrum Fundamentals Certified (SFC) · Certification · SCRUMstudy · 3 Nov 2026"></a>
+<a href="docs/certificados/ibm.pdf"><img src="docs/assets/credenciales/ibm.webp" width="360" alt="Enterprise Design Thinking Practitioner · Badge · IBM SkillsBuild · 16 Feb 2026"></a>
+</p>
+
+**Selected coursework**
+
+<p align="center">
+<a href="docs/certificados/python1.pdf"><img src="docs/assets/credenciales/python1.webp" width="360" alt="Fundamentos de Python 1 · Course · Cisco Networking Academy · 26 May 2025"></a>
+<a href="docs/certificados/python2.pdf"><img src="docs/assets/credenciales/python2.webp" width="360" alt="Python Essentials 2 · Course · Cisco Networking Academy · 3 Jul 2025"></a>
+</p>
+
+<p align="center">
+<a href="docs/certificados/linux.pdf"><img src="docs/assets/credenciales/linux.webp" width="360" alt="Fundamentos de Linux · Course · Cisco Networking Academy · 14 Apr 2025"></a>
+<a href="https://verify.skilljar.com/c/mz4d55vp7iap"><img src="docs/assets/credenciales/postman.webp" width="360" alt="API Beginner Learning Path · Course · Postman Academy · 16 Feb 2026"></a>
+</p>
+
+<p align="center">
+<a href="docs/certificados/aws.pdf"><img src="docs/assets/credenciales/aws.webp" width="360" alt="AWS Cloud Practitioner Essentials (Español LATAM) · Course · AWS Training and Certification · 30 Nov 2026"></a>
+<a href="https://coursera.org/verify/OXGZVHDUO1OF"><img src="docs/assets/credenciales/design.webp" width="360" alt="Innovation Through Design: Think, Make, Break, Repeat · Course · The University of Sydney / Coursera · 2 Jun 2025"></a>
+</p>
 
 <details>
 
 <summary>Additional coursework</summary>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/python-short.pdf"><img src="docs/assets/credenciales/python-short.webp" width="100%" alt="Python · Course · Santander Open Academy · 22 Jun 2025"></a><br><sub>Course</sub></td>
-<td width="50%" valign="top"><a href="docs/certificados/chatgpt.pdf"><img src="docs/assets/credenciales/chatgpt.webp" width="100%" alt="Fundamentos de ChatGPT · Course · Santander Open Academy · 22 Jun 2025"></a><br><sub>Course</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/prompt.pdf"><img src="docs/assets/credenciales/prompt.webp" width="100%" alt="Prompting responsable: maximiza la IA en tu negocio · Course · Santander Open Academy · 22 Jun 2025"></a><br><sub>Course</sub></td>
-<td width="50%" valign="top"><a href="docs/certificados/copilot.pdf"><img src="docs/assets/credenciales/copilot.webp" width="100%" alt="Copilot: domina la IA en Microsoft 365 · Course · Santander Open Academy · 22 Jun 2025"></a><br><sub>Course</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="docs/certificados/productivity.pdf"><img src="docs/assets/credenciales/productivity.webp" width="100%" alt="Google: Inteligencia Artificial y productividad · Course · Santander Open Academy · 22 Jun 2025"></a><br><sub>Course</sub></td>
-</tr>
-</table>
+<p align="center">
+<a href="docs/certificados/python-short.pdf"><img src="docs/assets/credenciales/python-short.webp" width="360" alt="Python · Course · Santander Open Academy · 22 Jun 2025"></a>
+<a href="docs/certificados/chatgpt.pdf"><img src="docs/assets/credenciales/chatgpt.webp" width="360" alt="Fundamentos de ChatGPT · Course · Santander Open Academy · 22 Jun 2025"></a>
+</p>
+
+<p align="center">
+<a href="docs/certificados/prompt.pdf"><img src="docs/assets/credenciales/prompt.webp" width="360" alt="Prompting responsable: maximiza la IA en tu negocio · Course · Santander Open Academy · 22 Jun 2025"></a>
+<a href="docs/certificados/copilot.pdf"><img src="docs/assets/credenciales/copilot.webp" width="360" alt="Copilot: domina la IA en Microsoft 365 · Course · Santander Open Academy · 22 Jun 2025"></a>
+</p>
+
+<p align="center">
+<a href="docs/certificados/productivity.pdf"><img src="docs/assets/credenciales/productivity.webp" width="360" alt="Google: Inteligencia Artificial y productividad · Course · Santander Open Academy · 22 Jun 2025"></a>
+</p>
 
 </details>
 
